@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2005-07-01",
-  "to": "2026-11-26"
+  "to": "2026-11-30"
  },
  "fields": [
   {
@@ -124,14 +124,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/rates/sora/), CC BY 4.0",
   "notices": [
-   "Contains information from Domestic Interest Rates (SORA) accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Domestic Interest Rates (SORA) accessed on 2026-12-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/rates/sora/",
  "method": "https://numbers.sg/rates/sora/#method",
  "api": "https://numbers.sg/api/v1/sora",
- "hash": "sha256:aa419db927787dbf0b5ccc7b85bc4e4f467b2aa0b7a1e345b0fe4dbf3c635620",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:8df9857d1bab49932d493d09a62adc0b68bc663f0c2096e4eaf777929fe0fa99",
+ "rows_updated": "2026-12-01",
  "data": [
   {
    "value_date": "2005-07-01",
@@ -69980,6 +69980,32 @@
    "volume_sgd_m": 3537,
    "highest_rate_pct": 1.7,
    "lowest_rate_pct": 1,
+   "source": "MAS Domestic Interest Rates; compiled by Numbers.sg"
+  },
+  {
+   "value_date": "2026-11-27",
+   "publication_date": "2026-11-30",
+   "sora_pct": 1.4045,
+   "sora_index": 1.1273740914,
+   "compounded_1m_pct": 1.5851,
+   "compounded_3m_pct": 1.3909,
+   "compounded_6m_pct": 1.285,
+   "volume_sgd_m": 3875,
+   "highest_rate_pct": 1.65,
+   "lowest_rate_pct": 0.9,
+   "source": "MAS Domestic Interest Rates; compiled by Numbers.sg"
+  },
+  {
+   "value_date": "2026-11-30",
+   "publication_date": "2026-12-01",
+   "sora_pct": 1.4484,
+   "sora_index": 1.127418828,
+   "compounded_1m_pct": 1.5826,
+   "compounded_3m_pct": 1.3916,
+   "compounded_6m_pct": 1.2905,
+   "volume_sgd_m": 1786,
+   "highest_rate_pct": 1.88,
+   "lowest_rate_pct": 0.85,
    "source": "MAS Domestic Interest Rates; compiled by Numbers.sg"
   }
  ]

@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2003-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -58,14 +58,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/sgd-to-idr/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Indonesian rupiah, monthly averages since 2003 accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore dollar to Indonesian rupiah, monthly averages since 2003 accessed on 2026-12-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-idr/",
  "method": "https://numbers.sg/currency/sgd-to-idr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-idr-monthly",
- "hash": "sha256:90cbd4cb8c84d50da9cb788f683a2f8324ef8afbb6ea0f1190a9e72201cafdd5",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:bab6b3562e95a555c839733d0e19837446d1af03cef30ec6acea005dfb9c00a1",
+ "rows_updated": "2026-12-01",
  "data": [
   {
    "month": "2003-01",
@@ -1781,6 +1781,12 @@
    "month": "2026-10",
    "idr_per_sgd": 14060.382954,
    "sgd_per_1000000_idr": 71.121818,
+   "source": "Numbers.sg mean of MAS daily rates"
+  },
+  {
+   "month": "2026-11",
+   "idr_per_sgd": 14174.243981,
+   "sgd_per_1000000_idr": 70.5505,
    "source": "Numbers.sg mean of MAS daily rates"
   }
  ]

@@ -8,10 +8,10 @@ Monthly averages of the rupiah, worked out by Numbers.sg from MAS's daily rates 
 
 | | |
 |---|---|
-| Rows | 286 |
+| Rows | 287 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 2003 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 2003 to Nov 2026 |
+| Rows last changed here | 1 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-idr/](https://numbers.sg/currency/sgd-to-idr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-idr-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `idr_per_sgd` | 14060.382954 |
-| `sgd_per_1000000_idr` | 71.121818 |
+| `month` | 2026-11 |
+| `idr_per_sgd` | 14174.243981 |
+| `sgd_per_1000000_idr` | 70.5505 |
 | `source` | Numbers.sg mean of MAS daily rates |
 
 ## Fields
@@ -71,7 +71,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Indonesian rupiah, monthly averages since 2003 accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Indonesian rupiah, monthly averages since 2003 accessed on 2026-12-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -86,7 +86,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Indonesian rupiah, monthly averages since 2003}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-idr/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

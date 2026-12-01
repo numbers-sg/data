@@ -11,7 +11,7 @@ Every Certificate of Entitlement bidding round since January 2010, category by c
 | Rows | 2,000 |
 | Each row | One category in one bidding round |
 | Covers | Jan 2010 to Nov 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Rows last changed here | 1 Dec 2026 |
 | Source | Land Transport Authority (LTA), via data.gov.sg, Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/cars/coe-results/](https://numbers.sg/cars/coe-results/) |
@@ -84,7 +84,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from COE Bidding Results / Prices (Land Transport Authority) accessed on 2026-11-27 from Land Transport Authority, via data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)
+> Contains information from COE Bidding Results / Prices (Land Transport Authority) accessed on 2026-12-01 from Land Transport Authority, via data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)
 
 > Source: Singapore Department of Statistics
 
@@ -101,7 +101,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{COE bidding results, every round since 2010}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/cars/coe-results/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

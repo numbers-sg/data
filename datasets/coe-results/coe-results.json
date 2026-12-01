@@ -117,15 +117,15 @@
  "attribution": {
   "text": "Source: Land Transport Authority, via data.gov.sg and Department of Statistics, compiled by Numbers.sg (numbers.sg/cars/coe-results/), CC BY 4.0",
   "notices": [
-   "Contains information from COE Bidding Results / Prices (Land Transport Authority) accessed on 2026-11-27 from Land Transport Authority, via data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)",
+   "Contains information from COE Bidding Results / Prices (Land Transport Authority) accessed on 2026-12-01 from Land Transport Authority, via data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence)",
    "Source: Singapore Department of Statistics"
   ]
  },
  "page_url": "https://numbers.sg/cars/coe-results/",
  "method": "https://numbers.sg/cars/coe-results/#method",
  "api": "https://numbers.sg/api/v1/coe-results",
- "hash": "sha256:fc7b4ed4128c22f5f2e1723bffd38ea50ed57a74c5547ba9bd9870945cb75512",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:19fa310cdcb231c25a2894592402b2180f643d5f1c189220714f454c342af630",
+ "rows_updated": "2026-12-01",
  "data": [
   {
    "month": "2010-01",
@@ -228,11 +228,11 @@
    "round": 2,
    "closing_date": null,
    "category": "D",
-   "quota_premium_sgd": 20090,
+   "quota_premium_sgd": 852,
    "quota": 378,
    "successful_bids": 378,
    "bids_received": 551,
-   "premium_in_latest_cpi_month_sgd": 28171,
+   "premium_in_latest_cpi_month_sgd": 1195,
    "pqp_for_next_month_sgd": null
   },
   {
@@ -265,7 +265,7 @@
    "closing_date": null,
    "category": "B",
    "quota_premium_sgd": 23180,
-   "quota": 1154,
+   "quota": 693,
    "successful_bids": 690,
    "bids_received": 930,
    "premium_in_latest_cpi_month_sgd": 32366,
@@ -473,7 +473,7 @@
    "successful_bids": 368,
    "bids_received": 495,
    "premium_in_latest_cpi_month_sgd": 1674,
-   "pqp_for_next_month_sgd": 4199
+   "pqp_for_next_month_sgd": 993
   },
   {
    "month": "2010-03",
@@ -24027,7 +24027,7 @@
    "quota_premium_sgd": 132334,
    "quota": 959,
    "successful_bids": 959,
-   "bids_received": 1161,
+   "bids_received": 1163,
    "premium_in_latest_cpi_month_sgd": 132334,
    "pqp_for_next_month_sgd": null
   },

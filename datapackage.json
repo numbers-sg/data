@@ -1327,6 +1327,151 @@
    }
   },
   {
+   "name": "mas-exchange-rates",
+   "path": "datasets/mas-exchange-rates/mas-exchange-rates.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "title": "MAS exchange rates for 21 currencies, since 1988",
+   "description": "MAS's own figures for the Singapore dollar against 21 currencies, exactly as MAS publishes them: as of noon each working day from 2003, and the end-of-week figure from 1988 to 2002. S$ per one euro, pound or US dollar, and per 100 units of the other 18.",
+   "homepage": "https://numbers.sg/currency/",
+   "sources": [
+    {
+     "title": "Monetary Authority of Singapore (MAS)",
+     "path": "https://www.mas.gov.sg/statistics"
+    }
+   ],
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "The day MAS's figure is for: a Singapore working day from 2003; before 2003, the Friday that ends the week."
+     },
+     {
+      "name": "frequency",
+      "type": "string",
+      "description": "daily (MAS's figure as of noon that day, from 2 Jan 2003) or weekly (MAS's end-of-week figure, 1988 to 2002)."
+     },
+     {
+      "name": "sgd_per_eur",
+      "type": "number",
+      "description": "Singapore dollars for one euro, exactly as MAS publishes it (from 1999-01-08)."
+     },
+     {
+      "name": "sgd_per_gbp",
+      "type": "number",
+      "description": "Singapore dollars for one British pound, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_usd",
+      "type": "number",
+      "description": "Singapore dollars for one US dollar, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_aud",
+      "type": "number",
+      "description": "Singapore dollars for 100 Australian dollars, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_cad",
+      "type": "number",
+      "description": "Singapore dollars for 100 Canadian dollars, exactly as MAS publishes it (from 2008-01-02)."
+     },
+     {
+      "name": "sgd_per_100_cny",
+      "type": "number",
+      "description": "Singapore dollars for 100 Chinese yuan, exactly as MAS publishes it (from 1993-06-04)."
+     },
+     {
+      "name": "sgd_per_100_hkd",
+      "type": "number",
+      "description": "Singapore dollars for 100 Hong Kong dollars, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_inr",
+      "type": "number",
+      "description": "Singapore dollars for 100 Indian rupees, exactly as MAS publishes it (from 2006-01-03)."
+     },
+     {
+      "name": "sgd_per_100_idr",
+      "type": "number",
+      "description": "Singapore dollars for 100 Indonesian rupiah, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_jpy",
+      "type": "number",
+      "description": "Singapore dollars for 100 Japanese yen, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_krw",
+      "type": "number",
+      "description": "Singapore dollars for 100 Korean won, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_myr",
+      "type": "number",
+      "description": "Singapore dollars for 100 Malaysian ringgit, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_twd",
+      "type": "number",
+      "description": "Singapore dollars for 100 New Taiwan dollars, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_nzd",
+      "type": "number",
+      "description": "Singapore dollars for 100 New Zealand dollars, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_php",
+      "type": "number",
+      "description": "Singapore dollars for 100 Philippine pesos, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_qar",
+      "type": "number",
+      "description": "Singapore dollars for 100 Qatari riyals, exactly as MAS publishes it (from 2008-01-02)."
+     },
+     {
+      "name": "sgd_per_100_sar",
+      "type": "number",
+      "description": "Singapore dollars for 100 Saudi riyals, exactly as MAS publishes it (from 2008-01-02)."
+     },
+     {
+      "name": "sgd_per_100_chf",
+      "type": "number",
+      "description": "Singapore dollars for 100 Swiss francs, exactly as MAS publishes it."
+     },
+     {
+      "name": "sgd_per_100_thb",
+      "type": "number",
+      "description": "Singapore dollars for 100 Thai baht, exactly as MAS publishes it (from 2003-01-02)."
+     },
+     {
+      "name": "sgd_per_100_aed",
+      "type": "number",
+      "description": "Singapore dollars for 100 UAE dirhams, exactly as MAS publishes it (from 2008-01-02)."
+     },
+     {
+      "name": "sgd_per_100_vnd",
+      "type": "number",
+      "description": "Singapore dollars for 100 Vietnamese dong, exactly as MAS publishes it (from 2008-01-02)."
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
    "name": "sora",
    "path": "datasets/sora/sora.csv",
    "format": "csv",
