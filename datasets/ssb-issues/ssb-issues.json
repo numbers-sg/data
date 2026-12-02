@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2015-10-01",
-  "to": "2026-12-01"
+  "to": "2027-01-04"
  },
  "fields": [
   {
@@ -269,14 +269,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/rates/singapore-savings-bonds/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/rates/singapore-savings-bonds/",
  "method": "https://numbers.sg/rates/singapore-savings-bonds/#method",
  "api": "https://numbers.sg/api/v1/ssb-issues",
- "hash": "sha256:30e83c71414f068f4751c67efb844f3cbd8c37dab6bf0cafa861a4bf688bf1f6",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:37bc3f0095aa25f4ee2a4096a85b0b4a7d8012d65f1d36d6c7d2febad6a436a3",
+ "rows_updated": "2026-12-02",
  "data": [
   {
    "bond": "SBOCT15",
@@ -4999,6 +4999,41 @@
    "amount_offered_sgd_m": 500,
    "applied_within_limits_sgd_m": 249.9245,
    "allotted_sgd_m": 249.9245,
+   "full_allotment_up_to_sgd": null,
+   "random_extra_500_pct": null,
+   "source": "MAS Savings Bonds data; compiled by Numbers.sg"
+  },
+  {
+   "bond": "SBJAN27",
+   "issue_code": "GX27010V",
+   "announced": "2026-12-01",
+   "last_day_to_apply": "2026-12-28",
+   "allotment_date": "2026-12-29",
+   "issue_date": "2027-01-04",
+   "maturity_date": "2037-01-01",
+   "year1_interest_pct": 1.87,
+   "year2_interest_pct": 2,
+   "year3_interest_pct": 2.04,
+   "year4_interest_pct": 2.06,
+   "year5_interest_pct": 2.13,
+   "year6_interest_pct": 2.25,
+   "year7_interest_pct": 2.35,
+   "year8_interest_pct": 2.46,
+   "year9_interest_pct": 2.55,
+   "year10_interest_pct": 2.64,
+   "avg_return_if_held_1y_pct": 1.87,
+   "avg_return_if_held_2y_pct": 1.93,
+   "avg_return_if_held_3y_pct": 1.97,
+   "avg_return_if_held_4y_pct": 1.99,
+   "avg_return_if_held_5y_pct": 2.02,
+   "avg_return_if_held_6y_pct": 2.05,
+   "avg_return_if_held_7y_pct": 2.09,
+   "avg_return_if_held_8y_pct": 2.14,
+   "avg_return_if_held_9y_pct": 2.18,
+   "avg_return_if_held_10y_pct": 2.22,
+   "amount_offered_sgd_m": 400,
+   "applied_within_limits_sgd_m": null,
+   "allotted_sgd_m": null,
    "full_allotment_up_to_sgd": null,
    "random_extra_500_pct": null,
    "source": "MAS Savings Bonds data; compiled by Numbers.sg"

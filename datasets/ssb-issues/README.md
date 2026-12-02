@@ -8,10 +8,10 @@ Every Singapore Savings Bond since the first in October 2015: its interest year 
 
 | | |
 |---|---|
-| Rows | 135 |
+| Rows | 136 |
 | Each row | One Savings Bond issue (one month's bond) |
-| Covers | 1 Oct 2015 to 1 Dec 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | 1 Oct 2015 to 4 Jan 2027 |
+| Rows last changed here | 2 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/rates/singapore-savings-bonds/](https://numbers.sg/rates/singapore-savings-bonds/) |
@@ -37,36 +37,36 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/ssb-issues.csv")`
 
 | Field | Value |
 |---|---|
-| `bond` | SBDEC26 |
-| `issue_code` | GX26120A |
-| `announced` | 2026-11-02 |
-| `last_day_to_apply` | 2026-11-25 |
-| `allotment_date` | 2026-11-26 |
-| `issue_date` | 2026-12-01 |
-| `maturity_date` | 2036-12-01 |
-| `year1_interest_pct` | 1.83 |
-| `year2_interest_pct` | 1.99 |
-| `year3_interest_pct` | 2.17 |
-| `year4_interest_pct` | 2.35 |
-| `year5_interest_pct` | 2.47 |
-| `year6_interest_pct` | 2.52 |
-| `year7_interest_pct` | 2.57 |
-| `year8_interest_pct` | 2.63 |
-| `year9_interest_pct` | 2.71 |
-| `year10_interest_pct` | 2.83 |
-| `avg_return_if_held_1y_pct` | 1.83 |
-| `avg_return_if_held_2y_pct` | 1.91 |
-| `avg_return_if_held_3y_pct` | 1.99 |
-| `avg_return_if_held_4y_pct` | 2.08 |
-| `avg_return_if_held_5y_pct` | 2.16 |
-| `avg_return_if_held_6y_pct` | 2.21 |
-| `avg_return_if_held_7y_pct` | 2.26 |
-| `avg_return_if_held_8y_pct` | 2.3 |
-| `avg_return_if_held_9y_pct` | 2.34 |
-| `avg_return_if_held_10y_pct` | 2.39 |
-| `amount_offered_sgd_m` | 500 |
-| `applied_within_limits_sgd_m` | 249.9245 |
-| `allotted_sgd_m` | 249.9245 |
+| `bond` | SBJAN27 |
+| `issue_code` | GX27010V |
+| `announced` | 2026-12-01 |
+| `last_day_to_apply` | 2026-12-28 |
+| `allotment_date` | 2026-12-29 |
+| `issue_date` | 2027-01-04 |
+| `maturity_date` | 2037-01-01 |
+| `year1_interest_pct` | 1.87 |
+| `year2_interest_pct` | 2 |
+| `year3_interest_pct` | 2.04 |
+| `year4_interest_pct` | 2.06 |
+| `year5_interest_pct` | 2.13 |
+| `year6_interest_pct` | 2.25 |
+| `year7_interest_pct` | 2.35 |
+| `year8_interest_pct` | 2.46 |
+| `year9_interest_pct` | 2.55 |
+| `year10_interest_pct` | 2.64 |
+| `avg_return_if_held_1y_pct` | 1.87 |
+| `avg_return_if_held_2y_pct` | 1.93 |
+| `avg_return_if_held_3y_pct` | 1.97 |
+| `avg_return_if_held_4y_pct` | 1.99 |
+| `avg_return_if_held_5y_pct` | 2.02 |
+| `avg_return_if_held_6y_pct` | 2.05 |
+| `avg_return_if_held_7y_pct` | 2.09 |
+| `avg_return_if_held_8y_pct` | 2.14 |
+| `avg_return_if_held_9y_pct` | 2.18 |
+| `avg_return_if_held_10y_pct` | 2.22 |
+| `amount_offered_sgd_m` | 400 |
+| `applied_within_limits_sgd_m` | (empty) |
+| `allotted_sgd_m` | (empty) |
 | `full_allotment_up_to_sgd` | (empty) |
 | `random_extra_500_pct` | (empty) |
 | `source` | MAS Savings Bonds data; compiled by Numbers.sg |
@@ -131,7 +131,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -146,7 +146,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore Savings Bonds: rates and results}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/rates/singapore-savings-bonds/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-02; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
