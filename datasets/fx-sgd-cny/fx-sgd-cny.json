@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1993-06-04",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
  "fields": [
   {
@@ -58,14 +58,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/sgd-to-cny/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-04 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-cny/",
  "method": "https://numbers.sg/currency/sgd-to-cny/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-cny",
- "hash": "sha256:392f8b13ad02260d917c4ffa63aab864e003aa302cc3588bc6d7831b1dcf4b08",
- "rows_updated": "2026-12-02",
+ "hash": "sha256:deaddbc29798568b81bdded50e32cf208470a10e6d30b9974bfe83b67979d618",
+ "rows_updated": "2026-12-04",
  "data": [
   {
    "date": "1993-06-04",
@@ -39095,6 +39095,12 @@
    "date": "2026-12-02",
    "cny_per_sgd": 5.149331,
    "sgd_per_100_cny": 19.42,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-03",
+   "cny_per_sgd": 5.144033,
+   "sgd_per_100_cny": 19.44,
    "source": "MAS"
   }
  ]

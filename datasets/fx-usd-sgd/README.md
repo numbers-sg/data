@@ -8,10 +8,10 @@ Singapore dollars per US dollar and US dollars per Singapore dollar since 1981: 
 
 | | |
 |---|---|
-| Rows | 8,545 |
+| Rows | 8,546 |
 | Each row | One working day (one week from 1988 to 2002) |
-| Covers | 2 Jan 1981 to 2 Dec 2026 |
-| Rows last changed here | 2 Dec 2026 |
+| Covers | 2 Jan 1981 to 3 Dec 2026 |
+| Rows last changed here | 4 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS), Federal Reserve Board |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/usd-to-sgd/](https://numbers.sg/currency/usd-to-sgd/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-usd-sgd.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-02 |
-| `sgd_per_usd` | 1.294 |
-| `usd_per_sgd` | 0.772798 |
+| `date` | 2026-12-03 |
+| `sgd_per_usd` | 1.2951 |
+| `usd_per_sgd` | 0.772141 |
 | `source` | MAS |
 
 ## Fields
@@ -72,7 +72,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2026-12-04 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 > Source: Board of Governors of the Federal Reserve System (H.10)
 
@@ -89,7 +89,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{US dollar to Singapore dollar, daily since 1981}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/usd-to-sgd/}},
-  note = {Rows last changed 2026-12-02; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-04; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

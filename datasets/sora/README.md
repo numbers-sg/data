@@ -8,10 +8,10 @@ The Singapore Overnight Rate Average for every business day since July 2005, wit
 
 | | |
 |---|---|
-| Rows | 5,376 |
+| Rows | 5,377 |
 | Each row | One business day (the value date) |
-| Covers | 1 Jul 2005 to 1 Dec 2026 |
-| Rows last changed here | 2 Dec 2026 |
+| Covers | 1 Jul 2005 to 2 Dec 2026 |
+| Rows last changed here | 4 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/rates/sora/](https://numbers.sg/rates/sora/) |
@@ -37,15 +37,15 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/sora.csv")`
 
 | Field | Value |
 |---|---|
-| `value_date` | 2026-12-01 |
-| `publication_date` | 2026-12-02 |
-| `sora_pct` | 1.3657 |
-| `sora_index` | 1.127461012 |
-| `compounded_1m_pct` | 1.5764 |
-| `compounded_3m_pct` | 1.3928 |
-| `compounded_6m_pct` | 1.2932 |
-| `volume_sgd_m` | 2827 |
-| `highest_rate_pct` | 1.6 |
+| `value_date` | 2026-12-02 |
+| `publication_date` | 2026-12-03 |
+| `sora_pct` | 1.4008 |
+| `sora_index` | 1.1275042818 |
+| `compounded_1m_pct` | 1.5759 |
+| `compounded_3m_pct` | 1.3943 |
+| `compounded_6m_pct` | 1.2958 |
+| `volume_sgd_m` | 3165 |
+| `highest_rate_pct` | 1.5 |
 | `lowest_rate_pct` | 0.8 |
 | `source` | MAS Domestic Interest Rates; compiled by Numbers.sg |
 
@@ -85,7 +85,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Domestic Interest Rates (SORA) accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Domestic Interest Rates (SORA) accessed on 2026-12-04 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -100,7 +100,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{SORA and Compounded SORA, daily}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/rates/sora/}},
-  note = {Rows last changed 2026-12-02; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-04; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

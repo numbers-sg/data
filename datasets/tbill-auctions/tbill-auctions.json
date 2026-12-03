@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1987-05-25",
-  "to": "2026-11-19"
+  "to": "2026-12-03"
  },
  "fields": [
   {
@@ -152,14 +152,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/rates/t-bills/), CC BY 4.0",
   "notices": [
-   "Contains information from SGS auction results and issuance calendar accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from SGS auction results and issuance calendar accessed on 2026-12-04 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/rates/t-bills/",
  "method": "https://numbers.sg/rates/t-bills/#method",
  "api": "https://numbers.sg/api/v1/tbill-auctions",
- "hash": "sha256:ec995e6f11863242696c02175abf9097a02c62c28b9f21b0d041da91f5312359",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:0978e3515dd2a511fa7b1dfd27a12f2bcb45f47c9b9ea2b7b1cc5285efd7c978",
+ "rows_updated": "2026-12-04",
  "data": [
   {
    "auction_date": "1987-05-25",
@@ -6676,6 +6676,25 @@
    "bid_to_cover": 1.99,
    "non_competitive_filled_pct": 100,
    "competitive_at_cutoff_filled_pct": 90.91,
+   "source": "MAS SGS auction results; compiled by Numbers.sg"
+  },
+  {
+   "auction_date": "2026-12-03",
+   "tbill": "6-month",
+   "issue_code": "BS26124E",
+   "issue_date": "2026-12-08",
+   "maturity_date": "2027-06-08",
+   "days": 182,
+   "cutoff_yield_pct": 2.09,
+   "cutoff_price_sgd_per_100": 98.958,
+   "yield_on_cash_paid_pct": 2.11,
+   "median_yield_pct": 2.02,
+   "average_yield_pct": 1.94,
+   "amount_sold_sgd_m": 8500,
+   "bids_sgd_m": 16340.731,
+   "bid_to_cover": 1.92,
+   "non_competitive_filled_pct": 100,
+   "competitive_at_cutoff_filled_pct": 14.58,
    "source": "MAS SGS auction results; compiled by Numbers.sg"
   }
  ]
