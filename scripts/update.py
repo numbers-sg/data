@@ -338,6 +338,8 @@ curl -s {API}sora.csv        # every row, as CSV
 
 Google Sheets: `=IMPORTDATA("{API}coe-results.csv")` gives a table that refreshes itself.
 
+Worked examples, with charts: [numbers-sg/examples](https://github.com/numbers-sg/examples) has notebooks for SORA, T-bill yields and COE premiums that run in Colab as they are.
+
 [`index.json`](index.json) lists every dataset with its rows, dates and hash. [`datapackage.json`](datapackage.json) describes the CSVs in the [Frictionless](https://frictionlessdata.io/) standard, so `frictionless` and pandas read them with their types.
 
 ## Freshness and changes
