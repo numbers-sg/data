@@ -117,6 +117,8 @@ Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/coe-results.csv")` gives 
 
 Worked examples, with charts: [numbers-sg/examples](https://github.com/numbers-sg/examples) has notebooks for SORA, T-bill yields and COE premiums that run in Colab as they are.
 
+Also on the [Hugging Face Hub](https://huggingface.co/numbers-sg) (`load_dataset("numbers-sg/singapore-sora")`) and on [Kaggle](https://www.kaggle.com/greencalculus/datasets), both refreshed monthly from this repository.
+
 [`index.json`](index.json) lists every dataset with its rows, dates and hash. [`datapackage.json`](datapackage.json) describes the CSVs in the [Frictionless](https://frictionlessdata.io/) standard, so `frictionless` and pandas read them with their types.
 
 ## Freshness and changes
