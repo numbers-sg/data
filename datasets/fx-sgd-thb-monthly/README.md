@@ -59,7 +59,9 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-thb/#method](ht
 
 ## Corrections
 
-None so far for this dataset or its page. Every correction on the site is listed on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
+
+- **4 Dec 2026:** SGD to THB: our Thailand list called the proposed entry fee ฿300. That was the earlier plan, for air arrivals only; since August the tourism ministry has proposed a flat ฿450 for every foreign visitor, by air, land or sea (about S$17 at today’s rate). It is still a draft: it needs the National Tourism Policy Committee and the Cabinet, and air arrivals would only pay from 180 days after it is published in the Royal Gazette. The list now gives ฿450, quotes Thailand’s government and links it.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
