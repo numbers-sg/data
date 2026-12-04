@@ -46,8 +46,8 @@ jobs:
           git pull -q --ff-only || true
           zip -qr "numbers-sg-data-$tag.zip" datasets index.json datapackage.json LICENSE README.md CITATION.cff
           rows=$(python3 -c "import json;d=json.load(open('index.json'));L=d if isinstance(d,list) else d.get('datasets',[]);print(f\"{sum(x.get('rows',0) for x in L):,}\")" 2>/dev/null || echo "?")
-          month="$(TZ=Asia/Singapore date '+%B %Y')"
-          printf '%s\n' "Monthly snapshot of every dataset as it stood at the start of $month: $rows rows, CSV + JSON + Frictionless datapackage." "" \
+          month="$(TZ=Asia/Singapore date '+%B %Y')"; day="$(TZ=Asia/Singapore date '+%-d %B %Y')"
+          printf '%s\n' "Monthly snapshot of every dataset as it stood on $day: $rows rows, CSV + JSON + Frictionless datapackage." "" \
             "- Fresh rows every day: the free API, no key: https://numbers.sg/developers/" \
             "- Cite: https://doi.org/10.5281/zenodo.24576628 (yearly archive on Zenodo)" \
             "- What changed and every correction: https://numbers.sg/corrections/" "" \
