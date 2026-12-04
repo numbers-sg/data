@@ -36,3 +36,20 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Data: ${{ steps.build.outputs.changed }} ($(TZ=Asia/Singapore date +%F))"
           git push
+      - name: Monthly release (first run of each month, Singapore time)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(TZ=Asia/Singapore date +%Y.%m)"
+          if [ "$(TZ=Asia/Singapore date +%d)" != "01" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then exit 0; fi
+          gh release view "$tag" >/dev/null 2>&1 && { echo "$tag exists"; exit 0; }
+          git pull -q --ff-only || true
+          zip -qr "numbers-sg-data-$tag.zip" datasets index.json datapackage.json LICENSE README.md CITATION.cff
+          rows=$(python3 -c "import json;d=json.load(open('index.json'));L=d if isinstance(d,list) else d.get('datasets',[]);print(f\"{sum(x.get('rows',0) for x in L):,}\")" 2>/dev/null || echo "?")
+          month="$(TZ=Asia/Singapore date '+%B %Y')"
+          printf '%s\n' "Monthly snapshot of every dataset as it stood at the start of $month: $rows rows, CSV + JSON + Frictionless datapackage." "" \
+            "- Fresh rows every day: the free API, no key: https://numbers.sg/developers/" \
+            "- Cite: https://doi.org/10.5281/zenodo.24576628 (yearly archive on Zenodo)" \
+            "- What changed and every correction: https://numbers.sg/corrections/" "" \
+            "Licence: CC BY 4.0. Credit Numbers.sg and the publisher named in each dataset's README." > notes.md
+          gh release create "$tag" "numbers-sg-data-$tag.zip" --title "Numbers.sg open data, $month" --notes-file notes.md --latest
