@@ -8,9 +8,9 @@ Ringgit per Singapore dollar each working day since 1999, from our cross of the 
 
 | | |
 |---|---|
-| Rows | 7,149 |
+| Rows | 7,150 |
 | Each row | One working day |
-| Covers | 4 Jan 1999 to 2 Dec 2026 |
+| Covers | 4 Jan 1999 to 3 Dec 2026 |
 | Rows last changed here | 4 Dec 2026 |
 | Source | European Central Bank, Bank Negara Malaysia (BNM) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-myr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-02 |
-| `myr_per_sgd_ecb_cross` | 3.21551 |
-| `myr_per_sgd_bnm_noon_middle` | 3.2126 |
+| `date` | 2026-12-03 |
+| `myr_per_sgd_ecb_cross` | 3.222103 |
+| `myr_per_sgd_bnm_noon_middle` | 3.2236 |
 
 ## Fields
 

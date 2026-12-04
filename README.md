@@ -1,10 +1,10 @@
 # Singapore rates and prices: open data from Numbers.sg
 
-[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![29 datasets](https://img.shields.io/badge/datasets-29-13233A) ![98,658 rows](https://img.shields.io/badge/rows-98,658-13233A) ![Rows last changed 2026-12-04](https://img.shields.io/badge/rows_last_changed-2026--12--04-13233A)
+[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![29 datasets](https://img.shields.io/badge/datasets-29-13233A) ![98,660 rows](https://img.shields.io/badge/rows-98,660-13233A) ![Rows last changed 2026-12-04](https://img.shields.io/badge/rows_last_changed-2026--12--04-13233A)
 
 29 datasets of Singapore interest rates and government bonds (SORA, T-bills, Singapore Savings Bonds), COE bidding results, CPF figures, income tax rates, inflation and exchange rates for the Singapore dollar, as CSV and JSON. Each is read from the agency or bank that publishes it, checked against the page it appears on, and free to use under [CC BY 4.0](LICENSE).
 
-98,658 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 4 Dec 2026.
+98,660 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 4 Dec 2026.
 
 This repository is a copy of the [Numbers.sg data API](https://numbers.sg/developers/), refreshed every night at 00:20 Singapore time and committed only when the rows change. For the freshest numbers, use the API: it is free and needs no key, and every answer says when we last read the source.
 
@@ -37,7 +37,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 |---|---|---:|---|---|
 | [Singapore Savings Bonds: rates and results](datasets/ssb-issues/) | `ssb-issues` | 136 | 1 Oct 2015 to 4 Jan 2027 | 2 Dec 2026 |
 | [Singapore T-bill auction results](datasets/tbill-auctions/) | `tbill-auctions` | 344 | 25 May 1987 to 3 Dec 2026 | 4 Dec 2026 |
-| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,377 | 1 Jul 2005 to 2 Dec 2026 | 4 Dec 2026 |
+| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,378 | 1 Jul 2005 to 3 Dec 2026 | 4 Dec 2026 |
 
 ### Cars
 
@@ -79,7 +79,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 | [Singapore dollar to Japanese yen, monthly averages since 1988](datasets/fx-sgd-jpy-monthly/) | `fx-sgd-jpy-monthly` | 466 | Jan 1988 to Oct 2026 | 27 Nov 2026 |
 | [Singapore dollar to Japanese yen, since 1988 (daily from 2003)](datasets/fx-sgd-jpy/) | `fx-sgd-jpy` | 6,787 | 8 Jan 1988 to 3 Dec 2026 | 4 Dec 2026 |
 | [Singapore dollar to Korean won, daily since 1981](datasets/fx-sgd-krw/) | `fx-sgd-krw` | 11,413 | 13 Apr 1981 to 3 Dec 2026 | 4 Dec 2026 |
-| [Singapore dollar to Malaysian ringgit, daily since 1999](datasets/fx-sgd-myr/) | `fx-sgd-myr` | 7,149 | 4 Jan 1999 to 2 Dec 2026 | 4 Dec 2026 |
+| [Singapore dollar to Malaysian ringgit, daily since 1999](datasets/fx-sgd-myr/) | `fx-sgd-myr` | 7,150 | 4 Jan 1999 to 3 Dec 2026 | 4 Dec 2026 |
 | [Singapore dollar to Malaysian ringgit, monthly averages since 1988](datasets/fx-sgd-myr-monthly/) | `fx-sgd-myr-monthly` | 466 | Jan 1988 to Oct 2026 | 27 Nov 2026 |
 | [Singapore dollar to Philippine peso, daily since 1999](datasets/fx-sgd-php/) | `fx-sgd-php` | 7,029 | 4 Jan 1999 to 3 Dec 2026 | 4 Dec 2026 |
 | [Singapore dollar to Philippine peso, monthly averages since 2003](datasets/fx-sgd-php-monthly/) | `fx-sgd-php-monthly` | 287 | Jan 2003 to Nov 2026 | 1 Dec 2026 |

@@ -8,9 +8,9 @@ The Singapore Overnight Rate Average for every business day since July 2005, wit
 
 | | |
 |---|---|
-| Rows | 5,377 |
+| Rows | 5,378 |
 | Each row | One business day (the value date) |
-| Covers | 1 Jul 2005 to 2 Dec 2026 |
+| Covers | 1 Jul 2005 to 3 Dec 2026 |
 | Rows last changed here | 4 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -37,16 +37,16 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/sora.csv")`
 
 | Field | Value |
 |---|---|
-| `value_date` | 2026-12-02 |
-| `publication_date` | 2026-12-03 |
-| `sora_pct` | 1.4008 |
-| `sora_index` | 1.1275042818 |
-| `compounded_1m_pct` | 1.5759 |
-| `compounded_3m_pct` | 1.3943 |
-| `compounded_6m_pct` | 1.2958 |
-| `volume_sgd_m` | 3165 |
-| `highest_rate_pct` | 1.5 |
-| `lowest_rate_pct` | 0.8 |
+| `value_date` | 2026-12-03 |
+| `publication_date` | 2026-12-04 |
+| `sora_pct` | 1.4287 |
+| `sora_index` | 1.1275484151 |
+| `compounded_1m_pct` | 1.5779 |
+| `compounded_3m_pct` | 1.3966 |
+| `compounded_6m_pct` | 1.2982 |
+| `volume_sgd_m` | 2566 |
+| `highest_rate_pct` | 1.65 |
+| `lowest_rate_pct` | 0.75 |
 | `source` | MAS Domestic Interest Rates; compiled by Numbers.sg |
 
 ## Fields
