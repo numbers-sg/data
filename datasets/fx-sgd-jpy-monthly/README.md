@@ -63,7 +63,7 @@ Each mistake found in this dataset or on its page, newest first. The same list i
 
 - **26 Nov 2026:** SGD to JPY: 466 monthly averages from January 1988 now sit under the daily rates in the CSV. They put the yen at its dearest in April 1995, 59.74 yen to the Singapore dollar, and at its cheapest in July 2026, 125.82; October averaged 123.40. Until this fix the note described those months without the file holding them, and the chart’s key listed a line it didn’t show.
 - **7 Nov 2026:** SGD to JPY: the page called MAS’s figures daily all the way back to 1988. MAS published the yen rate once a week until the end of 2002 and every working day from January 2003. The chart, the year-by-year table, the records and the rate-on-a-date tool now say which, and a date before 2003 shows that week’s figure. The rates themselves were right.
-- **2 Nov 2026:** on our SGD to JPY page, under “Is today’s rate good?”, the sentence on changing yen into S$ said your yen bought fewer S$ today than on a share of days, but gave the share of days on which they bought fewer S$ than today, the opposite. It now gives the right share. The table beside it and the figures for changing S$ into yen were right.
+- **2 Nov 2026:** Corrected on SGD to JPY: the same flipped share of days as on our rupee and yuan pages, in the sentence on changing yen into S$. Fixed; the table beside it and the S$-to-yen figures were right.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

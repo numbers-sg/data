@@ -8,10 +8,10 @@ Yuan per Singapore dollar and Singapore dollars per 100 yuan, each working day f
 
 | | |
 |---|---|
-| Rows | 6,507 |
+| Rows | 6,508 |
 | Each row | One working day (one week before 2003) |
-| Covers | 4 Jun 1993 to 4 Dec 2026 |
-| Rows last changed here | 5 Dec 2026 |
+| Covers | 4 Jun 1993 to 7 Dec 2026 |
+| Rows last changed here | 8 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-cny/](https://numbers.sg/currency/sgd-to-cny/) |
@@ -37,7 +37,7 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-cny.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-04 |
+| `date` | 2026-12-07 |
 | `cny_per_sgd` | 5.14668 |
 | `sgd_per_100_cny` | 19.43 |
 | `source` | MAS |
@@ -63,7 +63,7 @@ Each mistake found in this dataset or on its page, newest first. The same list i
 
 - **26 Nov 2026:** SGD to CNY: the CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures. A Singapore dollar bought the most yuan in that first month (6.55) and the fewest in March 2009 (4.47); October 2026 averaged 5.22. The file’s note had promised these months before they were in it, and the chart’s key named a SingStat line that was never drawn.
 - **7 Nov 2026:** SGD to CNY: the page called MAS’s figures daily back to 1993; they were weekly until the end of 2002. The highest rate on record, 6.7476 yuan for S$1, was labelled a SingStat monthly average; it is MAS’s weekly figure for 18 June 1993, and the page now says so. The whole-record row in “Is today’s rate good?” now counts working days from 2003 only, so it no longer mixes weekly and daily figures.
-- **2 Nov 2026:** on our SGD to CNY page, under “Is today’s rate good?”, the sentence on changing yuan into S$ said your yuan bought fewer S$ today than on a share of days, but gave the share of days on which they bought fewer S$ than today, the opposite. It now gives the right share. The table beside it and the figures for changing S$ into yuan were right.
+- **2 Nov 2026:** Corrected on SGD to CNY: the yuan-to-S$ sentence under “Is today’s rate good?” flipped its share of days, counting days the yuan bought fewer S$ than today instead of more. It now reads correctly; the table and the S$-to-yuan figures were never wrong.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -75,7 +75,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-05 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-08 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -90,7 +90,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Chinese yuan, since 1993 (daily from 2003)}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-cny/}},
-  note = {Rows last changed 2026-12-05; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-08; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

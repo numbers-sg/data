@@ -8,10 +8,10 @@ Yen per Singapore dollar and Singapore dollars per 100 yen, each working day fro
 
 | | |
 |---|---|
-| Rows | 6,788 |
+| Rows | 6,789 |
 | Each row | One working day (one week before 2003) |
-| Covers | 8 Jan 1988 to 4 Dec 2026 |
-| Rows last changed here | 5 Dec 2026 |
+| Covers | 8 Jan 1988 to 7 Dec 2026 |
+| Rows last changed here | 8 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-jpy/](https://numbers.sg/currency/sgd-to-jpy/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-jpy.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-04 |
-| `jpy_per_sgd` | 124.161907 |
-| `sgd_per_100_jpy` | 0.8054 |
+| `date` | 2026-12-07 |
+| `jpy_per_sgd` | 124.192747 |
+| `sgd_per_100_jpy` | 0.8052 |
 | `source` | MAS |
 
 ## Fields
@@ -63,7 +63,7 @@ Each mistake found in this dataset or on its page, newest first. The same list i
 
 - **26 Nov 2026:** SGD to JPY: 466 monthly averages from January 1988 now sit under the daily rates in the CSV. They put the yen at its dearest in April 1995, 59.74 yen to the Singapore dollar, and at its cheapest in July 2026, 125.82; October averaged 123.40. Until this fix the note described those months without the file holding them, and the chart’s key listed a line it didn’t show.
 - **7 Nov 2026:** SGD to JPY: the page called MAS’s figures daily all the way back to 1988. MAS published the yen rate once a week until the end of 2002 and every working day from January 2003. The chart, the year-by-year table, the records and the rate-on-a-date tool now say which, and a date before 2003 shows that week’s figure. The rates themselves were right.
-- **2 Nov 2026:** on our SGD to JPY page, under “Is today’s rate good?”, the sentence on changing yen into S$ said your yen bought fewer S$ today than on a share of days, but gave the share of days on which they bought fewer S$ than today, the opposite. It now gives the right share. The table beside it and the figures for changing S$ into yen were right.
+- **2 Nov 2026:** Corrected on SGD to JPY: the same flipped share of days as on our rupee and yuan pages, in the sentence on changing yen into S$. Fixed; the table beside it and the S$-to-yen figures were right.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -75,7 +75,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Japanese yen, since 1988 (daily from 2003) accessed on 2026-12-05 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Japanese yen, since 1988 (daily from 2003) accessed on 2026-12-08 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -90,7 +90,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Japanese yen, since 1988 (daily from 2003)}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-jpy/}},
-  note = {Rows last changed 2026-12-05; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-08; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

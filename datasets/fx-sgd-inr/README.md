@@ -8,10 +8,10 @@ Rupees per Singapore dollar and Singapore dollars per 100 rupees, each working d
 
 | | |
 |---|---|
-| Rows | 5,252 |
+| Rows | 5,253 |
 | Each row | One working day |
-| Covers | 3 Jan 2006 to 4 Dec 2026 |
-| Rows last changed here | 5 Dec 2026 |
+| Covers | 3 Jan 2006 to 7 Dec 2026 |
+| Rows last changed here | 8 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-inr/](https://numbers.sg/currency/sgd-to-inr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-inr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-04 |
-| `inr_per_sgd` | 71.684588 |
-| `sgd_per_100_inr` | 1.395 |
+| `date` | 2026-12-07 |
+| `inr_per_sgd` | 71.705148 |
+| `sgd_per_100_inr` | 1.3946 |
 | `source` | MAS |
 
 ## Fields
@@ -63,7 +63,7 @@ Each mistake found in this dataset or on its page, newest first. The same list i
 
 - **26 Nov 2026:** SGD to INR: the CSV gains 250 months of averages from January 2006, and the rupee’s long slide is plain in them: 27.18 rupees to the Singapore dollar that first month, a low of 26.54 in June 2007, and a record 75.00 in September 2026. The note had claimed these months were already included, and the chart’s key carried a SingStat entry with nothing drawn; both now match.
 - **7 Nov 2026:** SGD to INR: the summary and search description said the page had every day since 2008. MAS’s daily rupee rate begins on 3 January 2006, and the page now says so. A record date read “In 3 January”; it now reads “On”.
-- **2 Nov 2026:** on our SGD to INR page, under “Is today’s rate good?”, the sentence on changing rupees into S$ said your rupees bought fewer S$ today than on a share of days, but gave the share of days on which they bought fewer S$ than today, the opposite. It now gives the right share. The table beside it and the figures for changing S$ into rupees were right.
+- **2 Nov 2026:** Corrected on SGD to INR, under “Is today’s rate good?”: for changing rupees into S$, we gave the share of days your rupees bought fewer S$ than today, when the sentence asked for the opposite. The share is now the right way round. The table beside it and the S$-to-rupee figures were right.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -75,7 +75,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2026-12-05 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2026-12-08 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -90,7 +90,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Indian rupee, daily since 2006}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-inr/}},
-  note = {Rows last changed 2026-12-05; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-08; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

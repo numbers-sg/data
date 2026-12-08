@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1981-01-02",
-  "to": "2026-12-04"
+  "to": "2026-12-07"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and Federal Reserve Board, compiled by Numbers.sg (numbers.sg/currency/sgd-to-thb/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Thai baht, daily since 1981 accessed on 2026-12-05 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from Singapore dollar to Thai baht, daily since 1981 accessed on 2026-12-08 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: Board of Governors of the Federal Reserve System (H.10)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-thb/",
  "method": "https://numbers.sg/currency/sgd-to-thb/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-thb",
- "hash": "sha256:11101f1d76a2a78d1d1ef6cf56f5a74bcc558487092b8bc4602184b91168fdd4",
- "rows_updated": "2026-12-05",
+ "hash": "sha256:5b09d245cedd792f2a2b6cce6be754f846949d69e9ceeb8c47f692b39632f68b",
+ "rows_updated": "2026-12-08",
  "data": [
   {
    "date": "1981-01-02",
@@ -68760,6 +68760,12 @@
    "date": "2026-12-04",
    "thb_per_sgd": 26.22882,
    "sgd_per_1000_thb": 38.126,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-07",
+   "thb_per_sgd": 26.137641,
+   "sgd_per_1000_thb": 38.259,
    "source": "MAS"
   }
  ]
