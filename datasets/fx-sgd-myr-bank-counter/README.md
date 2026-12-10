@@ -8,10 +8,10 @@ Bank Negara Malaysia's 11:30 am figures for the best counter rates selected Mala
 
 | | |
 |---|---|
-| Rows | 1,452 |
+| Rows | 1,454 |
 | Each row | One working day (BNM's 11:30 am figure) |
-| Covers | 4 Jan 2021 to 8 Dec 2026 |
-| Rows last changed here | 8 Dec 2026 |
+| Covers | 4 Jan 2021 to 10 Dec 2026 |
+| Rows last changed here | 10 Dec 2026 |
 | Source | Bank Negara Malaysia (BNM) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-myr/](https://numbers.sg/currency/sgd-to-myr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-myr-bank-counte
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-08 |
-| `banks_buy_myr_per_sgd` | 3.1951 |
-| `banks_sell_myr_per_sgd` | 3.2371 |
+| `date` | 2026-12-10 |
+| `banks_buy_myr_per_sgd` | 3.1676 |
+| `banks_sell_myr_per_sgd` | 3.2096 |
 
 ## Fields
 
@@ -84,7 +84,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Malaysian banks' counter rates for the Singapore dollar, daily since 2021}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-myr/}},
-  note = {Rows last changed 2026-12-08; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-10; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
