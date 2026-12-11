@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1988-01-08",
-  "to": "2026-12-09"
+  "to": "2026-12-11"
  },
  "fields": [
   {
@@ -233,14 +233,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/), CC BY 4.0",
   "notices": [
-   "Contains information from MAS Exchange Rates accessed on 2026-12-10 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from MAS Exchange Rates accessed on 2026-12-11 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/",
  "method": "https://numbers.sg/currency/#method",
  "api": "https://numbers.sg/api/v1/mas-exchange-rates",
- "hash": "sha256:cc36752a5da662f7b58cc8e502747e32f97884507d33b3d9684696303c52e400",
- "rows_updated": "2026-12-10",
+ "hash": "sha256:2760b22ec7220c873970f282418ae717ab8dfe217f4c80cffdce5a19f542af3d",
+ "rows_updated": "2026-12-11",
  "data": [
   {
    "date": "1988-01-08",
@@ -170016,6 +170016,56 @@
    "sgd_per_100_thb": 3.8183,
    "sgd_per_100_aed": 35.21,
    "sgd_per_100_vnd": 0.004976
+  },
+  {
+   "date": "2026-12-10",
+   "frequency": "daily",
+   "sgd_per_eur": 1.4059,
+   "sgd_per_gbp": 1.6844,
+   "sgd_per_usd": 1.2919,
+   "sgd_per_100_aud": 85.14,
+   "sgd_per_100_cad": 90.36,
+   "sgd_per_100_cny": 19.37,
+   "sgd_per_100_hkd": 16.5,
+   "sgd_per_100_inr": 1.3976,
+   "sgd_per_100_idr": 0.007027,
+   "sgd_per_100_jpy": 0.8019,
+   "sgd_per_100_krw": 0.098,
+   "sgd_per_100_myr": 31.22,
+   "sgd_per_100_twd": 3.9085,
+   "sgd_per_100_nzd": 70.13,
+   "sgd_per_100_php": 2.0187,
+   "sgd_per_100_qar": 35.46,
+   "sgd_per_100_sar": 34.41,
+   "sgd_per_100_chf": 151.55,
+   "sgd_per_100_thb": 3.8205,
+   "sgd_per_100_aed": 35.18,
+   "sgd_per_100_vnd": 0.004977
+  },
+  {
+   "date": "2026-12-11",
+   "frequency": "daily",
+   "sgd_per_eur": 1.3985,
+   "sgd_per_gbp": 1.6755,
+   "sgd_per_usd": 1.2986,
+   "sgd_per_100_aud": 84.29,
+   "sgd_per_100_cad": 90.11,
+   "sgd_per_100_cny": 19.44,
+   "sgd_per_100_hkd": 16.58,
+   "sgd_per_100_inr": 1.3997,
+   "sgd_per_100_idr": 0.007047,
+   "sgd_per_100_jpy": 0.8035,
+   "sgd_per_100_krw": 0.0975,
+   "sgd_per_100_myr": 31.12,
+   "sgd_per_100_twd": 3.9252,
+   "sgd_per_100_nzd": 69.45,
+   "sgd_per_100_php": 2.0239,
+   "sgd_per_100_qar": 35.63,
+   "sgd_per_100_sar": 34.59,
+   "sgd_per_100_chf": 150.13,
+   "sgd_per_100_thb": 3.817,
+   "sgd_per_100_aed": 35.36,
+   "sgd_per_100_vnd": 0.004978
   }
  ]
 }

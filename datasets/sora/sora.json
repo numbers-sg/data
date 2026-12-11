@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2005-07-01",
-  "to": "2026-12-09"
+  "to": "2026-12-10"
  },
  "fields": [
   {
@@ -124,14 +124,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/rates/sora/), CC BY 4.0",
   "notices": [
-   "Contains information from Domestic Interest Rates (SORA) accessed on 2026-12-10 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Domestic Interest Rates (SORA) accessed on 2026-12-11 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/rates/sora/",
  "method": "https://numbers.sg/rates/sora/#method",
  "api": "https://numbers.sg/api/v1/sora",
- "hash": "sha256:ce27ca3d643a60c18541c83aaf575e9547771319d41e57c4900408d4fd9e4bee",
- "rows_updated": "2026-12-10",
+ "hash": "sha256:eddf857af6765a1252c52fec06bee359283bb695bcf6c810bbe8044a8ac74564",
+ "rows_updated": "2026-12-11",
  "data": [
   {
    "value_date": "2005-07-01",
@@ -70097,6 +70097,19 @@
    "volume_sgd_m": 1868,
    "highest_rate_pct": 1.75,
    "lowest_rate_pct": 0.8,
+   "source": "MAS Domestic Interest Rates; compiled by Numbers.sg"
+  },
+  {
+   "value_date": "2026-12-10",
+   "publication_date": "2026-12-11",
+   "sora_pct": 1.7556,
+   "sora_index": 1.1278941113,
+   "compounded_1m_pct": 1.5596,
+   "compounded_3m_pct": 1.4316,
+   "compounded_6m_pct": 1.3166,
+   "volume_sgd_m": 2383,
+   "highest_rate_pct": 2,
+   "lowest_rate_pct": 1,
    "source": "MAS Domestic Interest Rates; compiled by Numbers.sg"
   }
  ]

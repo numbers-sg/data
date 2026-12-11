@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1981-01-02",
-  "to": "2026-12-09"
+  "to": "2026-12-11"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and Federal Reserve Board, compiled by Numbers.sg (numbers.sg/currency/usd-to-sgd/), CC BY 4.0",
   "notices": [
-   "Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2026-12-10 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2026-12-11 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: Board of Governors of the Federal Reserve System (H.10)"
   ]
  },
  "page_url": "https://numbers.sg/currency/usd-to-sgd/",
  "method": "https://numbers.sg/currency/usd-to-sgd/#method",
  "api": "https://numbers.sg/api/v1/fx-usd-sgd",
- "hash": "sha256:8d49736d37c031bf5711bd2f12dad0c872947d90d19c8f434be203836246fe2e",
- "rows_updated": "2026-12-10",
+ "hash": "sha256:e4c36d4d8cbd5ec4f07fd95dcecc7a97a077cec5ac0f6a5ebe7337729d9f3ef3",
+ "rows_updated": "2026-12-11",
  "data": [
   {
    "date": "1981-01-02",
@@ -51372,6 +51372,18 @@
    "date": "2026-12-09",
    "sgd_per_usd": 1.2933,
    "usd_per_sgd": 0.773216,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-10",
+   "sgd_per_usd": 1.2919,
+   "usd_per_sgd": 0.774054,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-11",
+   "sgd_per_usd": 1.2986,
+   "usd_per_sgd": 0.77006,
    "source": "MAS"
   }
  ]
