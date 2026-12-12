@@ -85,7 +85,9 @@ How each figure is read and checked: [numbers.sg/rates/t-bills/#method](https://
 
 ## Corrections
 
-None so far for this dataset or its page. Every correction on the site is listed on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
+
+- **12 Dec 2026:** How soon after noon do T-bill results appear? MAS gives “about an hour” on one page and “typically 2 hours” on another, and ours had repeated one in some places and the other elsewhere. It now reads one to two hours throughout. On 4 November, 19 November and 3 December the cut-off yield was there when we looked at 2:10 pm.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
