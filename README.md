@@ -1,10 +1,10 @@
 # Singapore rates and prices: open data from Numbers.sg
 
-[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![31 datasets](https://img.shields.io/badge/datasets-31-13233A) ![99,671 rows](https://img.shields.io/badge/rows-99,671-13233A) ![Rows last changed 2026-12-14](https://img.shields.io/badge/rows_last_changed-2026--12--14-13233A)
+[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![31 datasets](https://img.shields.io/badge/datasets-31-13233A) ![99,672 rows](https://img.shields.io/badge/rows-99,672-13233A) ![Rows last changed 2026-12-14](https://img.shields.io/badge/rows_last_changed-2026--12--14-13233A)
 
 31 datasets of Singapore interest rates and government bonds (SORA, T-bills, Singapore Savings Bonds), COE bidding results, CPF figures, income tax rates, inflation and exchange rates for the Singapore dollar, as CSV and JSON. Each is read from the agency or bank that publishes it, checked against the page it appears on, and free to use under [CC BY 4.0](LICENSE).
 
-99,671 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 14 Dec 2026.
+99,672 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 14 Dec 2026.
 
 This repository is a copy of the [Numbers.sg data API](https://numbers.sg/developers/), refreshed every night at 00:20 Singapore time and committed only when the rows change. For the freshest numbers, use the API: it is free and needs no key, and every answer says when we last read the source.
 
@@ -67,7 +67,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 
 | Dataset | Id | Rows | Covers | Rows last changed |
 |---|---|---:|---|---|
-| [Malaysian banks' counter rates for the Singapore dollar, daily since 2021](datasets/fx-sgd-myr-bank-counter/) | `fx-sgd-myr-bank-counter` | 1,455 | 4 Jan 2021 to 11 Dec 2026 | 11 Dec 2026 |
+| [Malaysian banks' counter rates for the Singapore dollar, daily since 2021](datasets/fx-sgd-myr-bank-counter/) | `fx-sgd-myr-bank-counter` | 1,456 | 4 Jan 2021 to 14 Dec 2026 | 14 Dec 2026 |
 | [Singapore dollar to Chinese yuan, monthly averages since 1993](datasets/fx-sgd-cny-monthly/) | `fx-sgd-cny-monthly` | 401 | Jun 1993 to Oct 2026 | 27 Nov 2026 |
 | [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/) | `fx-sgd-cny` | 6,512 | 4 Jun 1993 to 11 Dec 2026 | 11 Dec 2026 |
 | [Singapore dollar to euro, daily since 1999](datasets/fx-sgd-eur/) | `fx-sgd-eur` | 7,035 | 4 Jan 1999 to 11 Dec 2026 | 11 Dec 2026 |
@@ -153,6 +153,8 @@ GitHub's "Cite this repository" button uses [`CITATION.cff`](CITATION.cff). Each
 These datasets rest on at least one source whose terms grant no reuse beyond personal use. We publish their figures as facts on Numbers.sg and in the API, but we don't redistribute the whole series here. Read each source's terms before republishing:
 
 - Additional Buyer's Stamp Duty (ABSD) rates, since 2011: [`https://numbers.sg/api/v1/absd-rates`](https://numbers.sg/api/v1/absd-rates)
+- Average fixed deposit rate in Singapore, by day: [`https://numbers.sg/api/v1/fixed-deposit-average-daily`](https://numbers.sg/api/v1/fixed-deposit-average-daily)
+- Average fixed deposit rate in Singapore, by month: [`https://numbers.sg/api/v1/fixed-deposit-average`](https://numbers.sg/api/v1/fixed-deposit-average)
 - Buyer's Stamp Duty (BSD) rates, since 2013: [`https://numbers.sg/api/v1/bsd-rates`](https://numbers.sg/api/v1/bsd-rates)
 - COE bidding results, May 1990 to 2009: [`https://numbers.sg/api/v1/coe-results-early`](https://numbers.sg/api/v1/coe-results-early)
 - CPF contribution rate tables, this year and next: [`https://numbers.sg/api/v1/cpf-contribution-tables`](https://numbers.sg/api/v1/cpf-contribution-tables)
@@ -160,6 +162,7 @@ These datasets rest on at least one source whose terms grant no reuse beyond per
 - CPF interest rates, since 1955: [`https://numbers.sg/api/v1/cpf-interest-rates`](https://numbers.sg/api/v1/cpf-interest-rates)
 - CPF retirement sums (BRS, FRS, ERS), since 2003: [`https://numbers.sg/api/v1/cpf-retirement-sums`](https://numbers.sg/api/v1/cpf-retirement-sums)
 - Every ABSD change, with the government's reasons: [`https://numbers.sg/api/v1/absd-changes`](https://numbers.sg/api/v1/absd-changes)
+- Gold prices in Singapore at UOB and Mustafa, daily: [`https://numbers.sg/api/v1/gold-daily`](https://numbers.sg/api/v1/gold-daily)
 - New vehicle number series opened for bidding since 2019: [`https://numbers.sg/api/v1/vehicle-number-series`](https://numbers.sg/api/v1/vehicle-number-series)
 - Singapore household electricity tariff, quarterly since 2005: [`https://numbers.sg/api/v1/electricity-tariff`](https://numbers.sg/api/v1/electricity-tariff)
 
