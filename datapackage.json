@@ -1203,6 +1203,60 @@
    }
   },
   {
+   "name": "gold-monthly",
+   "path": "datasets/gold-monthly/gold-monthly.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "title": "Gold price in Singapore dollars a gram, monthly since 1988",
+   "description": "The World Bank's monthly average gold price in US$ a troy ounce, converted to Singapore dollars a gram at SingStat's monthly average S$ per US$ rate, every month since January 1988. The conversion is ours; both inputs are open data.",
+   "homepage": "https://numbers.sg/prices/gold/",
+   "sources": [
+    {
+     "title": "World Bank",
+     "path": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    {
+     "title": "Department of Statistics (SingStat)",
+     "path": "https://www.singstat.gov.sg/"
+    }
+   ],
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "month",
+      "type": "yearmonth",
+      "description": "The month the averages are for."
+     },
+     {
+      "name": "sgd_per_gram",
+      "type": "number",
+      "description": "The world gold price in Singapore dollars a gram: the World Bank's US$ an ounce times SingStat's S$ per US$, divided by 31.1034768 grams in a troy ounce, rounded to the cent. A guide to the world price, not a shop's price: shops sell above it and buy below it."
+     },
+     {
+      "name": "usd_per_troy_ounce",
+      "type": "number",
+      "description": "The World Bank's monthly average gold price (Commodity Price Data, the Pink Sheet)."
+     },
+     {
+      "name": "sgd_per_usd",
+      "type": "number",
+      "description": "SingStat's monthly average exchange rate (table M700051)."
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
    "name": "income-tax-rates",
    "path": "datasets/income-tax-rates/income-tax-rates.csv",
    "format": "csv",

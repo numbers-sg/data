@@ -1,10 +1,10 @@
 # Singapore rates and prices: open data from Numbers.sg
 
-[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![29 datasets](https://img.shields.io/badge/datasets-29-13233A) ![98,742 rows](https://img.shields.io/badge/rows-98,742-13233A) ![Rows last changed 2026-12-12](https://img.shields.io/badge/rows_last_changed-2026--12--12-13233A)
+[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![30 datasets](https://img.shields.io/badge/datasets-30-13233A) ![99,209 rows](https://img.shields.io/badge/rows-99,209-13233A) ![Rows last changed 2026-12-14](https://img.shields.io/badge/rows_last_changed-2026--12--14-13233A)
 
-29 datasets of Singapore interest rates and government bonds (SORA, T-bills, Singapore Savings Bonds), COE bidding results, CPF figures, income tax rates, inflation and exchange rates for the Singapore dollar, as CSV and JSON. Each is read from the agency or bank that publishes it, checked against the page it appears on, and free to use under [CC BY 4.0](LICENSE).
+30 datasets of Singapore interest rates and government bonds (SORA, T-bills, Singapore Savings Bonds), COE bidding results, CPF figures, income tax rates, inflation and exchange rates for the Singapore dollar, as CSV and JSON. Each is read from the agency or bank that publishes it, checked against the page it appears on, and free to use under [CC BY 4.0](LICENSE).
 
-98,742 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 12 Dec 2026.
+99,209 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 14 Dec 2026.
 
 This repository is a copy of the [Numbers.sg data API](https://numbers.sg/developers/), refreshed every night at 00:20 Singapore time and committed only when the rows change. For the freshest numbers, use the API: it is free and needs no key, and every answer says when we last read the source.
 
@@ -22,10 +22,10 @@ How each dataset is read is set out on its page, under "How we get these numbers
 ## Recent corrections
 
 - **12 Dec 2026**, [Singapore T-bill auction results](datasets/tbill-auctions/#corrections): How soon after noon do T-bill results appear?
-- **4 Dec 2026**, [Singapore dollar to Thai baht, daily since 1981](datasets/fx-sgd-thb/#corrections): SGD to THB: our Thailand list called the proposed entry fee ฿300.
-- **26 Nov 2026**, [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/#corrections): SGD to CNY: the CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures.
-- **26 Nov 2026**, [Singapore dollar to Indian rupee, daily since 2006](datasets/fx-sgd-inr/#corrections): SGD to INR: the CSV gains 250 months of averages from January 2006, and the rupee’s long slide is plain in them: 27.18 rupees to the Singapore dollar that first month, a low of 26.54 in June 2007, and a record 75.00 in September 2026.
-- **26 Nov 2026**, [Singapore dollar to Japanese yen, since 1988 (daily from 2003)](datasets/fx-sgd-jpy/#corrections): SGD to JPY: 466 monthly averages from January 1988 now sit under the daily rates in the CSV.
+- **4 Dec 2026**, [Singapore dollar to Thai baht, daily since 1981](datasets/fx-sgd-thb/#corrections): Our Thailand list called the proposed entry fee ฿300.
+- **26 Nov 2026**, [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/#corrections): The yuan CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures.
+- **26 Nov 2026**, [Singapore dollar to Indian rupee, daily since 2006](datasets/fx-sgd-inr/#corrections): The rupee CSV gains 250 months of averages from January 2006, and the rupee’s long slide is plain in them: 27.18 rupees to the Singapore dollar that first month, a low of 26.54 in June 2007, and a record 75.00 in September 2026.
+- **26 Nov 2026**, [Singapore dollar to Japanese yen, since 1988 (daily from 2003)](datasets/fx-sgd-jpy/#corrections): 466 monthly yen averages from January 1988 now sit under the daily rates in the CSV.
 
 Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml).
 
@@ -37,7 +37,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 |---|---|---:|---|---|
 | [Singapore Savings Bonds: rates and results](datasets/ssb-issues/) | `ssb-issues` | 136 | 1 Oct 2015 to 4 Jan 2027 | 2 Dec 2026 |
 | [Singapore T-bill auction results](datasets/tbill-auctions/) | `tbill-auctions` | 344 | 25 May 1987 to 3 Dec 2026 | 4 Dec 2026 |
-| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,383 | 1 Jul 2005 to 10 Dec 2026 | 11 Dec 2026 |
+| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,384 | 1 Jul 2005 to 11 Dec 2026 | 14 Dec 2026 |
 
 ### Cars
 
@@ -93,6 +93,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 
 | Dataset | Id | Rows | Covers | Rows last changed |
 |---|---|---:|---|---|
+| [Gold price in Singapore dollars a gram, monthly since 1988](datasets/gold-monthly/) | `gold-monthly` | 466 | Jan 1988 to Oct 2026 | 14 Dec 2026 |
 | [MAS exchange rates for 21 currencies, since 1988](datasets/mas-exchange-rates/) | `mas-exchange-rates` | 6,793 | 8 Jan 1988 to 11 Dec 2026 | 11 Dec 2026 |
 
 Each folder has the CSV, a JSON copy with the field list and sources, and a README with every field's meaning, the sources and their terms, and how to cite it.
@@ -158,6 +159,7 @@ These datasets rest on at least one source whose terms grant no reuse beyond per
 - CPF interest rates, since 1955: [`https://numbers.sg/api/v1/cpf-interest-rates`](https://numbers.sg/api/v1/cpf-interest-rates)
 - CPF retirement sums (BRS, FRS, ERS), since 2003: [`https://numbers.sg/api/v1/cpf-retirement-sums`](https://numbers.sg/api/v1/cpf-retirement-sums)
 - Every ABSD change, with the government's reasons: [`https://numbers.sg/api/v1/absd-changes`](https://numbers.sg/api/v1/absd-changes)
+- New vehicle number series opened for bidding since 2019: [`https://numbers.sg/api/v1/vehicle-number-series`](https://numbers.sg/api/v1/vehicle-number-series)
 - Singapore household electricity tariff, quarterly since 2005: [`https://numbers.sg/api/v1/electricity-tariff`](https://numbers.sg/api/v1/electricity-tariff)
 
 ## About

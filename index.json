@@ -356,6 +356,22 @@
    ]
   },
   {
+   "id": "gold-monthly",
+   "title": "Gold price in Singapore dollars a gram, monthly since 1988",
+   "question": "What was the world gold price in Singapore dollars a gram, every month since 1988?",
+   "rows": 466,
+   "from": "1988-01",
+   "to": "2026-10",
+   "hash": "sha256:07199883f24899408900a40cba086c1107da51b0a14d7531f1869c22b4a2d6b9",
+   "updated": "2026-12-14",
+   "page_url": "https://numbers.sg/prices/gold/",
+   "api": "https://numbers.sg/api/v1/gold-monthly",
+   "sources": [
+    "World Bank",
+    "Department of Statistics (SingStat)"
+   ]
+  },
+  {
    "id": "income-tax-rates",
    "title": "Singapore resident income tax rates",
    "question": "What are Singapore's resident income tax rates, band by band?",
@@ -405,11 +421,11 @@
    "id": "sora",
    "title": "SORA and Compounded SORA, daily",
    "question": "What is SORA today, and how has it moved since 2005?",
-   "rows": 5383,
+   "rows": 5384,
    "from": "2005-07-01",
-   "to": "2026-12-10",
-   "hash": "sha256:eddf857af6765a1252c52fec06bee359283bb695bcf6c810bbe8044a8ac74564",
-   "updated": "2026-12-11",
+   "to": "2026-12-11",
+   "hash": "sha256:60e0b4aafcd67b3dbf296eb3e31ce92227d3d0e8b9942fd7599447ebce28ea20",
+   "updated": "2026-12-14",
    "page_url": "https://numbers.sg/rates/sora/",
    "api": "https://numbers.sg/api/v1/sora",
    "sources": [

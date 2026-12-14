@@ -1,5 +1,7 @@
 # MAS exchange rates for 21 currencies, since 1988
 
+[![Chart of MAS exchange rates for 21 currencies, since 1988, from Numbers.sg](https://numbers.sg/charts/singapore-dollar-against-21-currencies.png)](https://numbers.sg/currency/)
+
 MAS's own figures for the Singapore dollar against 21 currencies, exactly as MAS publishes them: as of noon each working day from 2003, and the end-of-week figure from 1988 to 2002. S$ per one euro, pound or US dollar, and per 100 units of the other 18.
 
 **The question it answers:** What was MAS's exchange rate for the Singapore dollar on any day since 1988?
@@ -97,8 +99,8 @@ How each figure is read and checked: [numbers.sg/currency/#method](https://numbe
 
 Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
-- **7 Nov 2026:** Currency pages: some large converted amounts were a cent off: RMB 1,000,000 showed S$192,000.01, not S$192,000.00. The yen, yuan, rupee, rupiah, euro and baht pages now work from the rate exactly as the central bank published it.
-- **7 Nov 2026:** Exchange rates hub: the search description said the history went back to 1988; the US dollar and baht records go back to 1981. The year now comes from the data, so it stays right.
+- **7 Nov 2026:** Some large converted amounts on the currency pages were a cent off: RMB 1,000,000 showed S$192,000.01, not S$192,000.00. The yen, yuan, rupee, rupiah, euro and baht pages now work from the rate exactly as the central bank published it.
+- **7 Nov 2026:** The exchange rates hub’s search description said the history went back to 1988; the US dollar and baht records go back to 1981. The year now comes from the data, so it stays right.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

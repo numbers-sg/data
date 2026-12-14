@@ -1,0 +1,2875 @@
+{
+ "dataset": "gold-monthly",
+ "title": "Gold price in Singapore dollars a gram, monthly since 1988",
+ "description": "The World Bank's monthly average gold price in US$ a troy ounce, converted to Singapore dollars a gram at SingStat's monthly average S$ per US$ rate, every month since January 1988. The conversion is ours; both inputs are open data.",
+ "question": "What was the world gold price in Singapore dollars a gram, every month since 1988?",
+ "row": {
+  "is": "One month",
+  "time_key": "month",
+  "primary_key": [
+   "month"
+  ]
+ },
+ "coverage": {
+  "from": "1988-01",
+  "to": "2026-10"
+ },
+ "fields": [
+  {
+   "name": "month",
+   "type": "month",
+   "meaning": "The month the averages are for.",
+   "nullable": false
+  },
+  {
+   "name": "sgd_per_gram",
+   "type": "number",
+   "unit": "S$ a gram",
+   "meaning": "The world gold price in Singapore dollars a gram: the World Bank's US$ an ounce times SingStat's S$ per US$, divided by 31.1034768 grams in a troy ounce, rounded to the cent. A guide to the world price, not a shop's price: shops sell above it and buy below it.",
+   "nullable": false
+  },
+  {
+   "name": "usd_per_troy_ounce",
+   "type": "number",
+   "unit": "US$ a troy ounce",
+   "meaning": "The World Bank's monthly average gold price (Commodity Price Data, the Pink Sheet).",
+   "nullable": false
+  },
+  {
+   "name": "sgd_per_usd",
+   "type": "number",
+   "unit": "S$ per US$1",
+   "meaning": "SingStat's monthly average exchange rate (table M700051).",
+   "nullable": false
+  }
+ ],
+ "sources": [
+  {
+   "publisher": "World Bank",
+   "url": "https://www.worldbank.org/en/research/commodity-markets",
+   "terms": "World Bank Terms of Use for Datasets (CC BY 4.0)",
+   "terms_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+  },
+  {
+   "publisher": "Department of Statistics (SingStat)",
+   "url": "https://www.singstat.gov.sg/",
+   "terms": "SingStat terms of use",
+   "terms_url": "https://www.singstat.gov.sg/terms-of-use"
+  }
+ ],
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "terms_page": "https://numbers.sg/data/licence/"
+ },
+ "attribution": {
+  "text": "Source: World Bank and Department of Statistics, compiled by Numbers.sg (numbers.sg/prices/gold/), CC BY 4.0",
+  "notices": [
+   "Source: World Bank, Gold price in Singapore dollars a gram, monthly since 1988, CC BY 4.0",
+   "Source: Singapore Department of Statistics"
+  ]
+ },
+ "page_url": "https://numbers.sg/prices/gold/",
+ "method": "https://numbers.sg/prices/gold/#method",
+ "api": "https://numbers.sg/api/v1/gold-monthly",
+ "hash": "sha256:07199883f24899408900a40cba086c1107da51b0a14d7531f1869c22b4a2d6b9",
+ "rows_updated": "2026-12-14",
+ "data": [
+  {
+   "month": "1988-01",
+   "sgd_per_gram": 31.06,
+   "usd_per_troy_ounce": 477,
+   "sgd_per_usd": 2.0253
+  },
+  {
+   "month": "1988-02",
+   "sgd_per_gram": 28.67,
+   "usd_per_troy_ounce": 442,
+   "sgd_per_usd": 2.0173
+  },
+  {
+   "month": "1988-03",
+   "sgd_per_gram": 28.74,
+   "usd_per_troy_ounce": 444,
+   "sgd_per_usd": 2.0133
+  },
+  {
+   "month": "1988-04",
+   "sgd_per_gram": 29.12,
+   "usd_per_troy_ounce": 452,
+   "sgd_per_usd": 2.0037
+  },
+  {
+   "month": "1988-05",
+   "sgd_per_gram": 29.14,
+   "usd_per_troy_ounce": 451,
+   "sgd_per_usd": 2.0098
+  },
+  {
+   "month": "1988-06",
+   "sgd_per_gram": 29.39,
+   "usd_per_troy_ounce": 451,
+   "sgd_per_usd": 2.0269
+  },
+  {
+   "month": "1988-07",
+   "sgd_per_gram": 28.81,
+   "usd_per_troy_ounce": 438,
+   "sgd_per_usd": 2.0462
+  },
+  {
+   "month": "1988-08",
+   "sgd_per_gram": 28.28,
+   "usd_per_troy_ounce": 431,
+   "sgd_per_usd": 2.0411
+  },
+  {
+   "month": "1988-09",
+   "sgd_per_gram": 27.08,
+   "usd_per_troy_ounce": 413,
+   "sgd_per_usd": 2.0398
+  },
+  {
+   "month": "1988-10",
+   "sgd_per_gram": 26.45,
+   "usd_per_troy_ounce": 407,
+   "sgd_per_usd": 2.0214
+  },
+  {
+   "month": "1988-11",
+   "sgd_per_gram": 26.47,
+   "usd_per_troy_ounce": 420,
+   "sgd_per_usd": 1.9606
+  },
+  {
+   "month": "1988-12",
+   "sgd_per_gram": 26.18,
+   "usd_per_troy_ounce": 419,
+   "sgd_per_usd": 1.9437
+  },
+  {
+   "month": "1989-01",
+   "sgd_per_gram": 25.2,
+   "usd_per_troy_ounce": 404,
+   "sgd_per_usd": 1.9401
+  },
+  {
+   "month": "1989-02",
+   "sgd_per_gram": 24.04,
+   "usd_per_troy_ounce": 388,
+   "sgd_per_usd": 1.9273
+  },
+  {
+   "month": "1989-03",
+   "sgd_per_gram": 24.33,
+   "usd_per_troy_ounce": 390,
+   "sgd_per_usd": 1.9406
+  },
+  {
+   "month": "1989-04",
+   "sgd_per_gram": 24.06,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.9491
+  },
+  {
+   "month": "1989-05",
+   "sgd_per_gram": 23.34,
+   "usd_per_troy_ounce": 371,
+   "sgd_per_usd": 1.9569
+  },
+  {
+   "month": "1989-06",
+   "sgd_per_gram": 23.16,
+   "usd_per_troy_ounce": 368,
+   "sgd_per_usd": 1.9575
+  },
+  {
+   "month": "1989-07",
+   "sgd_per_gram": 23.62,
+   "usd_per_troy_ounce": 375,
+   "sgd_per_usd": 1.959
+  },
+  {
+   "month": "1989-08",
+   "sgd_per_gram": 22.99,
+   "usd_per_troy_ounce": 365,
+   "sgd_per_usd": 1.9588
+  },
+  {
+   "month": "1989-09",
+   "sgd_per_gram": 22.99,
+   "usd_per_troy_ounce": 362,
+   "sgd_per_usd": 1.9753
+  },
+  {
+   "month": "1989-10",
+   "sgd_per_gram": 23.15,
+   "usd_per_troy_ounce": 367,
+   "sgd_per_usd": 1.9622
+  },
+  {
+   "month": "1989-11",
+   "sgd_per_gram": 24.81,
+   "usd_per_troy_ounce": 394,
+   "sgd_per_usd": 1.9585
+  },
+  {
+   "month": "1989-12",
+   "sgd_per_gram": 25.22,
+   "usd_per_troy_ounce": 409,
+   "sgd_per_usd": 1.9178
+  },
+  {
+   "month": "1990-01",
+   "sgd_per_gram": 24.91,
+   "usd_per_troy_ounce": 410,
+   "sgd_per_usd": 1.8895
+  },
+  {
+   "month": "1990-02",
+   "sgd_per_gram": 24.99,
+   "usd_per_troy_ounce": 417,
+   "sgd_per_usd": 1.8637
+  },
+  {
+   "month": "1990-03",
+   "sgd_per_gram": 23.72,
+   "usd_per_troy_ounce": 393,
+   "sgd_per_usd": 1.8774
+  },
+  {
+   "month": "1990-04",
+   "sgd_per_gram": 22.59,
+   "usd_per_troy_ounce": 374,
+   "sgd_per_usd": 1.8785
+  },
+  {
+   "month": "1990-05",
+   "sgd_per_gram": 22.03,
+   "usd_per_troy_ounce": 369,
+   "sgd_per_usd": 1.857
+  },
+  {
+   "month": "1990-06",
+   "sgd_per_gram": 20.89,
+   "usd_per_troy_ounce": 352,
+   "sgd_per_usd": 1.8463
+  },
+  {
+   "month": "1990-07",
+   "sgd_per_gram": 21.24,
+   "usd_per_troy_ounce": 363,
+   "sgd_per_usd": 1.82
+  },
+  {
+   "month": "1990-08",
+   "sgd_per_gram": 22.74,
+   "usd_per_troy_ounce": 395,
+   "sgd_per_usd": 1.791
+  },
+  {
+   "month": "1990-09",
+   "sgd_per_gram": 22.08,
+   "usd_per_troy_ounce": 389,
+   "sgd_per_usd": 1.7654
+  },
+  {
+   "month": "1990-10",
+   "sgd_per_gram": 21.15,
+   "usd_per_troy_ounce": 381,
+   "sgd_per_usd": 1.7267
+  },
+  {
+   "month": "1990-11",
+   "sgd_per_gram": 20.98,
+   "usd_per_troy_ounce": 382,
+   "sgd_per_usd": 1.7084
+  },
+  {
+   "month": "1990-12",
+   "sgd_per_gram": 20.93,
+   "usd_per_troy_ounce": 377,
+   "sgd_per_usd": 1.7265
+  },
+  {
+   "month": "1991-01",
+   "sgd_per_gram": 21.55,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.7454
+  },
+  {
+   "month": "1991-02",
+   "sgd_per_gram": 20.1,
+   "usd_per_troy_ounce": 364,
+   "sgd_per_usd": 1.7176
+  },
+  {
+   "month": "1991-03",
+   "sgd_per_gram": 20.5,
+   "usd_per_troy_ounce": 363,
+   "sgd_per_usd": 1.7565
+  },
+  {
+   "month": "1991-04",
+   "sgd_per_gram": 20.36,
+   "usd_per_troy_ounce": 358,
+   "sgd_per_usd": 1.7693
+  },
+  {
+   "month": "1991-05",
+   "sgd_per_gram": 20.29,
+   "usd_per_troy_ounce": 357,
+   "sgd_per_usd": 1.7679
+  },
+  {
+   "month": "1991-06",
+   "sgd_per_gram": 20.98,
+   "usd_per_troy_ounce": 367,
+   "sgd_per_usd": 1.778
+  },
+  {
+   "month": "1991-07",
+   "sgd_per_gram": 20.78,
+   "usd_per_troy_ounce": 368,
+   "sgd_per_usd": 1.7566
+  },
+  {
+   "month": "1991-08",
+   "sgd_per_gram": 19.77,
+   "usd_per_troy_ounce": 356,
+   "sgd_per_usd": 1.7269
+  },
+  {
+   "month": "1991-09",
+   "sgd_per_gram": 19.1,
+   "usd_per_troy_ounce": 349,
+   "sgd_per_usd": 1.7019
+  },
+  {
+   "month": "1991-10",
+   "sgd_per_gram": 19.54,
+   "usd_per_troy_ounce": 359,
+   "sgd_per_usd": 1.6928
+  },
+  {
+   "month": "1991-11",
+   "sgd_per_gram": 19.35,
+   "usd_per_troy_ounce": 360,
+   "sgd_per_usd": 1.6716
+  },
+  {
+   "month": "1991-12",
+   "sgd_per_gram": 19.16,
+   "usd_per_troy_ounce": 362,
+   "sgd_per_usd": 1.6461
+  },
+  {
+   "month": "1992-01",
+   "sgd_per_gram": 18.59,
+   "usd_per_troy_ounce": 354,
+   "sgd_per_usd": 1.6332
+  },
+  {
+   "month": "1992-02",
+   "sgd_per_gram": 18.63,
+   "usd_per_troy_ounce": 354,
+   "sgd_per_usd": 1.6366
+  },
+  {
+   "month": "1992-03",
+   "sgd_per_gram": 18.35,
+   "usd_per_troy_ounce": 344,
+   "sgd_per_usd": 1.6596
+  },
+  {
+   "month": "1992-04",
+   "sgd_per_gram": 18.05,
+   "usd_per_troy_ounce": 339,
+   "sgd_per_usd": 1.6564
+  },
+  {
+   "month": "1992-05",
+   "sgd_per_gram": 17.77,
+   "usd_per_troy_ounce": 337,
+   "sgd_per_usd": 1.6399
+  },
+  {
+   "month": "1992-06",
+   "sgd_per_gram": 17.8,
+   "usd_per_troy_ounce": 341,
+   "sgd_per_usd": 1.6239
+  },
+  {
+   "month": "1992-07",
+   "sgd_per_gram": 18.32,
+   "usd_per_troy_ounce": 353,
+   "sgd_per_usd": 1.614
+  },
+  {
+   "month": "1992-08",
+   "sgd_per_gram": 17.73,
+   "usd_per_troy_ounce": 343,
+   "sgd_per_usd": 1.6076
+  },
+  {
+   "month": "1992-09",
+   "sgd_per_gram": 17.73,
+   "usd_per_troy_ounce": 345,
+   "sgd_per_usd": 1.5983
+  },
+  {
+   "month": "1992-10",
+   "sgd_per_gram": 17.77,
+   "usd_per_troy_ounce": 344,
+   "sgd_per_usd": 1.6064
+  },
+  {
+   "month": "1992-11",
+   "sgd_per_gram": 17.58,
+   "usd_per_troy_ounce": 335,
+   "sgd_per_usd": 1.6323
+  },
+  {
+   "month": "1992-12",
+   "sgd_per_gram": 17.66,
+   "usd_per_troy_ounce": 335,
+   "sgd_per_usd": 1.6394
+  },
+  {
+   "month": "1993-01",
+   "sgd_per_gram": 17.49,
+   "usd_per_troy_ounce": 329,
+   "sgd_per_usd": 1.6531
+  },
+  {
+   "month": "1993-02",
+   "sgd_per_gram": 17.42,
+   "usd_per_troy_ounce": 329,
+   "sgd_per_usd": 1.6468
+  },
+  {
+   "month": "1993-03",
+   "sgd_per_gram": 17.45,
+   "usd_per_troy_ounce": 330,
+   "sgd_per_usd": 1.6446
+  },
+  {
+   "month": "1993-04",
+   "sgd_per_gram": 17.84,
+   "usd_per_troy_ounce": 342,
+   "sgd_per_usd": 1.6229
+  },
+  {
+   "month": "1993-05",
+   "sgd_per_gram": 19.03,
+   "usd_per_troy_ounce": 367,
+   "sgd_per_usd": 1.6131
+  },
+  {
+   "month": "1993-06",
+   "sgd_per_gram": 19.33,
+   "usd_per_troy_ounce": 372,
+   "sgd_per_usd": 1.6164
+  },
+  {
+   "month": "1993-07",
+   "sgd_per_gram": 20.43,
+   "usd_per_troy_ounce": 392,
+   "sgd_per_usd": 1.6211
+  },
+  {
+   "month": "1993-08",
+   "sgd_per_gram": 19.62,
+   "usd_per_troy_ounce": 379,
+   "sgd_per_usd": 1.6098
+  },
+  {
+   "month": "1993-09",
+   "sgd_per_gram": 18.23,
+   "usd_per_troy_ounce": 355,
+   "sgd_per_usd": 1.5973
+  },
+  {
+   "month": "1993-10",
+   "sgd_per_gram": 18.39,
+   "usd_per_troy_ounce": 364,
+   "sgd_per_usd": 1.5716
+  },
+  {
+   "month": "1993-11",
+   "sgd_per_gram": 19.18,
+   "usd_per_troy_ounce": 374,
+   "sgd_per_usd": 1.5951
+  },
+  {
+   "month": "1993-12",
+   "sgd_per_gram": 19.67,
+   "usd_per_troy_ounce": 383,
+   "sgd_per_usd": 1.5977
+  },
+  {
+   "month": "1994-01",
+   "sgd_per_gram": 19.95,
+   "usd_per_troy_ounce": 387,
+   "sgd_per_usd": 1.6032
+  },
+  {
+   "month": "1994-02",
+   "sgd_per_gram": 19.5,
+   "usd_per_troy_ounce": 382,
+   "sgd_per_usd": 1.5879
+  },
+  {
+   "month": "1994-03",
+   "sgd_per_gram": 19.53,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.5819
+  },
+  {
+   "month": "1994-04",
+   "sgd_per_gram": 18.94,
+   "usd_per_troy_ounce": 377,
+   "sgd_per_usd": 1.5622
+  },
+  {
+   "month": "1994-05",
+   "sgd_per_gram": 18.94,
+   "usd_per_troy_ounce": 381,
+   "sgd_per_usd": 1.5463
+  },
+  {
+   "month": "1994-06",
+   "sgd_per_gram": 18.99,
+   "usd_per_troy_ounce": 386,
+   "sgd_per_usd": 1.5304
+  },
+  {
+   "month": "1994-07",
+   "sgd_per_gram": 18.75,
+   "usd_per_troy_ounce": 385,
+   "sgd_per_usd": 1.5144
+  },
+  {
+   "month": "1994-08",
+   "sgd_per_gram": 18.38,
+   "usd_per_troy_ounce": 380,
+   "sgd_per_usd": 1.5043
+  },
+  {
+   "month": "1994-09",
+   "sgd_per_gram": 18.77,
+   "usd_per_troy_ounce": 392,
+   "sgd_per_usd": 1.4891
+  },
+  {
+   "month": "1994-10",
+   "sgd_per_gram": 18.51,
+   "usd_per_troy_ounce": 390,
+   "sgd_per_usd": 1.4763
+  },
+  {
+   "month": "1994-11",
+   "sgd_per_gram": 18.12,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.4681
+  },
+  {
+   "month": "1994-12",
+   "sgd_per_gram": 17.85,
+   "usd_per_troy_ounce": 379,
+   "sgd_per_usd": 1.4651
+  },
+  {
+   "month": "1995-01",
+   "sgd_per_gram": 17.7,
+   "usd_per_troy_ounce": 379,
+   "sgd_per_usd": 1.4524
+  },
+  {
+   "month": "1995-02",
+   "sgd_per_gram": 17.62,
+   "usd_per_troy_ounce": 377,
+   "sgd_per_usd": 1.4538
+  },
+  {
+   "month": "1995-03",
+   "sgd_per_gram": 17.44,
+   "usd_per_troy_ounce": 382,
+   "sgd_per_usd": 1.4203
+  },
+  {
+   "month": "1995-04",
+   "sgd_per_gram": 17.58,
+   "usd_per_troy_ounce": 391,
+   "sgd_per_usd": 1.3985
+  },
+  {
+   "month": "1995-05",
+   "sgd_per_gram": 17.25,
+   "usd_per_troy_ounce": 385,
+   "sgd_per_usd": 1.3937
+  },
+  {
+   "month": "1995-06",
+   "sgd_per_gram": 17.4,
+   "usd_per_troy_ounce": 388,
+   "sgd_per_usd": 1.3949
+  },
+  {
+   "month": "1995-07",
+   "sgd_per_gram": 17.35,
+   "usd_per_troy_ounce": 386,
+   "sgd_per_usd": 1.3984
+  },
+  {
+   "month": "1995-08",
+   "sgd_per_gram": 17.42,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.4109
+  },
+  {
+   "month": "1995-09",
+   "sgd_per_gram": 17.66,
+   "usd_per_troy_ounce": 383,
+   "sgd_per_usd": 1.4341
+  },
+  {
+   "month": "1995-10",
+   "sgd_per_gram": 17.53,
+   "usd_per_troy_ounce": 383,
+   "sgd_per_usd": 1.4238
+  },
+  {
+   "month": "1995-11",
+   "sgd_per_gram": 17.49,
+   "usd_per_troy_ounce": 385,
+   "sgd_per_usd": 1.413
+  },
+  {
+   "month": "1995-12",
+   "sgd_per_gram": 17.6,
+   "usd_per_troy_ounce": 387,
+   "sgd_per_usd": 1.4145
+  },
+  {
+   "month": "1996-01",
+   "sgd_per_gram": 18.23,
+   "usd_per_troy_ounce": 399,
+   "sgd_per_usd": 1.4213
+  },
+  {
+   "month": "1996-02",
+   "sgd_per_gram": 18.4,
+   "usd_per_troy_ounce": 405,
+   "sgd_per_usd": 1.4128
+  },
+  {
+   "month": "1996-03",
+   "sgd_per_gram": 17.94,
+   "usd_per_troy_ounce": 396,
+   "sgd_per_usd": 1.4092
+  },
+  {
+   "month": "1996-04",
+   "sgd_per_gram": 17.8,
+   "usd_per_troy_ounce": 393,
+   "sgd_per_usd": 1.4084
+  },
+  {
+   "month": "1996-05",
+   "sgd_per_gram": 17.74,
+   "usd_per_troy_ounce": 392,
+   "sgd_per_usd": 1.4078
+  },
+  {
+   "month": "1996-06",
+   "sgd_per_gram": 17.44,
+   "usd_per_troy_ounce": 385,
+   "sgd_per_usd": 1.4091
+  },
+  {
+   "month": "1996-07",
+   "sgd_per_gram": 17.43,
+   "usd_per_troy_ounce": 383,
+   "sgd_per_usd": 1.4155
+  },
+  {
+   "month": "1996-08",
+   "sgd_per_gram": 17.58,
+   "usd_per_troy_ounce": 387,
+   "sgd_per_usd": 1.4126
+  },
+  {
+   "month": "1996-09",
+   "sgd_per_gram": 17.34,
+   "usd_per_troy_ounce": 383,
+   "sgd_per_usd": 1.4082
+  },
+  {
+   "month": "1996-10",
+   "sgd_per_gram": 17.3,
+   "usd_per_troy_ounce": 381,
+   "sgd_per_usd": 1.4122
+  },
+  {
+   "month": "1996-11",
+   "sgd_per_gram": 17.05,
+   "usd_per_troy_ounce": 378,
+   "sgd_per_usd": 1.4028
+  },
+  {
+   "month": "1996-12",
+   "sgd_per_gram": 16.62,
+   "usd_per_troy_ounce": 369,
+   "sgd_per_usd": 1.4005
+  },
+  {
+   "month": "1997-01",
+   "sgd_per_gram": 16.05,
+   "usd_per_troy_ounce": 355,
+   "sgd_per_usd": 1.4061
+  },
+  {
+   "month": "1997-02",
+   "sgd_per_gram": 15.83,
+   "usd_per_troy_ounce": 347,
+   "sgd_per_usd": 1.4193
+  },
+  {
+   "month": "1997-03",
+   "sgd_per_gram": 16.25,
+   "usd_per_troy_ounce": 352,
+   "sgd_per_usd": 1.4358
+  },
+  {
+   "month": "1997-04",
+   "sgd_per_gram": 15.94,
+   "usd_per_troy_ounce": 344,
+   "sgd_per_usd": 1.4413
+  },
+  {
+   "month": "1997-05",
+   "sgd_per_gram": 15.88,
+   "usd_per_troy_ounce": 344,
+   "sgd_per_usd": 1.4361
+  },
+  {
+   "month": "1997-06",
+   "sgd_per_gram": 15.65,
+   "usd_per_troy_ounce": 341,
+   "sgd_per_usd": 1.4271
+  },
+  {
+   "month": "1997-07",
+   "sgd_per_gram": 15.1,
+   "usd_per_troy_ounce": 324,
+   "sgd_per_usd": 1.4497
+  },
+  {
+   "month": "1997-08",
+   "sgd_per_gram": 15.59,
+   "usd_per_troy_ounce": 324,
+   "sgd_per_usd": 1.4965
+  },
+  {
+   "month": "1997-09",
+   "sgd_per_gram": 15.76,
+   "usd_per_troy_ounce": 323,
+   "sgd_per_usd": 1.5177
+  },
+  {
+   "month": "1997-10",
+   "sgd_per_gram": 16.28,
+   "usd_per_troy_ounce": 325,
+   "sgd_per_usd": 1.5577
+  },
+  {
+   "month": "1997-11",
+   "sgd_per_gram": 15.57,
+   "usd_per_troy_ounce": 306,
+   "sgd_per_usd": 1.5822
+  },
+  {
+   "month": "1997-12",
+   "sgd_per_gram": 15.31,
+   "usd_per_troy_ounce": 289,
+   "sgd_per_usd": 1.648
+  },
+  {
+   "month": "1998-01",
+   "sgd_per_gram": 16.29,
+   "usd_per_troy_ounce": 289,
+   "sgd_per_usd": 1.7533
+  },
+  {
+   "month": "1998-02",
+   "sgd_per_gram": 15.83,
+   "usd_per_troy_ounce": 297,
+   "sgd_per_usd": 1.6579
+  },
+  {
+   "month": "1998-03",
+   "sgd_per_gram": 15.39,
+   "usd_per_troy_ounce": 296,
+   "sgd_per_usd": 1.6171
+  },
+  {
+   "month": "1998-04",
+   "sgd_per_gram": 15.85,
+   "usd_per_troy_ounce": 308,
+   "sgd_per_usd": 1.6011
+  },
+  {
+   "month": "1998-05",
+   "sgd_per_gram": 15.75,
+   "usd_per_troy_ounce": 299,
+   "sgd_per_usd": 1.6382
+  },
+  {
+   "month": "1998-06",
+   "sgd_per_gram": 15.92,
+   "usd_per_troy_ounce": 292,
+   "sgd_per_usd": 1.6953
+  },
+  {
+   "month": "1998-07",
+   "sgd_per_gram": 16.09,
+   "usd_per_troy_ounce": 293,
+   "sgd_per_usd": 1.7077
+  },
+  {
+   "month": "1998-08",
+   "sgd_per_gram": 16.01,
+   "usd_per_troy_ounce": 284,
+   "sgd_per_usd": 1.7538
+  },
+  {
+   "month": "1998-09",
+   "sgd_per_gram": 16.04,
+   "usd_per_troy_ounce": 289,
+   "sgd_per_usd": 1.7263
+  },
+  {
+   "month": "1998-10",
+   "sgd_per_gram": 15.61,
+   "usd_per_troy_ounce": 296,
+   "sgd_per_usd": 1.6405
+  },
+  {
+   "month": "1998-11",
+   "sgd_per_gram": 15.49,
+   "usd_per_troy_ounce": 294,
+   "sgd_per_usd": 1.6389
+  },
+  {
+   "month": "1998-12",
+   "sgd_per_gram": 15.52,
+   "usd_per_troy_ounce": 292,
+   "sgd_per_usd": 1.653
+  },
+  {
+   "month": "1999-01",
+   "sgd_per_gram": 15.48,
+   "usd_per_troy_ounce": 287,
+   "sgd_per_usd": 1.6781
+  },
+  {
+   "month": "1999-02",
+   "sgd_per_gram": 15.69,
+   "usd_per_troy_ounce": 287,
+   "sgd_per_usd": 1.7005
+  },
+  {
+   "month": "1999-03",
+   "sgd_per_gram": 15.9,
+   "usd_per_troy_ounce": 286,
+   "sgd_per_usd": 1.7294
+  },
+  {
+   "month": "1999-04",
+   "sgd_per_gram": 15.59,
+   "usd_per_troy_ounce": 283,
+   "sgd_per_usd": 1.7134
+  },
+  {
+   "month": "1999-05",
+   "sgd_per_gram": 15.19,
+   "usd_per_troy_ounce": 276,
+   "sgd_per_usd": 1.7123
+  },
+  {
+   "month": "1999-06",
+   "sgd_per_gram": 14.37,
+   "usd_per_troy_ounce": 261,
+   "sgd_per_usd": 1.7121
+  },
+  {
+   "month": "1999-07",
+   "sgd_per_gram": 13.96,
+   "usd_per_troy_ounce": 256,
+   "sgd_per_usd": 1.6965
+  },
+  {
+   "month": "1999-08",
+   "sgd_per_gram": 13.88,
+   "usd_per_troy_ounce": 257,
+   "sgd_per_usd": 1.6797
+  },
+  {
+   "month": "1999-09",
+   "sgd_per_gram": 14.45,
+   "usd_per_troy_ounce": 265,
+   "sgd_per_usd": 1.6959
+  },
+  {
+   "month": "1999-10",
+   "sgd_per_gram": 16.76,
+   "usd_per_troy_ounce": 311,
+   "sgd_per_usd": 1.6765
+  },
+  {
+   "month": "1999-11",
+   "sgd_per_gram": 15.74,
+   "usd_per_troy_ounce": 293,
+   "sgd_per_usd": 1.6704
+  },
+  {
+   "month": "1999-12",
+   "sgd_per_gram": 15.24,
+   "usd_per_troy_ounce": 283,
+   "sgd_per_usd": 1.6746
+  },
+  {
+   "month": "2000-01",
+   "sgd_per_gram": 15.28,
+   "usd_per_troy_ounce": 284,
+   "sgd_per_usd": 1.6733
+  },
+  {
+   "month": "2000-02",
+   "sgd_per_gram": 16.4,
+   "usd_per_troy_ounce": 300,
+   "sgd_per_usd": 1.7005
+  },
+  {
+   "month": "2000-03",
+   "sgd_per_gram": 15.77,
+   "usd_per_troy_ounce": 286,
+   "sgd_per_usd": 1.7152
+  },
+  {
+   "month": "2000-04",
+   "sgd_per_gram": 15.39,
+   "usd_per_troy_ounce": 280,
+   "sgd_per_usd": 1.7097
+  },
+  {
+   "month": "2000-05",
+   "sgd_per_gram": 15.28,
+   "usd_per_troy_ounce": 275,
+   "sgd_per_usd": 1.7281
+  },
+  {
+   "month": "2000-06",
+   "sgd_per_gram": 15.89,
+   "usd_per_troy_ounce": 286,
+   "sgd_per_usd": 1.7278
+  },
+  {
+   "month": "2000-07",
+   "sgd_per_gram": 15.78,
+   "usd_per_troy_ounce": 282,
+   "sgd_per_usd": 1.7403
+  },
+  {
+   "month": "2000-08",
+   "sgd_per_gram": 15.15,
+   "usd_per_troy_ounce": 274,
+   "sgd_per_usd": 1.7201
+  },
+  {
+   "month": "2000-09",
+   "sgd_per_gram": 15.31,
+   "usd_per_troy_ounce": 274,
+   "sgd_per_usd": 1.738
+  },
+  {
+   "month": "2000-10",
+   "sgd_per_gram": 15.2,
+   "usd_per_troy_ounce": 270,
+   "sgd_per_usd": 1.7513
+  },
+  {
+   "month": "2000-11",
+   "sgd_per_gram": 14.94,
+   "usd_per_troy_ounce": 266,
+   "sgd_per_usd": 1.7468
+  },
+  {
+   "month": "2000-12",
+   "sgd_per_gram": 15.13,
+   "usd_per_troy_ounce": 271,
+   "sgd_per_usd": 1.7364
+  },
+  {
+   "month": "2001-01",
+   "sgd_per_gram": 14.79,
+   "usd_per_troy_ounce": 265,
+   "sgd_per_usd": 1.7365
+  },
+  {
+   "month": "2001-02",
+   "sgd_per_gram": 14.68,
+   "usd_per_troy_ounce": 262,
+   "sgd_per_usd": 1.7431
+  },
+  {
+   "month": "2001-03",
+   "sgd_per_gram": 14.97,
+   "usd_per_troy_ounce": 263,
+   "sgd_per_usd": 1.7708
+  },
+  {
+   "month": "2001-04",
+   "sgd_per_gram": 15.14,
+   "usd_per_troy_ounce": 260,
+   "sgd_per_usd": 1.8115
+  },
+  {
+   "month": "2001-05",
+   "sgd_per_gram": 15.86,
+   "usd_per_troy_ounce": 272,
+   "sgd_per_usd": 1.8135
+  },
+  {
+   "month": "2001-06",
+   "sgd_per_gram": 15.76,
+   "usd_per_troy_ounce": 270,
+   "sgd_per_usd": 1.8157
+  },
+  {
+   "month": "2001-07",
+   "sgd_per_gram": 15.71,
+   "usd_per_troy_ounce": 268,
+   "sgd_per_usd": 1.8237
+  },
+  {
+   "month": "2001-08",
+   "sgd_per_gram": 15.41,
+   "usd_per_troy_ounce": 272,
+   "sgd_per_usd": 1.7618
+  },
+  {
+   "month": "2001-09",
+   "sgd_per_gram": 15.91,
+   "usd_per_troy_ounce": 283,
+   "sgd_per_usd": 1.7484
+  },
+  {
+   "month": "2001-10",
+   "sgd_per_gram": 16.46,
+   "usd_per_troy_ounce": 283,
+   "sgd_per_usd": 1.8089
+  },
+  {
+   "month": "2001-11",
+   "sgd_per_gram": 16.23,
+   "usd_per_troy_ounce": 276,
+   "sgd_per_usd": 1.8294
+  },
+  {
+   "month": "2001-12",
+   "sgd_per_gram": 16.3,
+   "usd_per_troy_ounce": 276,
+   "sgd_per_usd": 1.8374
+  },
+  {
+   "month": "2002-01",
+   "sgd_per_gram": 16.67,
+   "usd_per_troy_ounce": 282,
+   "sgd_per_usd": 1.8388
+  },
+  {
+   "month": "2002-02",
+   "sgd_per_gram": 17.43,
+   "usd_per_troy_ounce": 296,
+   "sgd_per_usd": 1.8314
+  },
+  {
+   "month": "2002-03",
+   "sgd_per_gram": 17.29,
+   "usd_per_troy_ounce": 294,
+   "sgd_per_usd": 1.8287
+  },
+  {
+   "month": "2002-04",
+   "sgd_per_gram": 17.82,
+   "usd_per_troy_ounce": 303,
+   "sgd_per_usd": 1.829
+  },
+  {
+   "month": "2002-05",
+   "sgd_per_gram": 18.17,
+   "usd_per_troy_ounce": 314,
+   "sgd_per_usd": 1.7997
+  },
+  {
+   "month": "2002-06",
+   "sgd_per_gram": 18.4,
+   "usd_per_troy_ounce": 321,
+   "sgd_per_usd": 1.7832
+  },
+  {
+   "month": "2002-07",
+   "sgd_per_gram": 17.63,
+   "usd_per_troy_ounce": 313,
+   "sgd_per_usd": 1.7523
+  },
+  {
+   "month": "2002-08",
+   "sgd_per_gram": 17.49,
+   "usd_per_troy_ounce": 310,
+   "sgd_per_usd": 1.7548
+  },
+  {
+   "month": "2002-09",
+   "sgd_per_gram": 18.11,
+   "usd_per_troy_ounce": 319,
+   "sgd_per_usd": 1.7655
+  },
+  {
+   "month": "2002-10",
+   "sgd_per_gram": 18.2,
+   "usd_per_troy_ounce": 317,
+   "sgd_per_usd": 1.7858
+  },
+  {
+   "month": "2002-11",
+   "sgd_per_gram": 18.1,
+   "usd_per_troy_ounce": 319,
+   "sgd_per_usd": 1.765
+  },
+  {
+   "month": "2002-12",
+   "sgd_per_gram": 18.71,
+   "usd_per_troy_ounce": 332,
+   "sgd_per_usd": 1.7528
+  },
+  {
+   "month": "2003-01",
+   "sgd_per_gram": 19.92,
+   "usd_per_troy_ounce": 357,
+   "sgd_per_usd": 1.7355
+  },
+  {
+   "month": "2003-02",
+   "sgd_per_gram": 20.15,
+   "usd_per_troy_ounce": 359,
+   "sgd_per_usd": 1.7455
+  },
+  {
+   "month": "2003-03",
+   "sgd_per_gram": 19.22,
+   "usd_per_troy_ounce": 341,
+   "sgd_per_usd": 1.7527
+  },
+  {
+   "month": "2003-04",
+   "sgd_per_gram": 18.73,
+   "usd_per_troy_ounce": 328,
+   "sgd_per_usd": 1.7765
+  },
+  {
+   "month": "2003-05",
+   "sgd_per_gram": 19.85,
+   "usd_per_troy_ounce": 356,
+   "sgd_per_usd": 1.7341
+  },
+  {
+   "month": "2003-06",
+   "sgd_per_gram": 19.85,
+   "usd_per_troy_ounce": 356,
+   "sgd_per_usd": 1.7342
+  },
+  {
+   "month": "2003-07",
+   "sgd_per_gram": 19.81,
+   "usd_per_troy_ounce": 351,
+   "sgd_per_usd": 1.7552
+  },
+  {
+   "month": "2003-08",
+   "sgd_per_gram": 20.3,
+   "usd_per_troy_ounce": 360,
+   "sgd_per_usd": 1.7535
+  },
+  {
+   "month": "2003-09",
+   "sgd_per_gram": 21.28,
+   "usd_per_troy_ounce": 379,
+   "sgd_per_usd": 1.7462
+  },
+  {
+   "month": "2003-10",
+   "sgd_per_gram": 21.12,
+   "usd_per_troy_ounce": 379,
+   "sgd_per_usd": 1.7332
+  },
+  {
+   "month": "2003-11",
+   "sgd_per_gram": 21.68,
+   "usd_per_troy_ounce": 390,
+   "sgd_per_usd": 1.7289
+  },
+  {
+   "month": "2003-12",
+   "sgd_per_gram": 22.39,
+   "usd_per_troy_ounce": 407,
+   "sgd_per_usd": 1.7107
+  },
+  {
+   "month": "2004-01",
+   "sgd_per_gram": 22.61,
+   "usd_per_troy_ounce": 414,
+   "sgd_per_usd": 1.6987
+  },
+  {
+   "month": "2004-02",
+   "sgd_per_gram": 21.95,
+   "usd_per_troy_ounce": 405,
+   "sgd_per_usd": 1.6861
+  },
+  {
+   "month": "2004-03",
+   "sgd_per_gram": 22.24,
+   "usd_per_troy_ounce": 407,
+   "sgd_per_usd": 1.6997
+  },
+  {
+   "month": "2004-04",
+   "sgd_per_gram": 21.82,
+   "usd_per_troy_ounce": 403,
+   "sgd_per_usd": 1.684
+  },
+  {
+   "month": "2004-05",
+   "sgd_per_gram": 21.11,
+   "usd_per_troy_ounce": 384,
+   "sgd_per_usd": 1.7101
+  },
+  {
+   "month": "2004-06",
+   "sgd_per_gram": 21.58,
+   "usd_per_troy_ounce": 392,
+   "sgd_per_usd": 1.7123
+  },
+  {
+   "month": "2004-07",
+   "sgd_per_gram": 21.91,
+   "usd_per_troy_ounce": 398,
+   "sgd_per_usd": 1.712
+  },
+  {
+   "month": "2004-08",
+   "sgd_per_gram": 22.1,
+   "usd_per_troy_ounce": 401,
+   "sgd_per_usd": 1.7144
+  },
+  {
+   "month": "2004-09",
+   "sgd_per_gram": 22.08,
+   "usd_per_troy_ounce": 405,
+   "sgd_per_usd": 1.696
+  },
+  {
+   "month": "2004-10",
+   "sgd_per_gram": 22.66,
+   "usd_per_troy_ounce": 420,
+   "sgd_per_usd": 1.6778
+  },
+  {
+   "month": "2004-11",
+   "sgd_per_gram": 23.3,
+   "usd_per_troy_ounce": 439,
+   "sgd_per_usd": 1.651
+  },
+  {
+   "month": "2004-12",
+   "sgd_per_gram": 23.33,
+   "usd_per_troy_ounce": 442,
+   "sgd_per_usd": 1.6415
+  },
+  {
+   "month": "2005-01",
+   "sgd_per_gram": 22.33,
+   "usd_per_troy_ounce": 424,
+   "sgd_per_usd": 1.6381
+  },
+  {
+   "month": "2005-02",
+   "sgd_per_gram": 22.28,
+   "usd_per_troy_ounce": 423,
+   "sgd_per_usd": 1.638
+  },
+  {
+   "month": "2005-03",
+   "sgd_per_gram": 22.76,
+   "usd_per_troy_ounce": 434,
+   "sgd_per_usd": 1.6308
+  },
+  {
+   "month": "2005-04",
+   "sgd_per_gram": 22.8,
+   "usd_per_troy_ounce": 429,
+   "sgd_per_usd": 1.6532
+  },
+  {
+   "month": "2005-05",
+   "sgd_per_gram": 22.4,
+   "usd_per_troy_ounce": 422,
+   "sgd_per_usd": 1.6512
+  },
+  {
+   "month": "2005-06",
+   "sgd_per_gram": 23.16,
+   "usd_per_troy_ounce": 431,
+   "sgd_per_usd": 1.6716
+  },
+  {
+   "month": "2005-07",
+   "sgd_per_gram": 22.95,
+   "usd_per_troy_ounce": 424,
+   "sgd_per_usd": 1.6838
+  },
+  {
+   "month": "2005-08",
+   "sgd_per_gram": 23.41,
+   "usd_per_troy_ounce": 438,
+   "sgd_per_usd": 1.6625
+  },
+  {
+   "month": "2005-09",
+   "sgd_per_gram": 24.64,
+   "usd_per_troy_ounce": 456,
+   "sgd_per_usd": 1.6808
+  },
+  {
+   "month": "2005-10",
+   "sgd_per_gram": 25.55,
+   "usd_per_troy_ounce": 470,
+   "sgd_per_usd": 1.6908
+  },
+  {
+   "month": "2005-11",
+   "sgd_per_gram": 26.05,
+   "usd_per_troy_ounce": 477,
+   "sgd_per_usd": 1.6986
+  },
+  {
+   "month": "2005-12",
+   "sgd_per_gram": 27.47,
+   "usd_per_troy_ounce": 510,
+   "sgd_per_usd": 1.6752
+  },
+  {
+   "month": "2006-01",
+   "sgd_per_gram": 28.88,
+   "usd_per_troy_ounce": 550,
+   "sgd_per_usd": 1.633
+  },
+  {
+   "month": "2006-02",
+   "sgd_per_gram": 29.07,
+   "usd_per_troy_ounce": 555,
+   "sgd_per_usd": 1.6294
+  },
+  {
+   "month": "2006-03",
+   "sgd_per_gram": 29.04,
+   "usd_per_troy_ounce": 557,
+   "sgd_per_usd": 1.6217
+  },
+  {
+   "month": "2006-04",
+   "sgd_per_gram": 31.46,
+   "usd_per_troy_ounce": 611,
+   "sgd_per_usd": 1.6014
+  },
+  {
+   "month": "2006-05",
+   "sgd_per_gram": 34.23,
+   "usd_per_troy_ounce": 675,
+   "sgd_per_usd": 1.5773
+  },
+  {
+   "month": "2006-06",
+   "sgd_per_gram": 30.48,
+   "usd_per_troy_ounce": 596,
+   "sgd_per_usd": 1.5905
+  },
+  {
+   "month": "2006-07",
+   "sgd_per_gram": 32.27,
+   "usd_per_troy_ounce": 634,
+   "sgd_per_usd": 1.5833
+  },
+  {
+   "month": "2006-08",
+   "sgd_per_gram": 32.07,
+   "usd_per_troy_ounce": 633,
+   "sgd_per_usd": 1.5757
+  },
+  {
+   "month": "2006-09",
+   "sgd_per_gram": 30.36,
+   "usd_per_troy_ounce": 598,
+   "sgd_per_usd": 1.5789
+  },
+  {
+   "month": "2006-10",
+   "sgd_per_gram": 29.75,
+   "usd_per_troy_ounce": 586,
+   "sgd_per_usd": 1.5788
+  },
+  {
+   "month": "2006-11",
+   "sgd_per_gram": 31.43,
+   "usd_per_troy_ounce": 628,
+   "sgd_per_usd": 1.5567
+  },
+  {
+   "month": "2006-12",
+   "sgd_per_gram": 31.2,
+   "usd_per_troy_ounce": 630,
+   "sgd_per_usd": 1.5405
+  },
+  {
+   "month": "2007-01",
+   "sgd_per_gram": 31.2,
+   "usd_per_troy_ounce": 631,
+   "sgd_per_usd": 1.5379
+  },
+  {
+   "month": "2007-02",
+   "sgd_per_gram": 32.8,
+   "usd_per_troy_ounce": 665,
+   "sgd_per_usd": 1.534
+  },
+  {
+   "month": "2007-03",
+   "sgd_per_gram": 32.11,
+   "usd_per_troy_ounce": 655,
+   "sgd_per_usd": 1.5249
+  },
+  {
+   "month": "2007-04",
+   "sgd_per_gram": 33.07,
+   "usd_per_troy_ounce": 679,
+   "sgd_per_usd": 1.5149
+  },
+  {
+   "month": "2007-05",
+   "sgd_per_gram": 32.64,
+   "usd_per_troy_ounce": 667,
+   "sgd_per_usd": 1.5222
+  },
+  {
+   "month": "2007-06",
+   "sgd_per_gram": 32.41,
+   "usd_per_troy_ounce": 656,
+   "sgd_per_usd": 1.5365
+  },
+  {
+   "month": "2007-07",
+   "sgd_per_gram": 32.41,
+   "usd_per_troy_ounce": 665,
+   "sgd_per_usd": 1.5161
+  },
+  {
+   "month": "2007-08",
+   "sgd_per_gram": 32.57,
+   "usd_per_troy_ounce": 665,
+   "sgd_per_usd": 1.5236
+  },
+  {
+   "month": "2007-09",
+   "sgd_per_gram": 34.67,
+   "usd_per_troy_ounce": 713,
+   "sgd_per_usd": 1.5126
+  },
+  {
+   "month": "2007-10",
+   "sgd_per_gram": 35.6,
+   "usd_per_troy_ounce": 755,
+   "sgd_per_usd": 1.4666
+  },
+  {
+   "month": "2007-11",
+   "sgd_per_gram": 37.5,
+   "usd_per_troy_ounce": 806,
+   "sgd_per_usd": 1.4471
+  },
+  {
+   "month": "2007-12",
+   "sgd_per_gram": 37.41,
+   "usd_per_troy_ounce": 803,
+   "sgd_per_usd": 1.4489
+  },
+  {
+   "month": "2008-01",
+   "sgd_per_gram": 40.96,
+   "usd_per_troy_ounce": 890,
+   "sgd_per_usd": 1.4315
+  },
+  {
+   "month": "2008-02",
+   "sgd_per_gram": 41.82,
+   "usd_per_troy_ounce": 922,
+   "sgd_per_usd": 1.4108
+  },
+  {
+   "month": "2008-03",
+   "sgd_per_gram": 43.12,
+   "usd_per_troy_ounce": 968,
+   "sgd_per_usd": 1.3855
+  },
+  {
+   "month": "2008-04",
+   "sgd_per_gram": 39.92,
+   "usd_per_troy_ounce": 910,
+   "sgd_per_usd": 1.3644
+  },
+  {
+   "month": "2008-05",
+   "sgd_per_gram": 39.06,
+   "usd_per_troy_ounce": 889,
+   "sgd_per_usd": 1.3665
+  },
+  {
+   "month": "2008-06",
+   "sgd_per_gram": 39.09,
+   "usd_per_troy_ounce": 889,
+   "sgd_per_usd": 1.3676
+  },
+  {
+   "month": "2008-07",
+   "sgd_per_gram": 41.07,
+   "usd_per_troy_ounce": 940,
+   "sgd_per_usd": 1.3588
+  },
+  {
+   "month": "2008-08",
+   "sgd_per_gram": 37.84,
+   "usd_per_troy_ounce": 839,
+   "sgd_per_usd": 1.4029
+  },
+  {
+   "month": "2008-09",
+   "sgd_per_gram": 38.13,
+   "usd_per_troy_ounce": 830,
+   "sgd_per_usd": 1.4287
+  },
+  {
+   "month": "2008-10",
+   "sgd_per_gram": 38.3,
+   "usd_per_troy_ounce": 807,
+   "sgd_per_usd": 1.4763
+  },
+  {
+   "month": "2008-11",
+   "sgd_per_gram": 36.86,
+   "usd_per_troy_ounce": 761,
+   "sgd_per_usd": 1.5067
+  },
+  {
+   "month": "2008-12",
+   "sgd_per_gram": 38.77,
+   "usd_per_troy_ounce": 816,
+   "sgd_per_usd": 1.4778
+  },
+  {
+   "month": "2009-01",
+   "sgd_per_gram": 41.09,
+   "usd_per_troy_ounce": 859,
+   "sgd_per_usd": 1.488
+  },
+  {
+   "month": "2009-02",
+   "sgd_per_gram": 46.02,
+   "usd_per_troy_ounce": 943,
+   "sgd_per_usd": 1.5178
+  },
+  {
+   "month": "2009-03",
+   "sgd_per_gram": 45.46,
+   "usd_per_troy_ounce": 924,
+   "sgd_per_usd": 1.5303
+  },
+  {
+   "month": "2009-04",
+   "sgd_per_gram": 43.05,
+   "usd_per_troy_ounce": 890,
+   "sgd_per_usd": 1.5045
+  },
+  {
+   "month": "2009-05",
+   "sgd_per_gram": 43.66,
+   "usd_per_troy_ounce": 929,
+   "sgd_per_usd": 1.4616
+  },
+  {
+   "month": "2009-06",
+   "sgd_per_gram": 44.17,
+   "usd_per_troy_ounce": 946,
+   "sgd_per_usd": 1.4523
+  },
+  {
+   "month": "2009-07",
+   "sgd_per_gram": 43.54,
+   "usd_per_troy_ounce": 934,
+   "sgd_per_usd": 1.4501
+  },
+  {
+   "month": "2009-08",
+   "sgd_per_gram": 44,
+   "usd_per_troy_ounce": 949,
+   "sgd_per_usd": 1.4421
+  },
+  {
+   "month": "2009-09",
+   "sgd_per_gram": 45.65,
+   "usd_per_troy_ounce": 997,
+   "sgd_per_usd": 1.4243
+  },
+  {
+   "month": "2009-10",
+   "sgd_per_gram": 46.88,
+   "usd_per_troy_ounce": 1043,
+   "sgd_per_usd": 1.398
+  },
+  {
+   "month": "2009-11",
+   "sgd_per_gram": 50.33,
+   "usd_per_troy_ounce": 1127,
+   "sgd_per_usd": 1.3891
+  },
+  {
+   "month": "2009-12",
+   "sgd_per_gram": 50.95,
+   "usd_per_troy_ounce": 1135,
+   "sgd_per_usd": 1.3961
+  },
+  {
+   "month": "2010-01",
+   "sgd_per_gram": 50.18,
+   "usd_per_troy_ounce": 1118,
+   "sgd_per_usd": 1.3961
+  },
+  {
+   "month": "2010-02",
+   "sgd_per_gram": 49.72,
+   "usd_per_troy_ounce": 1095,
+   "sgd_per_usd": 1.4124
+  },
+  {
+   "month": "2010-03",
+   "sgd_per_gram": 50.1,
+   "usd_per_troy_ounce": 1113,
+   "sgd_per_usd": 1.4002
+  },
+  {
+   "month": "2010-04",
+   "sgd_per_gram": 51.05,
+   "usd_per_troy_ounce": 1149,
+   "sgd_per_usd": 1.3818
+  },
+  {
+   "month": "2010-05",
+   "sgd_per_gram": 53.97,
+   "usd_per_troy_ounce": 1205,
+   "sgd_per_usd": 1.3931
+  },
+  {
+   "month": "2010-06",
+   "sgd_per_gram": 55.44,
+   "usd_per_troy_ounce": 1233,
+   "sgd_per_usd": 1.3984
+  },
+  {
+   "month": "2010-07",
+   "sgd_per_gram": 52.85,
+   "usd_per_troy_ounce": 1193,
+   "sgd_per_usd": 1.378
+  },
+  {
+   "month": "2010-08",
+   "sgd_per_gram": 53.02,
+   "usd_per_troy_ounce": 1216,
+   "sgd_per_usd": 1.3561
+  },
+  {
+   "month": "2010-09",
+   "sgd_per_gram": 54.59,
+   "usd_per_troy_ounce": 1271,
+   "sgd_per_usd": 1.3359
+  },
+  {
+   "month": "2010-10",
+   "sgd_per_gram": 56.29,
+   "usd_per_troy_ounce": 1342,
+   "sgd_per_usd": 1.3046
+  },
+  {
+   "month": "2010-11",
+   "sgd_per_gram": 57.19,
+   "usd_per_troy_ounce": 1370,
+   "sgd_per_usd": 1.2983
+  },
+  {
+   "month": "2010-12",
+   "sgd_per_gram": 58.46,
+   "usd_per_troy_ounce": 1391,
+   "sgd_per_usd": 1.3072
+  },
+  {
+   "month": "2011-01",
+   "sgd_per_gram": 56.31,
+   "usd_per_troy_ounce": 1360,
+   "sgd_per_usd": 1.2879
+  },
+  {
+   "month": "2011-02",
+   "sgd_per_gram": 56.47,
+   "usd_per_troy_ounce": 1375,
+   "sgd_per_usd": 1.2774
+  },
+  {
+   "month": "2011-03",
+   "sgd_per_gram": 58.05,
+   "usd_per_troy_ounce": 1423,
+   "sgd_per_usd": 1.2689
+  },
+  {
+   "month": "2011-04",
+   "sgd_per_gram": 59.42,
+   "usd_per_troy_ounce": 1481,
+   "sgd_per_usd": 1.248
+  },
+  {
+   "month": "2011-05",
+   "sgd_per_gram": 60.19,
+   "usd_per_troy_ounce": 1513,
+   "sgd_per_usd": 1.2374
+  },
+  {
+   "month": "2011-06",
+   "sgd_per_gram": 60.7,
+   "usd_per_troy_ounce": 1529,
+   "sgd_per_usd": 1.2347
+  },
+  {
+   "month": "2011-07",
+   "sgd_per_gram": 61.56,
+   "usd_per_troy_ounce": 1573,
+   "sgd_per_usd": 1.2172
+  },
+  {
+   "month": "2011-08",
+   "sgd_per_gram": 68.36,
+   "usd_per_troy_ounce": 1759,
+   "sgd_per_usd": 1.2088
+  },
+  {
+   "month": "2011-09",
+   "sgd_per_gram": 71.25,
+   "usd_per_troy_ounce": 1772,
+   "sgd_per_usd": 1.2506
+  },
+  {
+   "month": "2011-10",
+   "sgd_per_gram": 68.52,
+   "usd_per_troy_ounce": 1666,
+   "sgd_per_usd": 1.2792
+  },
+  {
+   "month": "2011-11",
+   "sgd_per_gram": 72.1,
+   "usd_per_troy_ounce": 1739,
+   "sgd_per_usd": 1.2896
+  },
+  {
+   "month": "2011-12",
+   "sgd_per_gram": 68.32,
+   "usd_per_troy_ounce": 1640,
+   "sgd_per_usd": 1.2957
+  },
+  {
+   "month": "2012-01",
+   "sgd_per_gram": 68.09,
+   "usd_per_troy_ounce": 1654,
+   "sgd_per_usd": 1.2805
+  },
+  {
+   "month": "2012-02",
+   "sgd_per_gram": 70.34,
+   "usd_per_troy_ounce": 1745,
+   "sgd_per_usd": 1.2537
+  },
+  {
+   "month": "2012-03",
+   "sgd_per_gram": 67.81,
+   "usd_per_troy_ounce": 1676,
+   "sgd_per_usd": 1.2584
+  },
+  {
+   "month": "2012-04",
+   "sgd_per_gram": 66.35,
+   "usd_per_troy_ounce": 1649,
+   "sgd_per_usd": 1.2515
+  },
+  {
+   "month": "2012-05",
+   "sgd_per_gram": 64.5,
+   "usd_per_troy_ounce": 1589,
+   "sgd_per_usd": 1.2625
+  },
+  {
+   "month": "2012-06",
+   "sgd_per_gram": 65.72,
+   "usd_per_troy_ounce": 1599,
+   "sgd_per_usd": 1.2783
+  },
+  {
+   "month": "2012-07",
+   "sgd_per_gram": 64.67,
+   "usd_per_troy_ounce": 1594,
+   "sgd_per_usd": 1.2618
+  },
+  {
+   "month": "2012-08",
+   "sgd_per_gram": 65.43,
+   "usd_per_troy_ounce": 1630,
+   "sgd_per_usd": 1.2485
+  },
+  {
+   "month": "2012-09",
+   "sgd_per_gram": 69.11,
+   "usd_per_troy_ounce": 1745,
+   "sgd_per_usd": 1.2318
+  },
+  {
+   "month": "2012-10",
+   "sgd_per_gram": 68.79,
+   "usd_per_troy_ounce": 1747,
+   "sgd_per_usd": 1.2247
+  },
+  {
+   "month": "2012-11",
+   "sgd_per_gram": 67.73,
+   "usd_per_troy_ounce": 1722,
+   "sgd_per_usd": 1.2234
+  },
+  {
+   "month": "2012-12",
+   "sgd_per_gram": 66.15,
+   "usd_per_troy_ounce": 1685,
+   "sgd_per_usd": 1.221
+  },
+  {
+   "month": "2013-01",
+   "sgd_per_gram": 66.04,
+   "usd_per_troy_ounce": 1672,
+   "sgd_per_usd": 1.2285
+  },
+  {
+   "month": "2013-02",
+   "sgd_per_gram": 64.8,
+   "usd_per_troy_ounce": 1628,
+   "sgd_per_usd": 1.2381
+  },
+  {
+   "month": "2013-03",
+   "sgd_per_gram": 63.85,
+   "usd_per_troy_ounce": 1593,
+   "sgd_per_usd": 1.2466
+  },
+  {
+   "month": "2013-04",
+   "sgd_per_gram": 59.23,
+   "usd_per_troy_ounce": 1488,
+   "sgd_per_usd": 1.238
+  },
+  {
+   "month": "2013-05",
+   "sgd_per_gram": 56.74,
+   "usd_per_troy_ounce": 1414,
+   "sgd_per_usd": 1.2481
+  },
+  {
+   "month": "2013-06",
+   "sgd_per_gram": 54.43,
+   "usd_per_troy_ounce": 1343,
+   "sgd_per_usd": 1.2606
+  },
+  {
+   "month": "2013-07",
+   "sgd_per_gram": 52.43,
+   "usd_per_troy_ounce": 1286,
+   "sgd_per_usd": 1.268
+  },
+  {
+   "month": "2013-08",
+   "sgd_per_gram": 55.36,
+   "usd_per_troy_ounce": 1352,
+   "sgd_per_usd": 1.2737
+  },
+  {
+   "month": "2013-09",
+   "sgd_per_gram": 54.8,
+   "usd_per_troy_ounce": 1349,
+   "sgd_per_usd": 1.2635
+  },
+  {
+   "month": "2013-10",
+   "sgd_per_gram": 52.69,
+   "usd_per_troy_ounce": 1317,
+   "sgd_per_usd": 1.2443
+  },
+  {
+   "month": "2013-11",
+   "sgd_per_gram": 51.17,
+   "usd_per_troy_ounce": 1276,
+   "sgd_per_usd": 1.2474
+  },
+  {
+   "month": "2013-12",
+   "sgd_per_gram": 49.46,
+   "usd_per_troy_ounce": 1222,
+   "sgd_per_usd": 1.2588
+  },
+  {
+   "month": "2014-01",
+   "sgd_per_gram": 50.89,
+   "usd_per_troy_ounce": 1244,
+   "sgd_per_usd": 1.2725
+  },
+  {
+   "month": "2014-02",
+   "sgd_per_gram": 52.94,
+   "usd_per_troy_ounce": 1300,
+   "sgd_per_usd": 1.2667
+  },
+  {
+   "month": "2014-03",
+   "sgd_per_gram": 54.44,
+   "usd_per_troy_ounce": 1336,
+   "sgd_per_usd": 1.2674
+  },
+  {
+   "month": "2014-04",
+   "sgd_per_gram": 52.4,
+   "usd_per_troy_ounce": 1298,
+   "sgd_per_usd": 1.2557
+  },
+  {
+   "month": "2014-05",
+   "sgd_per_gram": 51.87,
+   "usd_per_troy_ounce": 1289,
+   "sgd_per_usd": 1.2517
+  },
+  {
+   "month": "2014-06",
+   "sgd_per_gram": 51.46,
+   "usd_per_troy_ounce": 1279,
+   "sgd_per_usd": 1.2514
+  },
+  {
+   "month": "2014-07",
+   "sgd_per_gram": 52.39,
+   "usd_per_troy_ounce": 1311,
+   "sgd_per_usd": 1.243
+  },
+  {
+   "month": "2014-08",
+   "sgd_per_gram": 51.98,
+   "usd_per_troy_ounce": 1295,
+   "sgd_per_usd": 1.2485
+  },
+  {
+   "month": "2014-09",
+   "sgd_per_gram": 50.22,
+   "usd_per_troy_ounce": 1237,
+   "sgd_per_usd": 1.2628
+  },
+  {
+   "month": "2014-10",
+   "sgd_per_gram": 50.05,
+   "usd_per_troy_ounce": 1222,
+   "sgd_per_usd": 1.2738
+  },
+  {
+   "month": "2014-11",
+   "sgd_per_gram": 48.94,
+   "usd_per_troy_ounce": 1175,
+   "sgd_per_usd": 1.2956
+  },
+  {
+   "month": "2014-12",
+   "sgd_per_gram": 50.8,
+   "usd_per_troy_ounce": 1201,
+   "sgd_per_usd": 1.3155
+  },
+  {
+   "month": "2015-01",
+   "sgd_per_gram": 53.79,
+   "usd_per_troy_ounce": 1251,
+   "sgd_per_usd": 1.3374
+  },
+  {
+   "month": "2015-02",
+   "sgd_per_gram": 53.43,
+   "usd_per_troy_ounce": 1227,
+   "sgd_per_usd": 1.3544
+  },
+  {
+   "month": "2015-03",
+   "sgd_per_gram": 52.2,
+   "usd_per_troy_ounce": 1179,
+   "sgd_per_usd": 1.3771
+  },
+  {
+   "month": "2015-04",
+   "sgd_per_gram": 52.04,
+   "usd_per_troy_ounce": 1199,
+   "sgd_per_usd": 1.35
+  },
+  {
+   "month": "2015-05",
+   "sgd_per_gram": 51.45,
+   "usd_per_troy_ounce": 1199,
+   "sgd_per_usd": 1.3347
+  },
+  {
+   "month": "2015-06",
+   "sgd_per_gram": 51.14,
+   "usd_per_troy_ounce": 1182,
+   "sgd_per_usd": 1.3457
+  },
+  {
+   "month": "2015-07",
+   "sgd_per_gram": 49.35,
+   "usd_per_troy_ounce": 1128,
+   "sgd_per_usd": 1.3608
+  },
+  {
+   "month": "2015-08",
+   "sgd_per_gram": 50.32,
+   "usd_per_troy_ounce": 1118,
+   "sgd_per_usd": 1.3999
+  },
+  {
+   "month": "2015-09",
+   "sgd_per_gram": 51.18,
+   "usd_per_troy_ounce": 1125,
+   "sgd_per_usd": 1.415
+  },
+  {
+   "month": "2015-10",
+   "sgd_per_gram": 52.24,
+   "usd_per_troy_ounce": 1159,
+   "sgd_per_usd": 1.4019
+  },
+  {
+   "month": "2015-11",
+   "sgd_per_gram": 49.32,
+   "usd_per_troy_ounce": 1086,
+   "sgd_per_usd": 1.4125
+  },
+  {
+   "month": "2015-12",
+   "sgd_per_gram": 48.73,
+   "usd_per_troy_ounce": 1076,
+   "sgd_per_usd": 1.4085
+  },
+  {
+   "month": "2016-01",
+   "sgd_per_gram": 50.6,
+   "usd_per_troy_ounce": 1098,
+   "sgd_per_usd": 1.4335
+  },
+  {
+   "month": "2016-02",
+   "sgd_per_gram": 54.26,
+   "usd_per_troy_ounce": 1200,
+   "sgd_per_usd": 1.4063
+  },
+  {
+   "month": "2016-03",
+   "sgd_per_gram": 55.03,
+   "usd_per_troy_ounce": 1245,
+   "sgd_per_usd": 1.3748
+  },
+  {
+   "month": "2016-04",
+   "sgd_per_gram": 53.94,
+   "usd_per_troy_ounce": 1242,
+   "sgd_per_usd": 1.3509
+  },
+  {
+   "month": "2016-05",
+   "sgd_per_gram": 55.57,
+   "usd_per_troy_ounce": 1261,
+   "sgd_per_usd": 1.3706
+  },
+  {
+   "month": "2016-06",
+   "sgd_per_gram": 55.61,
+   "usd_per_troy_ounce": 1276,
+   "sgd_per_usd": 1.3555
+  },
+  {
+   "month": "2016-07",
+   "sgd_per_gram": 58.06,
+   "usd_per_troy_ounce": 1337,
+   "sgd_per_usd": 1.3508
+  },
+  {
+   "month": "2016-08",
+   "sgd_per_gram": 58.05,
+   "usd_per_troy_ounce": 1340,
+   "sgd_per_usd": 1.3474
+  },
+  {
+   "month": "2016-09",
+   "sgd_per_gram": 57.99,
+   "usd_per_troy_ounce": 1327,
+   "sgd_per_usd": 1.3592
+  },
+  {
+   "month": "2016-10",
+   "sgd_per_gram": 56.36,
+   "usd_per_troy_ounce": 1267,
+   "sgd_per_usd": 1.3836
+  },
+  {
+   "month": "2016-11",
+   "sgd_per_gram": 56.13,
+   "usd_per_troy_ounce": 1238,
+   "sgd_per_usd": 1.4101
+  },
+  {
+   "month": "2016-12",
+   "sgd_per_gram": 53.41,
+   "usd_per_troy_ounce": 1157,
+   "sgd_per_usd": 1.4358
+  },
+  {
+   "month": "2017-01",
+   "sgd_per_gram": 54.76,
+   "usd_per_troy_ounce": 1192,
+   "sgd_per_usd": 1.4288
+  },
+  {
+   "month": "2017-02",
+   "sgd_per_gram": 56.14,
+   "usd_per_troy_ounce": 1234,
+   "sgd_per_usd": 1.415
+  },
+  {
+   "month": "2017-03",
+   "sgd_per_gram": 55.63,
+   "usd_per_troy_ounce": 1231,
+   "sgd_per_usd": 1.4057
+  },
+  {
+   "month": "2017-04",
+   "sgd_per_gram": 56.95,
+   "usd_per_troy_ounce": 1267,
+   "sgd_per_usd": 1.398
+  },
+  {
+   "month": "2017-05",
+   "sgd_per_gram": 55.87,
+   "usd_per_troy_ounce": 1246,
+   "sgd_per_usd": 1.3946
+  },
+  {
+   "month": "2017-06",
+   "sgd_per_gram": 56.05,
+   "usd_per_troy_ounce": 1260,
+   "sgd_per_usd": 1.3837
+  },
+  {
+   "month": "2017-07",
+   "sgd_per_gram": 54.55,
+   "usd_per_troy_ounce": 1237,
+   "sgd_per_usd": 1.3717
+  },
+  {
+   "month": "2017-08",
+   "sgd_per_gram": 56.13,
+   "usd_per_troy_ounce": 1283,
+   "sgd_per_usd": 1.3607
+  },
+  {
+   "month": "2017-09",
+   "sgd_per_gram": 57.02,
+   "usd_per_troy_ounce": 1314,
+   "sgd_per_usd": 1.3497
+  },
+  {
+   "month": "2017-10",
+   "sgd_per_gram": 55.98,
+   "usd_per_troy_ounce": 1280,
+   "sgd_per_usd": 1.3604
+  },
+  {
+   "month": "2017-11",
+   "sgd_per_gram": 55.89,
+   "usd_per_troy_ounce": 1282,
+   "sgd_per_usd": 1.3561
+  },
+  {
+   "month": "2017-12",
+   "sgd_per_gram": 54.73,
+   "usd_per_troy_ounce": 1264,
+   "sgd_per_usd": 1.3467
+  },
+  {
+   "month": "2018-01",
+   "sgd_per_gram": 56.57,
+   "usd_per_troy_ounce": 1331,
+   "sgd_per_usd": 1.322
+  },
+  {
+   "month": "2018-02",
+   "sgd_per_gram": 56.48,
+   "usd_per_troy_ounce": 1331,
+   "sgd_per_usd": 1.3198
+  },
+  {
+   "month": "2018-03",
+   "sgd_per_gram": 56.01,
+   "usd_per_troy_ounce": 1325,
+   "sgd_per_usd": 1.3148
+  },
+  {
+   "month": "2018-04",
+   "sgd_per_gram": 56.44,
+   "usd_per_troy_ounce": 1335,
+   "sgd_per_usd": 1.3149
+  },
+  {
+   "month": "2018-05",
+   "sgd_per_gram": 56.08,
+   "usd_per_troy_ounce": 1303,
+   "sgd_per_usd": 1.3387
+  },
+  {
+   "month": "2018-06",
+   "sgd_per_gram": 55.54,
+   "usd_per_troy_ounce": 1282,
+   "sgd_per_usd": 1.3474
+  },
+  {
+   "month": "2018-07",
+   "sgd_per_gram": 54.26,
+   "usd_per_troy_ounce": 1238,
+   "sgd_per_usd": 1.3632
+  },
+  {
+   "month": "2018-08",
+   "sgd_per_gram": 52.9,
+   "usd_per_troy_ounce": 1202,
+   "sgd_per_usd": 1.3689
+  },
+  {
+   "month": "2018-09",
+   "sgd_per_gram": 52.83,
+   "usd_per_troy_ounce": 1198,
+   "sgd_per_usd": 1.3715
+  },
+  {
+   "month": "2018-10",
+   "sgd_per_gram": 53.87,
+   "usd_per_troy_ounce": 1215,
+   "sgd_per_usd": 1.3791
+  },
+  {
+   "month": "2018-11",
+   "sgd_per_gram": 54,
+   "usd_per_troy_ounce": 1221,
+   "sgd_per_usd": 1.3755
+  },
+  {
+   "month": "2018-12",
+   "sgd_per_gram": 55.07,
+   "usd_per_troy_ounce": 1250,
+   "sgd_per_usd": 1.3703
+  },
+  {
+   "month": "2019-01",
+   "sgd_per_gram": 56.34,
+   "usd_per_troy_ounce": 1292,
+   "sgd_per_usd": 1.3564
+  },
+  {
+   "month": "2019-02",
+   "sgd_per_gram": 57.45,
+   "usd_per_troy_ounce": 1320,
+   "sgd_per_usd": 1.3537
+  },
+  {
+   "month": "2019-03",
+   "sgd_per_gram": 56.64,
+   "usd_per_troy_ounce": 1301,
+   "sgd_per_usd": 1.354
+  },
+  {
+   "month": "2019-04",
+   "sgd_per_gram": 56.07,
+   "usd_per_troy_ounce": 1286,
+   "sgd_per_usd": 1.3561
+  },
+  {
+   "month": "2019-05",
+   "sgd_per_gram": 56.58,
+   "usd_per_troy_ounce": 1284,
+   "sgd_per_usd": 1.3707
+  },
+  {
+   "month": "2019-06",
+   "sgd_per_gram": 59.55,
+   "usd_per_troy_ounce": 1359,
+   "sgd_per_usd": 1.363
+  },
+  {
+   "month": "2019-07",
+   "sgd_per_gram": 61.81,
+   "usd_per_troy_ounce": 1413,
+   "sgd_per_usd": 1.3606
+  },
+  {
+   "month": "2019-08",
+   "sgd_per_gram": 66.79,
+   "usd_per_troy_ounce": 1500,
+   "sgd_per_usd": 1.385
+  },
+  {
+   "month": "2019-09",
+   "sgd_per_gram": 67.05,
+   "usd_per_troy_ounce": 1511,
+   "sgd_per_usd": 1.3802
+  },
+  {
+   "month": "2019-10",
+   "sgd_per_gram": 65.91,
+   "usd_per_troy_ounce": 1495,
+   "sgd_per_usd": 1.3713
+  },
+  {
+   "month": "2019-11",
+   "sgd_per_gram": 64.4,
+   "usd_per_troy_ounce": 1471,
+   "sgd_per_usd": 1.3616
+  },
+  {
+   "month": "2019-12",
+   "sgd_per_gram": 64.54,
+   "usd_per_troy_ounce": 1479,
+   "sgd_per_usd": 1.3573
+  },
+  {
+   "month": "2020-01",
+   "sgd_per_gram": 67.79,
+   "usd_per_troy_ounce": 1561,
+   "sgd_per_usd": 1.3508
+  },
+  {
+   "month": "2020-02",
+   "sgd_per_gram": 71.35,
+   "usd_per_troy_ounce": 1597,
+   "sgd_per_usd": 1.3897
+  },
+  {
+   "month": "2020-03",
+   "sgd_per_gram": 72.5,
+   "usd_per_troy_ounce": 1592,
+   "sgd_per_usd": 1.4165
+  },
+  {
+   "month": "2020-04",
+   "sgd_per_gram": 77.08,
+   "usd_per_troy_ounce": 1683,
+   "sgd_per_usd": 1.4245
+  },
+  {
+   "month": "2020-05",
+   "sgd_per_gram": 78.23,
+   "usd_per_troy_ounce": 1716,
+   "sgd_per_usd": 1.418
+  },
+  {
+   "month": "2020-06",
+   "sgd_per_gram": 77.63,
+   "usd_per_troy_ounce": 1732,
+   "sgd_per_usd": 1.3941
+  },
+  {
+   "month": "2020-07",
+   "sgd_per_gram": 82.44,
+   "usd_per_troy_ounce": 1847,
+   "sgd_per_usd": 1.3883
+  },
+  {
+   "month": "2020-08",
+   "sgd_per_gram": 86.71,
+   "usd_per_troy_ounce": 1969,
+   "sgd_per_usd": 1.3697
+  },
+  {
+   "month": "2020-09",
+   "sgd_per_gram": 84.38,
+   "usd_per_troy_ounce": 1922,
+   "sgd_per_usd": 1.3655
+  },
+  {
+   "month": "2020-10",
+   "sgd_per_gram": 83.05,
+   "usd_per_troy_ounce": 1900,
+   "sgd_per_usd": 1.3596
+  },
+  {
+   "month": "2020-11",
+   "sgd_per_gram": 80.86,
+   "usd_per_troy_ounce": 1866,
+   "sgd_per_usd": 1.3478
+  },
+  {
+   "month": "2020-12",
+   "sgd_per_gram": 79.59,
+   "usd_per_troy_ounce": 1858,
+   "sgd_per_usd": 1.3324
+  },
+  {
+   "month": "2021-01",
+   "sgd_per_gram": 79.58,
+   "usd_per_troy_ounce": 1867,
+   "sgd_per_usd": 1.3257
+  },
+  {
+   "month": "2021-02",
+   "sgd_per_gram": 77.16,
+   "usd_per_troy_ounce": 1808,
+   "sgd_per_usd": 1.3274
+  },
+  {
+   "month": "2021-03",
+   "sgd_per_gram": 74.14,
+   "usd_per_troy_ounce": 1718,
+   "sgd_per_usd": 1.3423
+  },
+  {
+   "month": "2021-04",
+   "sgd_per_gram": 75.51,
+   "usd_per_troy_ounce": 1760,
+   "sgd_per_usd": 1.3344
+  },
+  {
+   "month": "2021-05",
+   "sgd_per_gram": 79.12,
+   "usd_per_troy_ounce": 1850,
+   "sgd_per_usd": 1.3303
+  },
+  {
+   "month": "2021-06",
+   "sgd_per_gram": 78.64,
+   "usd_per_troy_ounce": 1835,
+   "sgd_per_usd": 1.333
+  },
+  {
+   "month": "2021-07",
+   "sgd_per_gram": 78.72,
+   "usd_per_troy_ounce": 1808,
+   "sgd_per_usd": 1.3543
+  },
+  {
+   "month": "2021-08",
+   "sgd_per_gram": 77.77,
+   "usd_per_troy_ounce": 1785,
+   "sgd_per_usd": 1.3552
+  },
+  {
+   "month": "2021-09",
+   "sgd_per_gram": 76.9,
+   "usd_per_troy_ounce": 1775,
+   "sgd_per_usd": 1.3475
+  },
+  {
+   "month": "2021-10",
+   "sgd_per_gram": 77.19,
+   "usd_per_troy_ounce": 1777,
+   "sgd_per_usd": 1.3511
+  },
+  {
+   "month": "2021-11",
+   "sgd_per_gram": 79.51,
+   "usd_per_troy_ounce": 1822,
+   "sgd_per_usd": 1.3574
+  },
+  {
+   "month": "2021-12",
+   "sgd_per_gram": 78.45,
+   "usd_per_troy_ounce": 1790,
+   "sgd_per_usd": 1.3632
+  },
+  {
+   "month": "2022-01",
+   "sgd_per_gram": 78.86,
+   "usd_per_troy_ounce": 1816,
+   "sgd_per_usd": 1.3506
+  },
+  {
+   "month": "2022-02",
+   "sgd_per_gram": 80.36,
+   "usd_per_troy_ounce": 1856,
+   "sgd_per_usd": 1.3467
+  },
+  {
+   "month": "2022-03",
+   "sgd_per_gram": 85.13,
+   "usd_per_troy_ounce": 1948,
+   "sgd_per_usd": 1.3593
+  },
+  {
+   "month": "2022-04",
+   "sgd_per_gram": 85.04,
+   "usd_per_troy_ounce": 1937,
+   "sgd_per_usd": 1.3656
+  },
+  {
+   "month": "2022-05",
+   "sgd_per_gram": 82.12,
+   "usd_per_troy_ounce": 1849,
+   "sgd_per_usd": 1.3814
+  },
+  {
+   "month": "2022-06",
+   "sgd_per_gram": 81.72,
+   "usd_per_troy_ounce": 1837,
+   "sgd_per_usd": 1.3837
+  },
+  {
+   "month": "2022-07",
+   "sgd_per_gram": 77.72,
+   "usd_per_troy_ounce": 1733,
+   "sgd_per_usd": 1.3949
+  },
+  {
+   "month": "2022-08",
+   "sgd_per_gram": 78.55,
+   "usd_per_troy_ounce": 1765,
+   "sgd_per_usd": 1.3843
+  },
+  {
+   "month": "2022-09",
+   "sgd_per_gram": 76.4,
+   "usd_per_troy_ounce": 1681,
+   "sgd_per_usd": 1.4136
+  },
+  {
+   "month": "2022-10",
+   "sgd_per_gram": 76.21,
+   "usd_per_troy_ounce": 1664,
+   "sgd_per_usd": 1.4245
+  },
+  {
+   "month": "2022-11",
+   "sgd_per_gram": 76.95,
+   "usd_per_troy_ounce": 1725,
+   "sgd_per_usd": 1.3874
+  },
+  {
+   "month": "2022-12",
+   "sgd_per_gram": 78.16,
+   "usd_per_troy_ounce": 1798,
+   "sgd_per_usd": 1.352
+  },
+  {
+   "month": "2023-01",
+   "sgd_per_gram": 80.9,
+   "usd_per_troy_ounce": 1898,
+   "sgd_per_usd": 1.3258
+  },
+  {
+   "month": "2023-02",
+   "sgd_per_gram": 79.37,
+   "usd_per_troy_ounce": 1855,
+   "sgd_per_usd": 1.3309
+  },
+  {
+   "month": "2023-03",
+   "sgd_per_gram": 82.46,
+   "usd_per_troy_ounce": 1913,
+   "sgd_per_usd": 1.3407
+  },
+  {
+   "month": "2023-04",
+   "sgd_per_gram": 85.64,
+   "usd_per_troy_ounce": 2000,
+   "sgd_per_usd": 1.3319
+  },
+  {
+   "month": "2023-05",
+   "sgd_per_gram": 85.77,
+   "usd_per_troy_ounce": 1992,
+   "sgd_per_usd": 1.3393
+  },
+  {
+   "month": "2023-06",
+   "sgd_per_gram": 84.09,
+   "usd_per_troy_ounce": 1943,
+   "sgd_per_usd": 1.3461
+  },
+  {
+   "month": "2023-07",
+   "sgd_per_gram": 83.71,
+   "usd_per_troy_ounce": 1951,
+   "sgd_per_usd": 1.3346
+  },
+  {
+   "month": "2023-08",
+   "sgd_per_gram": 83.32,
+   "usd_per_troy_ounce": 1919,
+   "sgd_per_usd": 1.3505
+  },
+  {
+   "month": "2023-09",
+   "sgd_per_gram": 84.01,
+   "usd_per_troy_ounce": 1916,
+   "sgd_per_usd": 1.3638
+  },
+  {
+   "month": "2023-10",
+   "sgd_per_gram": 84.33,
+   "usd_per_troy_ounce": 1916,
+   "sgd_per_usd": 1.369
+  },
+  {
+   "month": "2023-11",
+   "sgd_per_gram": 86,
+   "usd_per_troy_ounce": 1984,
+   "sgd_per_usd": 1.3482
+  },
+  {
+   "month": "2023-12",
+   "sgd_per_gram": 86.79,
+   "usd_per_troy_ounce": 2026,
+   "sgd_per_usd": 1.3324
+  },
+  {
+   "month": "2024-01",
+   "sgd_per_gram": 87.33,
+   "usd_per_troy_ounce": 2034,
+   "sgd_per_usd": 1.3355
+  },
+  {
+   "month": "2024-02",
+   "sgd_per_gram": 87.45,
+   "usd_per_troy_ounce": 2023,
+   "sgd_per_usd": 1.3445
+  },
+  {
+   "month": "2024-03",
+   "sgd_per_gram": 92.98,
+   "usd_per_troy_ounce": 2158,
+   "sgd_per_usd": 1.3401
+  },
+  {
+   "month": "2024-04",
+   "sgd_per_gram": 101.69,
+   "usd_per_troy_ounce": 2331,
+   "sgd_per_usd": 1.3569
+  },
+  {
+   "month": "2024-05",
+   "sgd_per_gram": 102.13,
+   "usd_per_troy_ounce": 2351,
+   "sgd_per_usd": 1.3512
+  },
+  {
+   "month": "2024-06",
+   "sgd_per_gram": 101.08,
+   "usd_per_troy_ounce": 2326,
+   "sgd_per_usd": 1.3516
+  },
+  {
+   "month": "2024-07",
+   "sgd_per_gram": 103.84,
+   "usd_per_troy_ounce": 2398,
+   "sgd_per_usd": 1.3469
+  },
+  {
+   "month": "2024-08",
+   "sgd_per_gram": 104.5,
+   "usd_per_troy_ounce": 2470,
+   "sgd_per_usd": 1.3159
+  },
+  {
+   "month": "2024-09",
+   "sgd_per_gram": 107.16,
+   "usd_per_troy_ounce": 2571,
+   "sgd_per_usd": 1.2964
+  },
+  {
+   "month": "2024-10",
+   "sgd_per_gram": 113.21,
+   "usd_per_troy_ounce": 2690,
+   "sgd_per_usd": 1.309
+  },
+  {
+   "month": "2024-11",
+   "sgd_per_gram": 113.91,
+   "usd_per_troy_ounce": 2651,
+   "sgd_per_usd": 1.3365
+  },
+  {
+   "month": "2024-12",
+   "sgd_per_gram": 114.96,
+   "usd_per_troy_ounce": 2648,
+   "sgd_per_usd": 1.3503
+  },
+  {
+   "month": "2025-01",
+   "sgd_per_gram": 118.71,
+   "usd_per_troy_ounce": 2710,
+   "sgd_per_usd": 1.3625
+  },
+  {
+   "month": "2025-02",
+   "sgd_per_gram": 125.36,
+   "usd_per_troy_ounce": 2895,
+   "sgd_per_usd": 1.3469
+  },
+  {
+   "month": "2025-03",
+   "sgd_per_gram": 128.15,
+   "usd_per_troy_ounce": 2983,
+   "sgd_per_usd": 1.3362
+  },
+  {
+   "month": "2025-04",
+   "sgd_per_gram": 137.04,
+   "usd_per_troy_ounce": 3218,
+   "sgd_per_usd": 1.3246
+  },
+  {
+   "month": "2025-05",
+   "sgd_per_gram": 137.64,
+   "usd_per_troy_ounce": 3309,
+   "sgd_per_usd": 1.2938
+  },
+  {
+   "month": "2025-06",
+   "sgd_per_gram": 138.45,
+   "usd_per_troy_ounce": 3353,
+   "sgd_per_usd": 1.2843
+  },
+  {
+   "month": "2025-07",
+   "sgd_per_gram": 137.55,
+   "usd_per_troy_ounce": 3340,
+   "sgd_per_usd": 1.2809
+  },
+  {
+   "month": "2025-08",
+   "sgd_per_gram": 139.21,
+   "usd_per_troy_ounce": 3368,
+   "sgd_per_usd": 1.2856
+  },
+  {
+   "month": "2025-09",
+   "sgd_per_gram": 151.5,
+   "usd_per_troy_ounce": 3668,
+   "sgd_per_usd": 1.2847
+  },
+  {
+   "month": "2025-10",
+   "sgd_per_gram": 168.98,
+   "usd_per_troy_ounce": 4058,
+   "sgd_per_usd": 1.2952
+  },
+  {
+   "month": "2025-11",
+   "sgd_per_gram": 171.23,
+   "usd_per_troy_ounce": 4087,
+   "sgd_per_usd": 1.3031
+  },
+  {
+   "month": "2025-12",
+   "sgd_per_gram": 178.94,
+   "usd_per_troy_ounce": 4309,
+   "sgd_per_usd": 1.2916
+  },
+  {
+   "month": "2026-01",
+   "sgd_per_gram": 195.65,
+   "usd_per_troy_ounce": 4753,
+   "sgd_per_usd": 1.2803
+  },
+  {
+   "month": "2026-02",
+   "sgd_per_gram": 204.51,
+   "usd_per_troy_ounce": 5020,
+   "sgd_per_usd": 1.2671
+  },
+  {
+   "month": "2026-03",
+   "sgd_per_gram": 199.71,
+   "usd_per_troy_ounce": 4856,
+   "sgd_per_usd": 1.2792
+  },
+  {
+   "month": "2026-04",
+   "sgd_per_gram": 193.8,
+   "usd_per_troy_ounce": 4721,
+   "sgd_per_usd": 1.2768
+  },
+  {
+   "month": "2026-05",
+   "sgd_per_gram": 188.12,
+   "usd_per_troy_ounce": 4587,
+   "sgd_per_usd": 1.2756
+  },
+  {
+   "month": "2026-06",
+   "sgd_per_gram": 175.12,
+   "usd_per_troy_ounce": 4228,
+   "sgd_per_usd": 1.2883
+  },
+  {
+   "month": "2026-07",
+   "sgd_per_gram": 169.11,
+   "usd_per_troy_ounce": 4073,
+   "sgd_per_usd": 1.2914
+  },
+  {
+   "month": "2026-08",
+   "sgd_per_gram": 181.03,
+   "usd_per_troy_ounce": 4411,
+   "sgd_per_usd": 1.2765
+  },
+  {
+   "month": "2026-09",
+   "sgd_per_gram": 176.73,
+   "usd_per_troy_ounce": 4319,
+   "sgd_per_usd": 1.2727
+  },
+  {
+   "month": "2026-10",
+   "sgd_per_gram": 168.88,
+   "usd_per_troy_ounce": 4105,
+   "sgd_per_usd": 1.2796
+  }
+ ]
+}
