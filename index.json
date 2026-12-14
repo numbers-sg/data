@@ -34,6 +34,21 @@
    ]
   },
   {
+   "id": "fixed-deposit-mas",
+   "title": "Singapore fixed deposit rates, MAS bank average, 1983 to 2021",
+   "question": "What did Singapore's leading banks pay on fixed deposits and savings, monthly from 1983 to 2021?",
+   "rows": 462,
+   "from": "1983-01",
+   "to": "2021-06",
+   "hash": "sha256:f17ad71684ada44cca444eee22d769e4a1e3bca1d7a667449478468b4eea4eb2",
+   "updated": "2026-12-14",
+   "page_url": "https://numbers.sg/rates/fixed-deposit-rates/",
+   "api": "https://numbers.sg/api/v1/fixed-deposit-mas",
+   "sources": [
+    "Monetary Authority of Singapore (MAS)"
+   ]
+  },
+  {
    "id": "fx-sgd-cny",
    "title": "Singapore dollar to Chinese yuan, since 1993 (daily from 2003)",
    "question": "What is the Singapore dollar worth in yuan, on any day since 1993?",

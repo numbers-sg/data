@@ -140,6 +140,61 @@
    }
   },
   {
+   "name": "fixed-deposit-mas",
+   "path": "datasets/fixed-deposit-mas/fixed-deposit-mas.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "title": "Singapore fixed deposit rates, MAS bank average, 1983 to 2021",
+   "description": "MAS's monthly average of the rates 10 leading banks quoted for 3, 6 and 12-month Singapore-dollar fixed deposits and savings accounts, January 1983 to June 2021, when MAS stopped the series. Not the same measure as the Numbers.sg average from October 2026: don't join the two.",
+   "homepage": "https://numbers.sg/rates/fixed-deposit-rates/",
+   "sources": [
+    {
+     "title": "Monetary Authority of Singapore (MAS)",
+     "path": "https://www.mas.gov.sg/statistics"
+    }
+   ],
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "month",
+      "type": "yearmonth",
+      "description": "The month the average rates are for."
+     },
+     {
+      "name": "fd_3m_pct",
+      "type": "number",
+      "description": "Average rate quoted by 10 leading banks for a 3-month Singapore-dollar fixed deposit."
+     },
+     {
+      "name": "fd_6m_pct",
+      "type": "number",
+      "description": "Average rate quoted by 10 leading banks for a 6-month Singapore-dollar fixed deposit."
+     },
+     {
+      "name": "fd_12m_pct",
+      "type": "number",
+      "description": "Average rate quoted by 10 leading banks for a 12-month Singapore-dollar fixed deposit."
+     },
+     {
+      "name": "savings_pct",
+      "type": "number",
+      "description": "Average rate quoted by 10 leading banks for a savings account."
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
    "name": "fx-sgd-cny",
    "path": "datasets/fx-sgd-cny/fx-sgd-cny.csv",
    "format": "csv",

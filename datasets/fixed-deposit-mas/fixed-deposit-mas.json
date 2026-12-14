@@ -1,0 +1,3317 @@
+{
+ "dataset": "fixed-deposit-mas",
+ "title": "Singapore fixed deposit rates, MAS bank average, 1983 to 2021",
+ "description": "MAS's monthly average of the rates 10 leading banks quoted for 3, 6 and 12-month Singapore-dollar fixed deposits and savings accounts, January 1983 to June 2021, when MAS stopped the series. Not the same measure as the Numbers.sg average from October 2026: don't join the two.",
+ "question": "What did Singapore's leading banks pay on fixed deposits and savings, monthly from 1983 to 2021?",
+ "row": {
+  "is": "One month",
+  "time_key": "month",
+  "primary_key": [
+   "month"
+  ]
+ },
+ "coverage": {
+  "from": "1983-01",
+  "to": "2021-06"
+ },
+ "fields": [
+  {
+   "name": "month",
+   "type": "month",
+   "meaning": "The month the average rates are for.",
+   "nullable": false
+  },
+  {
+   "name": "fd_3m_pct",
+   "type": "number",
+   "unit": "percent a year",
+   "meaning": "Average rate quoted by 10 leading banks for a 3-month Singapore-dollar fixed deposit.",
+   "nullable": false,
+   "csv_column": "mas_fd_3m_pct"
+  },
+  {
+   "name": "fd_6m_pct",
+   "type": "number",
+   "unit": "percent a year",
+   "meaning": "Average rate quoted by 10 leading banks for a 6-month Singapore-dollar fixed deposit.",
+   "nullable": false,
+   "csv_column": "mas_fd_6m_pct"
+  },
+  {
+   "name": "fd_12m_pct",
+   "type": "number",
+   "unit": "percent a year",
+   "meaning": "Average rate quoted by 10 leading banks for a 12-month Singapore-dollar fixed deposit.",
+   "nullable": false,
+   "csv_column": "mas_fd_12m_pct"
+  },
+  {
+   "name": "savings_pct",
+   "type": "number",
+   "unit": "percent a year",
+   "meaning": "Average rate quoted by 10 leading banks for a savings account.",
+   "nullable": false,
+   "csv_column": "mas_savings_pct"
+  }
+ ],
+ "sources": [
+  {
+   "publisher": "Monetary Authority of Singapore (MAS)",
+   "url": "https://www.mas.gov.sg/statistics",
+   "terms": "MAS Terms of Use of Datasets",
+   "terms_url": "https://www.mas.gov.sg/terms-of-use"
+  }
+ ],
+ "licence": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "terms_page": "https://numbers.sg/data/licence/"
+ },
+ "attribution": {
+  "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/rates/fixed-deposit-rates/), CC BY 4.0",
+  "notices": [
+   "Contains information from Singapore fixed deposit rates, MAS bank average, 1983 to 2021 accessed on 2026-12-14 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+  ]
+ },
+ "page_url": "https://numbers.sg/rates/fixed-deposit-rates/",
+ "method": "https://numbers.sg/rates/fixed-deposit-rates/#method",
+ "api": "https://numbers.sg/api/v1/fixed-deposit-mas",
+ "hash": "sha256:f17ad71684ada44cca444eee22d769e4a1e3bca1d7a667449478468b4eea4eb2",
+ "rows_updated": "2026-12-14",
+ "data": [
+  {
+   "month": "1983-01",
+   "fd_3m_pct": 6.75,
+   "fd_6m_pct": 6.8,
+   "fd_12m_pct": 7.13,
+   "savings_pct": 6.5
+  },
+  {
+   "month": "1983-02",
+   "fd_3m_pct": 6.4,
+   "fd_6m_pct": 6.7,
+   "fd_12m_pct": 6.93,
+   "savings_pct": 6.4
+  },
+  {
+   "month": "1983-03",
+   "fd_3m_pct": 6.18,
+   "fd_6m_pct": 6.48,
+   "fd_12m_pct": 6.83,
+   "savings_pct": 6.3
+  },
+  {
+   "month": "1983-04",
+   "fd_3m_pct": 6.1,
+   "fd_6m_pct": 6.35,
+   "fd_12m_pct": 6.73,
+   "savings_pct": 6.15
+  },
+  {
+   "month": "1983-05",
+   "fd_3m_pct": 6.1,
+   "fd_6m_pct": 6.35,
+   "fd_12m_pct": 6.73,
+   "savings_pct": 6.13
+  },
+  {
+   "month": "1983-06",
+   "fd_3m_pct": 6.05,
+   "fd_6m_pct": 6.3,
+   "fd_12m_pct": 6.63,
+   "savings_pct": 6.08
+  },
+  {
+   "month": "1983-07",
+   "fd_3m_pct": 6.18,
+   "fd_6m_pct": 6.4,
+   "fd_12m_pct": 6.65,
+   "savings_pct": 6.13
+  },
+  {
+   "month": "1983-08",
+   "fd_3m_pct": 6.3,
+   "fd_6m_pct": 6.48,
+   "fd_12m_pct": 6.73,
+   "savings_pct": 6.23
+  },
+  {
+   "month": "1983-09",
+   "fd_3m_pct": 6.38,
+   "fd_6m_pct": 6.5,
+   "fd_12m_pct": 6.73,
+   "savings_pct": 6.23
+  },
+  {
+   "month": "1983-10",
+   "fd_3m_pct": 6.35,
+   "fd_6m_pct": 6.48,
+   "fd_12m_pct": 6.7,
+   "savings_pct": 6.2
+  },
+  {
+   "month": "1983-11",
+   "fd_3m_pct": 6.45,
+   "fd_6m_pct": 6.48,
+   "fd_12m_pct": 6.7,
+   "savings_pct": 6.2
+  },
+  {
+   "month": "1983-12",
+   "fd_3m_pct": 6.53,
+   "fd_6m_pct": 6.55,
+   "fd_12m_pct": 6.75,
+   "savings_pct": 6.3
+  },
+  {
+   "month": "1984-01",
+   "fd_3m_pct": 6.63,
+   "fd_6m_pct": 6.63,
+   "fd_12m_pct": 6.83,
+   "savings_pct": 6.38
+  },
+  {
+   "month": "1984-02",
+   "fd_3m_pct": 6.63,
+   "fd_6m_pct": 6.6,
+   "fd_12m_pct": 6.8,
+   "savings_pct": 6.38
+  },
+  {
+   "month": "1984-03",
+   "fd_3m_pct": 6.78,
+   "fd_6m_pct": 6.75,
+   "fd_12m_pct": 6.95,
+   "savings_pct": 6.48
+  },
+  {
+   "month": "1984-04",
+   "fd_3m_pct": 7.18,
+   "fd_6m_pct": 7.13,
+   "fd_12m_pct": 7.18,
+   "savings_pct": 6.96
+  },
+  {
+   "month": "1984-05",
+   "fd_3m_pct": 7.35,
+   "fd_6m_pct": 7.33,
+   "fd_12m_pct": 7.35,
+   "savings_pct": 7.16
+  },
+  {
+   "month": "1984-06",
+   "fd_3m_pct": 7.35,
+   "fd_6m_pct": 7.33,
+   "fd_12m_pct": 7.35,
+   "savings_pct": 7.26
+  },
+  {
+   "month": "1984-07",
+   "fd_3m_pct": 7.35,
+   "fd_6m_pct": 7.33,
+   "fd_12m_pct": 7.35,
+   "savings_pct": 7.26
+  },
+  {
+   "month": "1984-08",
+   "fd_3m_pct": 7.35,
+   "fd_6m_pct": 7.33,
+   "fd_12m_pct": 7.35,
+   "savings_pct": 7.26
+  },
+  {
+   "month": "1984-09",
+   "fd_3m_pct": 7.58,
+   "fd_6m_pct": 7.6,
+   "fd_12m_pct": 7.58,
+   "savings_pct": 7.49
+  },
+  {
+   "month": "1984-10",
+   "fd_3m_pct": 7.1,
+   "fd_6m_pct": 7.28,
+   "fd_12m_pct": 7.43,
+   "savings_pct": 7.14
+  },
+  {
+   "month": "1984-11",
+   "fd_3m_pct": 6.4,
+   "fd_6m_pct": 6.65,
+   "fd_12m_pct": 6.98,
+   "savings_pct": 6.78
+  },
+  {
+   "month": "1984-12",
+   "fd_3m_pct": 6,
+   "fd_6m_pct": 6.35,
+   "fd_12m_pct": 6.8,
+   "savings_pct": 6.53
+  },
+  {
+   "month": "1985-01",
+   "fd_3m_pct": 5.78,
+   "fd_6m_pct": 6.1,
+   "fd_12m_pct": 6.55,
+   "savings_pct": 6.3
+  },
+  {
+   "month": "1985-02",
+   "fd_3m_pct": 5.7,
+   "fd_6m_pct": 6.03,
+   "fd_12m_pct": 6.5,
+   "savings_pct": 6.28
+  },
+  {
+   "month": "1985-03",
+   "fd_3m_pct": 5.73,
+   "fd_6m_pct": 6.03,
+   "fd_12m_pct": 6.5,
+   "savings_pct": 6.28
+  },
+  {
+   "month": "1985-04",
+   "fd_3m_pct": 5.38,
+   "fd_6m_pct": 5.68,
+   "fd_12m_pct": 6.15,
+   "savings_pct": 6.13
+  },
+  {
+   "month": "1985-05",
+   "fd_3m_pct": 5.15,
+   "fd_6m_pct": 5.4,
+   "fd_12m_pct": 5.83,
+   "savings_pct": 5.9
+  },
+  {
+   "month": "1985-06",
+   "fd_3m_pct": 5.03,
+   "fd_6m_pct": 5.28,
+   "fd_12m_pct": 5.65,
+   "savings_pct": 5.68
+  },
+  {
+   "month": "1985-07",
+   "fd_3m_pct": 4.63,
+   "fd_6m_pct": 4.9,
+   "fd_12m_pct": 5.23,
+   "savings_pct": 5.43
+  },
+  {
+   "month": "1985-08",
+   "fd_3m_pct": 4.38,
+   "fd_6m_pct": 4.63,
+   "fd_12m_pct": 4.9,
+   "savings_pct": 5.18
+  },
+  {
+   "month": "1985-09",
+   "fd_3m_pct": 4.38,
+   "fd_6m_pct": 4.6,
+   "fd_12m_pct": 4.85,
+   "savings_pct": 5.15
+  },
+  {
+   "month": "1985-10",
+   "fd_3m_pct": 4.6,
+   "fd_6m_pct": 4.73,
+   "fd_12m_pct": 4.88,
+   "savings_pct": 5.18
+  },
+  {
+   "month": "1985-11",
+   "fd_3m_pct": 4.58,
+   "fd_6m_pct": 4.7,
+   "fd_12m_pct": 4.88,
+   "savings_pct": 5.18
+  },
+  {
+   "month": "1985-12",
+   "fd_3m_pct": 4.58,
+   "fd_6m_pct": 4.7,
+   "fd_12m_pct": 4.88,
+   "savings_pct": 5.18
+  },
+  {
+   "month": "1986-01",
+   "fd_3m_pct": 4.55,
+   "fd_6m_pct": 4.68,
+   "fd_12m_pct": 4.88,
+   "savings_pct": 5.03
+  },
+  {
+   "month": "1986-02",
+   "fd_3m_pct": 4.55,
+   "fd_6m_pct": 4.68,
+   "fd_12m_pct": 4.88,
+   "savings_pct": 5.03
+  },
+  {
+   "month": "1986-03",
+   "fd_3m_pct": 4.45,
+   "fd_6m_pct": 4.63,
+   "fd_12m_pct": 4.83,
+   "savings_pct": 5
+  },
+  {
+   "month": "1986-04",
+   "fd_3m_pct": 4.43,
+   "fd_6m_pct": 4.58,
+   "fd_12m_pct": 4.75,
+   "savings_pct": 4.8
+  },
+  {
+   "month": "1986-05",
+   "fd_3m_pct": 4.43,
+   "fd_6m_pct": 4.55,
+   "fd_12m_pct": 4.73,
+   "savings_pct": 4.78
+  },
+  {
+   "month": "1986-06",
+   "fd_3m_pct": 4.43,
+   "fd_6m_pct": 4.55,
+   "fd_12m_pct": 4.73,
+   "savings_pct": 4.78
+  },
+  {
+   "month": "1986-07",
+   "fd_3m_pct": 4.1,
+   "fd_6m_pct": 4.33,
+   "fd_12m_pct": 4.4,
+   "savings_pct": 4.4
+  },
+  {
+   "month": "1986-08",
+   "fd_3m_pct": 3.9,
+   "fd_6m_pct": 4.03,
+   "fd_12m_pct": 4.18,
+   "savings_pct": 4.13
+  },
+  {
+   "month": "1986-09",
+   "fd_3m_pct": 3.33,
+   "fd_6m_pct": 3.45,
+   "fd_12m_pct": 3.68,
+   "savings_pct": 3.63
+  },
+  {
+   "month": "1986-10",
+   "fd_3m_pct": 3,
+   "fd_6m_pct": 3.13,
+   "fd_12m_pct": 3.35,
+   "savings_pct": 3.28
+  },
+  {
+   "month": "1986-11",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.03,
+   "fd_12m_pct": 3.3,
+   "savings_pct": 3.1
+  },
+  {
+   "month": "1986-12",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.03,
+   "fd_12m_pct": 3.3,
+   "savings_pct": 3.05
+  },
+  {
+   "month": "1987-01",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.03,
+   "fd_12m_pct": 3.3,
+   "savings_pct": 3.05
+  },
+  {
+   "month": "1987-02",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.03,
+   "fd_12m_pct": 3.3,
+   "savings_pct": 3.05
+  },
+  {
+   "month": "1987-03",
+   "fd_3m_pct": 2.85,
+   "fd_6m_pct": 3,
+   "fd_12m_pct": 3.28,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-04",
+   "fd_3m_pct": 2.85,
+   "fd_6m_pct": 3,
+   "fd_12m_pct": 3.28,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-05",
+   "fd_3m_pct": 2.85,
+   "fd_6m_pct": 3.05,
+   "fd_12m_pct": 3.38,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-06",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.08,
+   "fd_12m_pct": 3.45,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-07",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.08,
+   "fd_12m_pct": 3.48,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-08",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.08,
+   "fd_12m_pct": 3.48,
+   "savings_pct": 3.03
+  },
+  {
+   "month": "1987-09",
+   "fd_3m_pct": 2.9,
+   "fd_6m_pct": 3.15,
+   "fd_12m_pct": 3.6,
+   "savings_pct": 3.05
+  },
+  {
+   "month": "1987-10",
+   "fd_3m_pct": 2.98,
+   "fd_6m_pct": 3.23,
+   "fd_12m_pct": 3.76,
+   "savings_pct": 3.08
+  },
+  {
+   "month": "1987-11",
+   "fd_3m_pct": 2.95,
+   "fd_6m_pct": 3.23,
+   "fd_12m_pct": 3.74,
+   "savings_pct": 3.08
+  },
+  {
+   "month": "1987-12",
+   "fd_3m_pct": 2.85,
+   "fd_6m_pct": 3.11,
+   "fd_12m_pct": 3.53,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1988-01",
+   "fd_3m_pct": 2.66,
+   "fd_6m_pct": 2.91,
+   "fd_12m_pct": 3.31,
+   "savings_pct": 2.75
+  },
+  {
+   "month": "1988-02",
+   "fd_3m_pct": 2.61,
+   "fd_6m_pct": 2.86,
+   "fd_12m_pct": 3.26,
+   "savings_pct": 2.7
+  },
+  {
+   "month": "1988-03",
+   "fd_3m_pct": 2.58,
+   "fd_6m_pct": 2.85,
+   "fd_12m_pct": 3.25,
+   "savings_pct": 2.68
+  },
+  {
+   "month": "1988-04",
+   "fd_3m_pct": 2.58,
+   "fd_6m_pct": 2.85,
+   "fd_12m_pct": 3.25,
+   "savings_pct": 2.68
+  },
+  {
+   "month": "1988-05",
+   "fd_3m_pct": 2.58,
+   "fd_6m_pct": 2.85,
+   "fd_12m_pct": 3.28,
+   "savings_pct": 2.68
+  },
+  {
+   "month": "1988-06",
+   "fd_3m_pct": 2.6,
+   "fd_6m_pct": 2.98,
+   "fd_12m_pct": 3.45,
+   "savings_pct": 2.65
+  },
+  {
+   "month": "1988-07",
+   "fd_3m_pct": 2.7,
+   "fd_6m_pct": 3,
+   "fd_12m_pct": 3.51,
+   "savings_pct": 2.65
+  },
+  {
+   "month": "1988-08",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.18,
+   "fd_12m_pct": 3.75,
+   "savings_pct": 2.75
+  },
+  {
+   "month": "1988-09",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.23,
+   "fd_12m_pct": 3.78,
+   "savings_pct": 2.75
+  },
+  {
+   "month": "1988-10",
+   "fd_3m_pct": 2.88,
+   "fd_6m_pct": 3.23,
+   "fd_12m_pct": 3.86,
+   "savings_pct": 2.75
+  },
+  {
+   "month": "1988-11",
+   "fd_3m_pct": 2.95,
+   "fd_6m_pct": 3.33,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.83
+  },
+  {
+   "month": "1988-12",
+   "fd_3m_pct": 2.95,
+   "fd_6m_pct": 3.33,
+   "fd_12m_pct": 4.03,
+   "savings_pct": 2.83
+  },
+  {
+   "month": "1989-01",
+   "fd_3m_pct": 2.99,
+   "fd_6m_pct": 3.36,
+   "fd_12m_pct": 4.03,
+   "savings_pct": 2.83
+  },
+  {
+   "month": "1989-02",
+   "fd_3m_pct": 3.03,
+   "fd_6m_pct": 3.39,
+   "fd_12m_pct": 4,
+   "savings_pct": 2.85
+  },
+  {
+   "month": "1989-03",
+   "fd_3m_pct": 3.05,
+   "fd_6m_pct": 3.41,
+   "fd_12m_pct": 4.03,
+   "savings_pct": 2.88
+  },
+  {
+   "month": "1989-04",
+   "fd_3m_pct": 3.18,
+   "fd_6m_pct": 3.66,
+   "fd_12m_pct": 4.48,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1989-05",
+   "fd_3m_pct": 3.25,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.58,
+   "savings_pct": 2.95
+  },
+  {
+   "month": "1989-06",
+   "fd_3m_pct": 3.28,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.6,
+   "savings_pct": 2.95
+  },
+  {
+   "month": "1989-07",
+   "fd_3m_pct": 3.28,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.6,
+   "savings_pct": 2.95
+  },
+  {
+   "month": "1989-08",
+   "fd_3m_pct": 3.28,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.53,
+   "savings_pct": 2.95
+  },
+  {
+   "month": "1989-09",
+   "fd_3m_pct": 3.28,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.53,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1989-10",
+   "fd_3m_pct": 3.28,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.53,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1989-11",
+   "fd_3m_pct": 3.3,
+   "fd_6m_pct": 3.79,
+   "fd_12m_pct": 4.53,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1989-12",
+   "fd_3m_pct": 3.35,
+   "fd_6m_pct": 3.86,
+   "fd_12m_pct": 4.55,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1990-01",
+   "fd_3m_pct": 3.55,
+   "fd_6m_pct": 4.04,
+   "fd_12m_pct": 4.65,
+   "savings_pct": 2.98
+  },
+  {
+   "month": "1990-02",
+   "fd_3m_pct": 3.83,
+   "fd_6m_pct": 4.3,
+   "fd_12m_pct": 4.93,
+   "savings_pct": 3
+  },
+  {
+   "month": "1990-03",
+   "fd_3m_pct": 3.93,
+   "fd_6m_pct": 4.33,
+   "fd_12m_pct": 4.93,
+   "savings_pct": 3
+  },
+  {
+   "month": "1990-04",
+   "fd_3m_pct": 4.45,
+   "fd_6m_pct": 4.88,
+   "fd_12m_pct": 5.2,
+   "savings_pct": 3.18
+  },
+  {
+   "month": "1990-05",
+   "fd_3m_pct": 4.5,
+   "fd_6m_pct": 5,
+   "fd_12m_pct": 5.28,
+   "savings_pct": 3.28
+  },
+  {
+   "month": "1990-06",
+   "fd_3m_pct": 4.95,
+   "fd_6m_pct": 5.45,
+   "fd_12m_pct": 5.7,
+   "savings_pct": 3.58
+  },
+  {
+   "month": "1990-07",
+   "fd_3m_pct": 5.08,
+   "fd_6m_pct": 5.5,
+   "fd_12m_pct": 5.76,
+   "savings_pct": 3.65
+  },
+  {
+   "month": "1990-08",
+   "fd_3m_pct": 5.18,
+   "fd_6m_pct": 5.63,
+   "fd_12m_pct": 6.06,
+   "savings_pct": 3.85
+  },
+  {
+   "month": "1990-09",
+   "fd_3m_pct": 5.2,
+   "fd_6m_pct": 5.63,
+   "fd_12m_pct": 6.08,
+   "savings_pct": 3.88
+  },
+  {
+   "month": "1990-10",
+   "fd_3m_pct": 5.2,
+   "fd_6m_pct": 5.63,
+   "fd_12m_pct": 6.08,
+   "savings_pct": 3.88
+  },
+  {
+   "month": "1990-11",
+   "fd_3m_pct": 5.14,
+   "fd_6m_pct": 5.56,
+   "fd_12m_pct": 5.97,
+   "savings_pct": 3.85
+  },
+  {
+   "month": "1990-12",
+   "fd_3m_pct": 5.05,
+   "fd_6m_pct": 5.37,
+   "fd_12m_pct": 5.48,
+   "savings_pct": 3.83
+  },
+  {
+   "month": "1991-01",
+   "fd_3m_pct": 4.55,
+   "fd_6m_pct": 4.86,
+   "fd_12m_pct": 5.02,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-02",
+   "fd_3m_pct": 4.55,
+   "fd_6m_pct": 4.86,
+   "fd_12m_pct": 5.02,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-03",
+   "fd_3m_pct": 4.52,
+   "fd_6m_pct": 4.85,
+   "fd_12m_pct": 4.99,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-04",
+   "fd_3m_pct": 4.52,
+   "fd_6m_pct": 4.85,
+   "fd_12m_pct": 4.99,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-05",
+   "fd_3m_pct": 4.53,
+   "fd_6m_pct": 4.87,
+   "fd_12m_pct": 5,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-06",
+   "fd_3m_pct": 4.89,
+   "fd_6m_pct": 5.3,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.76
+  },
+  {
+   "month": "1991-07",
+   "fd_3m_pct": 4.96,
+   "fd_6m_pct": 5.38,
+   "fd_12m_pct": 5.43,
+   "savings_pct": 3.81
+  },
+  {
+   "month": "1991-08",
+   "fd_3m_pct": 4.93,
+   "fd_6m_pct": 5.36,
+   "fd_12m_pct": 5.42,
+   "savings_pct": 3.81
+  },
+  {
+   "month": "1991-09",
+   "fd_3m_pct": 4.88,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.28,
+   "savings_pct": 3.75
+  },
+  {
+   "month": "1991-10",
+   "fd_3m_pct": 4.71,
+   "fd_6m_pct": 4.96,
+   "fd_12m_pct": 5.03,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-11",
+   "fd_3m_pct": 4.68,
+   "fd_6m_pct": 4.96,
+   "fd_12m_pct": 5,
+   "savings_pct": 3.73
+  },
+  {
+   "month": "1991-12",
+   "fd_3m_pct": 3.84,
+   "fd_6m_pct": 4.13,
+   "fd_12m_pct": 4.17,
+   "savings_pct": 3.05
+  },
+  {
+   "month": "1992-01",
+   "fd_3m_pct": 3.46,
+   "fd_6m_pct": 3.68,
+   "fd_12m_pct": 3.83,
+   "savings_pct": 2.7
+  },
+  {
+   "month": "1992-02",
+   "fd_3m_pct": 3.1,
+   "fd_6m_pct": 3.31,
+   "fd_12m_pct": 3.56,
+   "savings_pct": 2.33
+  },
+  {
+   "month": "1992-03",
+   "fd_3m_pct": 3.1,
+   "fd_6m_pct": 3.31,
+   "fd_12m_pct": 3.56,
+   "savings_pct": 2.33
+  },
+  {
+   "month": "1992-04",
+   "fd_3m_pct": 3.1,
+   "fd_6m_pct": 3.31,
+   "fd_12m_pct": 3.56,
+   "savings_pct": 2.33
+  },
+  {
+   "month": "1992-05",
+   "fd_3m_pct": 3.1,
+   "fd_6m_pct": 3.31,
+   "fd_12m_pct": 3.56,
+   "savings_pct": 2.33
+  },
+  {
+   "month": "1992-06",
+   "fd_3m_pct": 3.05,
+   "fd_6m_pct": 3.26,
+   "fd_12m_pct": 3.51,
+   "savings_pct": 2.3
+  },
+  {
+   "month": "1992-07",
+   "fd_3m_pct": 2.81,
+   "fd_6m_pct": 3.05,
+   "fd_12m_pct": 3.31,
+   "savings_pct": 2.08
+  },
+  {
+   "month": "1992-08",
+   "fd_3m_pct": 2.77,
+   "fd_6m_pct": 3.01,
+   "fd_12m_pct": 3.27,
+   "savings_pct": 2.05
+  },
+  {
+   "month": "1992-09",
+   "fd_3m_pct": 2.56,
+   "fd_6m_pct": 2.79,
+   "fd_12m_pct": 3.06,
+   "savings_pct": 1.86
+  },
+  {
+   "month": "1992-10",
+   "fd_3m_pct": 2.46,
+   "fd_6m_pct": 2.69,
+   "fd_12m_pct": 2.97,
+   "savings_pct": 1.79
+  },
+  {
+   "month": "1992-11",
+   "fd_3m_pct": 2.46,
+   "fd_6m_pct": 2.69,
+   "fd_12m_pct": 2.97,
+   "savings_pct": 1.79
+  },
+  {
+   "month": "1992-12",
+   "fd_3m_pct": 2.46,
+   "fd_6m_pct": 2.69,
+   "fd_12m_pct": 2.97,
+   "savings_pct": 1.79
+  },
+  {
+   "month": "1993-01",
+   "fd_3m_pct": 2.46,
+   "fd_6m_pct": 2.69,
+   "fd_12m_pct": 3,
+   "savings_pct": 1.79
+  },
+  {
+   "month": "1993-02",
+   "fd_3m_pct": 2.46,
+   "fd_6m_pct": 2.69,
+   "fd_12m_pct": 3,
+   "savings_pct": 1.79
+  },
+  {
+   "month": "1993-03",
+   "fd_3m_pct": 2.28,
+   "fd_6m_pct": 2.53,
+   "fd_12m_pct": 2.83,
+   "savings_pct": 1.6
+  },
+  {
+   "month": "1993-04",
+   "fd_3m_pct": 2.27,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-05",
+   "fd_3m_pct": 2.27,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-06",
+   "fd_3m_pct": 2.27,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-07",
+   "fd_3m_pct": 2.27,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-08",
+   "fd_3m_pct": 2.27,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-09",
+   "fd_3m_pct": 2.28,
+   "fd_6m_pct": 2.53,
+   "fd_12m_pct": 2.81,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-10",
+   "fd_3m_pct": 2.26,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.79,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-11",
+   "fd_3m_pct": 2.26,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.79,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1993-12",
+   "fd_3m_pct": 2.26,
+   "fd_6m_pct": 2.51,
+   "fd_12m_pct": 2.79,
+   "savings_pct": 1.59
+  },
+  {
+   "month": "1994-01",
+   "fd_3m_pct": 2.5,
+   "fd_6m_pct": 2.75,
+   "fd_12m_pct": 3.03,
+   "savings_pct": 1.85
+  },
+  {
+   "month": "1994-02",
+   "fd_3m_pct": 2.67,
+   "fd_6m_pct": 2.93,
+   "fd_12m_pct": 3.19,
+   "savings_pct": 1.98
+  },
+  {
+   "month": "1994-03",
+   "fd_3m_pct": 2.67,
+   "fd_6m_pct": 2.93,
+   "fd_12m_pct": 3.19,
+   "savings_pct": 1.98
+  },
+  {
+   "month": "1994-04",
+   "fd_3m_pct": 2.82,
+   "fd_6m_pct": 3.07,
+   "fd_12m_pct": 3.33,
+   "savings_pct": 2.1
+  },
+  {
+   "month": "1994-05",
+   "fd_3m_pct": 2.9,
+   "fd_6m_pct": 3.15,
+   "fd_12m_pct": 3.43,
+   "savings_pct": 2.18
+  },
+  {
+   "month": "1994-06",
+   "fd_3m_pct": 2.9,
+   "fd_6m_pct": 3.15,
+   "fd_12m_pct": 3.43,
+   "savings_pct": 2.18
+  },
+  {
+   "month": "1994-07",
+   "fd_3m_pct": 2.9,
+   "fd_6m_pct": 3.15,
+   "fd_12m_pct": 3.43,
+   "savings_pct": 2.18
+  },
+  {
+   "month": "1994-08",
+   "fd_3m_pct": 3.14,
+   "fd_6m_pct": 3.42,
+   "fd_12m_pct": 3.69,
+   "savings_pct": 2.46
+  },
+  {
+   "month": "1994-09",
+   "fd_3m_pct": 3.14,
+   "fd_6m_pct": 3.42,
+   "fd_12m_pct": 3.69,
+   "savings_pct": 2.46
+  },
+  {
+   "month": "1994-10",
+   "fd_3m_pct": 3.14,
+   "fd_6m_pct": 3.42,
+   "fd_12m_pct": 3.69,
+   "savings_pct": 2.46
+  },
+  {
+   "month": "1994-11",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.18,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1994-12",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-01",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-02",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-03",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-04",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-05",
+   "fd_3m_pct": 3.62,
+   "fd_6m_pct": 3.89,
+   "fd_12m_pct": 4.23,
+   "savings_pct": 2.93
+  },
+  {
+   "month": "1995-06",
+   "fd_3m_pct": 3.45,
+   "fd_6m_pct": 3.72,
+   "fd_12m_pct": 4.06,
+   "savings_pct": 2.76
+  },
+  {
+   "month": "1995-07",
+   "fd_3m_pct": 3.45,
+   "fd_6m_pct": 3.72,
+   "fd_12m_pct": 4.06,
+   "savings_pct": 2.76
+  },
+  {
+   "month": "1995-08",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1995-09",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1995-10",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1995-11",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1995-12",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-01",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-02",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-03",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-04",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-05",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-06",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-07",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-08",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-09",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-10",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-11",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 4.01,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1996-12",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.99,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-01",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.99,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-02",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.99,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-03",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.99,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-04",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.99,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-05",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-06",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-07",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-08",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-09",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-10",
+   "fd_3m_pct": 3.41,
+   "fd_6m_pct": 3.67,
+   "fd_12m_pct": 3.98,
+   "savings_pct": 2.72
+  },
+  {
+   "month": "1997-11",
+   "fd_3m_pct": 3.46,
+   "fd_6m_pct": 3.7,
+   "fd_12m_pct": 4,
+   "savings_pct": 2.75
+  },
+  {
+   "month": "1997-12",
+   "fd_3m_pct": 4.1,
+   "fd_6m_pct": 4.2,
+   "fd_12m_pct": 4.41,
+   "savings_pct": 3.08
+  },
+  {
+   "month": "1998-01",
+   "fd_3m_pct": 5.17,
+   "fd_6m_pct": 5.19,
+   "fd_12m_pct": 5.34,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-02",
+   "fd_3m_pct": 5.22,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-03",
+   "fd_3m_pct": 5.16,
+   "fd_6m_pct": 5.18,
+   "fd_12m_pct": 5.32,
+   "savings_pct": 3.46
+  },
+  {
+   "month": "1998-04",
+   "fd_3m_pct": 5.16,
+   "fd_6m_pct": 5.18,
+   "fd_12m_pct": 5.32,
+   "savings_pct": 3.46
+  },
+  {
+   "month": "1998-05",
+   "fd_3m_pct": 5.22,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-06",
+   "fd_3m_pct": 5.22,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-07",
+   "fd_3m_pct": 5.22,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-08",
+   "fd_3m_pct": 5.22,
+   "fd_6m_pct": 5.24,
+   "fd_12m_pct": 5.38,
+   "savings_pct": 3.49
+  },
+  {
+   "month": "1998-09",
+   "fd_3m_pct": 4.76,
+   "fd_6m_pct": 4.79,
+   "fd_12m_pct": 4.94,
+   "savings_pct": 3.24
+  },
+  {
+   "month": "1998-10",
+   "fd_3m_pct": 4.23,
+   "fd_6m_pct": 4.24,
+   "fd_12m_pct": 4.35,
+   "savings_pct": 2.92
+  },
+  {
+   "month": "1998-11",
+   "fd_3m_pct": 2.95,
+   "fd_6m_pct": 3.05,
+   "fd_12m_pct": 3.11,
+   "savings_pct": 1.9
+  },
+  {
+   "month": "1998-12",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.08,
+   "fd_12m_pct": 2.51,
+   "savings_pct": 1.43
+  },
+  {
+   "month": "1999-01",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.06,
+   "fd_12m_pct": 2.47,
+   "savings_pct": 1.41
+  },
+  {
+   "month": "1999-02",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.06,
+   "fd_12m_pct": 2.47,
+   "savings_pct": 1.41
+  },
+  {
+   "month": "1999-03",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.36
+  },
+  {
+   "month": "1999-04",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.36
+  },
+  {
+   "month": "1999-05",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.36
+  },
+  {
+   "month": "1999-06",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.36
+  },
+  {
+   "month": "1999-07",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "1999-08",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "1999-09",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "1999-10",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "1999-11",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "1999-12",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "2000-01",
+   "fd_3m_pct": 1.68,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.34
+  },
+  {
+   "month": "2000-02",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-03",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-04",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-05",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-06",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-07",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-08",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-09",
+   "fd_3m_pct": 1.72,
+   "fd_6m_pct": 2.07,
+   "fd_12m_pct": 2.46,
+   "savings_pct": 1.3
+  },
+  {
+   "month": "2000-10",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.42,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2000-11",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.42,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2000-12",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.42,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-01",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.42,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-02",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.37,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-03",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.37,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-04",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.37,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-05",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.37,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-06",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.36,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-07",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.36,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-08",
+   "fd_3m_pct": 1.7,
+   "fd_6m_pct": 2.04,
+   "fd_12m_pct": 2.33,
+   "savings_pct": 1.28
+  },
+  {
+   "month": "2001-09",
+   "fd_3m_pct": 1.36,
+   "fd_6m_pct": 1.69,
+   "fd_12m_pct": 1.93,
+   "savings_pct": 0.96
+  },
+  {
+   "month": "2001-10",
+   "fd_3m_pct": 1.15,
+   "fd_6m_pct": 1.45,
+   "fd_12m_pct": 1.67,
+   "savings_pct": 0.82
+  },
+  {
+   "month": "2001-11",
+   "fd_3m_pct": 1.11,
+   "fd_6m_pct": 1.43,
+   "fd_12m_pct": 1.61,
+   "savings_pct": 0.79
+  },
+  {
+   "month": "2001-12",
+   "fd_3m_pct": 1.02,
+   "fd_6m_pct": 1.33,
+   "fd_12m_pct": 1.53,
+   "savings_pct": 0.77
+  },
+  {
+   "month": "2002-01",
+   "fd_3m_pct": 1,
+   "fd_6m_pct": 1.29,
+   "fd_12m_pct": 1.51,
+   "savings_pct": 0.75
+  },
+  {
+   "month": "2002-02",
+   "fd_3m_pct": 0.98,
+   "fd_6m_pct": 1.25,
+   "fd_12m_pct": 1.46,
+   "savings_pct": 0.71
+  },
+  {
+   "month": "2002-03",
+   "fd_3m_pct": 0.95,
+   "fd_6m_pct": 1.23,
+   "fd_12m_pct": 1.44,
+   "savings_pct": 0.71
+  },
+  {
+   "month": "2002-04",
+   "fd_3m_pct": 0.95,
+   "fd_6m_pct": 1.23,
+   "fd_12m_pct": 1.44,
+   "savings_pct": 0.71
+  },
+  {
+   "month": "2002-05",
+   "fd_3m_pct": 0.91,
+   "fd_6m_pct": 1.18,
+   "fd_12m_pct": 1.38,
+   "savings_pct": 0.6
+  },
+  {
+   "month": "2002-06",
+   "fd_3m_pct": 0.91,
+   "fd_6m_pct": 1.18,
+   "fd_12m_pct": 1.4,
+   "savings_pct": 0.54
+  },
+  {
+   "month": "2002-07",
+   "fd_3m_pct": 0.83,
+   "fd_6m_pct": 1.11,
+   "fd_12m_pct": 1.38,
+   "savings_pct": 0.52
+  },
+  {
+   "month": "2002-08",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.06,
+   "fd_12m_pct": 1.33,
+   "savings_pct": 0.45
+  },
+  {
+   "month": "2002-09",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.05,
+   "fd_12m_pct": 1.33,
+   "savings_pct": 0.45
+  },
+  {
+   "month": "2002-10",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.05,
+   "fd_12m_pct": 1.33,
+   "savings_pct": 0.45
+  },
+  {
+   "month": "2002-11",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.05,
+   "fd_12m_pct": 1.32,
+   "savings_pct": 0.44
+  },
+  {
+   "month": "2002-12",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.05,
+   "fd_12m_pct": 1.32,
+   "savings_pct": 0.44
+  },
+  {
+   "month": "2003-01",
+   "fd_3m_pct": 0.78,
+   "fd_6m_pct": 1.05,
+   "fd_12m_pct": 1.3,
+   "savings_pct": 0.44
+  },
+  {
+   "month": "2003-02",
+   "fd_3m_pct": 0.73,
+   "fd_6m_pct": 1.01,
+   "fd_12m_pct": 1.25,
+   "savings_pct": 0.38
+  },
+  {
+   "month": "2003-03",
+   "fd_3m_pct": 0.62,
+   "fd_6m_pct": 0.88,
+   "fd_12m_pct": 1.15,
+   "savings_pct": 0.32
+  },
+  {
+   "month": "2003-04",
+   "fd_3m_pct": 0.62,
+   "fd_6m_pct": 0.88,
+   "fd_12m_pct": 1.15,
+   "savings_pct": 0.32
+  },
+  {
+   "month": "2003-05",
+   "fd_3m_pct": 0.44,
+   "fd_6m_pct": 0.56,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-06",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-07",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-08",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-09",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-10",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-11",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2003-12",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2004-01",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2004-02",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-03",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-04",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-05",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-06",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-07",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-08",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.71,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-09",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-10",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-11",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2004-12",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-01",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-02",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-03",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.72,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-04",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-05",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-06",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-07",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-08",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-09",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2005-10",
+   "fd_3m_pct": 0.45,
+   "fd_6m_pct": 0.57,
+   "fd_12m_pct": 0.78,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2005-11",
+   "fd_3m_pct": 0.53,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.83,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2005-12",
+   "fd_3m_pct": 0.56,
+   "fd_6m_pct": 0.66,
+   "fd_12m_pct": 0.86,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-01",
+   "fd_3m_pct": 0.56,
+   "fd_6m_pct": 0.66,
+   "fd_12m_pct": 0.86,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-02",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.66,
+   "fd_12m_pct": 0.87,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-03",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.88,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-04",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-05",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.68,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-06",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.68,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-07",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.69,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.26
+  },
+  {
+   "month": "2006-08",
+   "fd_3m_pct": 0.58,
+   "fd_6m_pct": 0.69,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2006-09",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.68,
+   "fd_12m_pct": 0.89,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2006-10",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.87,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2006-11",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.88,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2006-12",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.88,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-01",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.87,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-02",
+   "fd_3m_pct": 0.57,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.87,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-03",
+   "fd_3m_pct": 0.56,
+   "fd_6m_pct": 0.67,
+   "fd_12m_pct": 0.87,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-04",
+   "fd_3m_pct": 0.53,
+   "fd_6m_pct": 0.64,
+   "fd_12m_pct": 0.85,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-05",
+   "fd_3m_pct": 0.52,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.83,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-06",
+   "fd_3m_pct": 0.51,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.83,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-07",
+   "fd_3m_pct": 0.51,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.84,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-08",
+   "fd_3m_pct": 0.52,
+   "fd_6m_pct": 0.63,
+   "fd_12m_pct": 0.84,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-09",
+   "fd_3m_pct": 0.53,
+   "fd_6m_pct": 0.64,
+   "fd_12m_pct": 0.85,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-10",
+   "fd_3m_pct": 0.51,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.84,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-11",
+   "fd_3m_pct": 0.51,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.83,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2007-12",
+   "fd_3m_pct": 0.51,
+   "fd_6m_pct": 0.62,
+   "fd_12m_pct": 0.83,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2008-01",
+   "fd_3m_pct": 0.48,
+   "fd_6m_pct": 0.59,
+   "fd_12m_pct": 0.79,
+   "savings_pct": 0.25
+  },
+  {
+   "month": "2008-02",
+   "fd_3m_pct": 0.46,
+   "fd_6m_pct": 0.55,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2008-03",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.71,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2008-04",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.71,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2008-05",
+   "fd_3m_pct": 0.42,
+   "fd_6m_pct": 0.52,
+   "fd_12m_pct": 0.71,
+   "savings_pct": 0.24
+  },
+  {
+   "month": "2008-06",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.73,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-07",
+   "fd_3m_pct": 0.4,
+   "fd_6m_pct": 0.54,
+   "fd_12m_pct": 0.74,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-08",
+   "fd_3m_pct": 0.39,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.73,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-09",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.53,
+   "fd_12m_pct": 0.73,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-10",
+   "fd_3m_pct": 0.43,
+   "fd_6m_pct": 0.55,
+   "fd_12m_pct": 0.73,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-11",
+   "fd_3m_pct": 0.41,
+   "fd_6m_pct": 0.55,
+   "fd_12m_pct": 0.73,
+   "savings_pct": 0.23
+  },
+  {
+   "month": "2008-12",
+   "fd_3m_pct": 0.39,
+   "fd_6m_pct": 0.51,
+   "fd_12m_pct": 0.7,
+   "savings_pct": 0.22
+  },
+  {
+   "month": "2009-01",
+   "fd_3m_pct": 0.38,
+   "fd_6m_pct": 0.49,
+   "fd_12m_pct": 0.69,
+   "savings_pct": 0.22
+  },
+  {
+   "month": "2009-02",
+   "fd_3m_pct": 0.37,
+   "fd_6m_pct": 0.46,
+   "fd_12m_pct": 0.64,
+   "savings_pct": 0.21
+  },
+  {
+   "month": "2009-03",
+   "fd_3m_pct": 0.32,
+   "fd_6m_pct": 0.37,
+   "fd_12m_pct": 0.58,
+   "savings_pct": 0.2
+  },
+  {
+   "month": "2009-04",
+   "fd_3m_pct": 0.32,
+   "fd_6m_pct": 0.36,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.18
+  },
+  {
+   "month": "2009-05",
+   "fd_3m_pct": 0.32,
+   "fd_6m_pct": 0.36,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.17
+  },
+  {
+   "month": "2009-06",
+   "fd_3m_pct": 0.27,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.54,
+   "savings_pct": 0.17
+  },
+  {
+   "month": "2009-07",
+   "fd_3m_pct": 0.26,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2009-08",
+   "fd_3m_pct": 0.26,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2009-09",
+   "fd_3m_pct": 0.26,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2009-10",
+   "fd_3m_pct": 0.25,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2009-11",
+   "fd_3m_pct": 0.25,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2009-12",
+   "fd_3m_pct": 0.25,
+   "fd_6m_pct": 0.34,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.15
+  },
+  {
+   "month": "2010-01",
+   "fd_3m_pct": 0.22,
+   "fd_6m_pct": 0.31,
+   "fd_12m_pct": 0.51,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2010-02",
+   "fd_3m_pct": 0.22,
+   "fd_6m_pct": 0.31,
+   "fd_12m_pct": 0.51,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-03",
+   "fd_3m_pct": 0.22,
+   "fd_6m_pct": 0.31,
+   "fd_12m_pct": 0.51,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-04",
+   "fd_3m_pct": 0.22,
+   "fd_6m_pct": 0.31,
+   "fd_12m_pct": 0.51,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-05",
+   "fd_3m_pct": 0.21,
+   "fd_6m_pct": 0.3,
+   "fd_12m_pct": 0.49,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-06",
+   "fd_3m_pct": 0.21,
+   "fd_6m_pct": 0.3,
+   "fd_12m_pct": 0.48,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-07",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.29,
+   "fd_12m_pct": 0.47,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-08",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.29,
+   "fd_12m_pct": 0.47,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-09",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.29,
+   "fd_12m_pct": 0.47,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2010-10",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.28,
+   "fd_12m_pct": 0.45,
+   "savings_pct": 0.13
+  },
+  {
+   "month": "2010-11",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.28,
+   "fd_12m_pct": 0.45,
+   "savings_pct": 0.13
+  },
+  {
+   "month": "2010-12",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.28,
+   "fd_12m_pct": 0.45,
+   "savings_pct": 0.13
+  },
+  {
+   "month": "2011-01",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-02",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-03",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-04",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-05",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-06",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-07",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.43,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-08",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.24,
+   "fd_12m_pct": 0.39,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-09",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.38,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2011-10",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.21,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2011-11",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2011-12",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-01",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.29,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-02",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.29,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-03",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.29,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-04",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.29,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-05",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.29,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-06",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.3,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-07",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.19,
+   "fd_12m_pct": 0.3,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-08",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-09",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-10",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-11",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2012-12",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2013-01",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2013-02",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2013-03",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2013-04",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-05",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-06",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-07",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-08",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-09",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-10",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-11",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2013-12",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2014-01",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2014-02",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2014-03",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2014-04",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2014-05",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2014-06",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-07",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-08",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-09",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-10",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-11",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2014-12",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.21,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-01",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.21,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-02",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-03",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-04",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-05",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-06",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.32,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-07",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.11
+  },
+  {
+   "month": "2015-08",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2015-09",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2015-10",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2015-11",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2015-12",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.24,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-01",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-02",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-03",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-04",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-05",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-06",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-07",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-08",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-09",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-10",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-11",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2016-12",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.35,
+   "savings_pct": 0.14
+  },
+  {
+   "month": "2017-01",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.18
+  },
+  {
+   "month": "2017-02",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.18
+  },
+  {
+   "month": "2017-03",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-04",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-05",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-06",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-07",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-08",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-09",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-10",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-11",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2017-12",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.2,
+   "fd_12m_pct": 0.33,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-01",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-02",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-03",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-04",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.34,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-05",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.37,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-06",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.22,
+   "fd_12m_pct": 0.37,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-07",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.38,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-08",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.4,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-09",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.4,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-10",
+   "fd_3m_pct": 0.16,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.4,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-11",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.44,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2018-12",
+   "fd_3m_pct": 0.17,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.45,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-01",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.24,
+   "fd_12m_pct": 0.45,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-02",
+   "fd_3m_pct": 0.19,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.48,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-03",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.55,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-04",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.55,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-05",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.55,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-06",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-07",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-08",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-09",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-10",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-11",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2019-12",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.26,
+   "fd_12m_pct": 0.57,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-01",
+   "fd_3m_pct": 0.25,
+   "fd_6m_pct": 0.3,
+   "fd_12m_pct": 0.61,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-02",
+   "fd_3m_pct": 0.25,
+   "fd_6m_pct": 0.3,
+   "fd_12m_pct": 0.61,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-03",
+   "fd_3m_pct": 0.24,
+   "fd_6m_pct": 0.29,
+   "fd_12m_pct": 0.6,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-04",
+   "fd_3m_pct": 0.22,
+   "fd_6m_pct": 0.27,
+   "fd_12m_pct": 0.58,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-05",
+   "fd_3m_pct": 0.2,
+   "fd_6m_pct": 0.25,
+   "fd_12m_pct": 0.53,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-06",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.52,
+   "savings_pct": 0.16
+  },
+  {
+   "month": "2020-07",
+   "fd_3m_pct": 0.18,
+   "fd_6m_pct": 0.23,
+   "fd_12m_pct": 0.52,
+   "savings_pct": 0.12
+  },
+  {
+   "month": "2020-08",
+   "fd_3m_pct": 0.15,
+   "fd_6m_pct": 0.21,
+   "fd_12m_pct": 0.49,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2020-09",
+   "fd_3m_pct": 0.14,
+   "fd_6m_pct": 0.18,
+   "fd_12m_pct": 0.31,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2020-10",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.17,
+   "fd_12m_pct": 0.28,
+   "savings_pct": 0.1
+  },
+  {
+   "month": "2020-11",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.17,
+   "fd_12m_pct": 0.26,
+   "savings_pct": 0.09
+  },
+  {
+   "month": "2020-12",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.17,
+   "fd_12m_pct": 0.25,
+   "savings_pct": 0.09
+  },
+  {
+   "month": "2021-01",
+   "fd_3m_pct": 0.13,
+   "fd_6m_pct": 0.17,
+   "fd_12m_pct": 0.25,
+   "savings_pct": 0.08
+  },
+  {
+   "month": "2021-02",
+   "fd_3m_pct": 0.12,
+   "fd_6m_pct": 0.17,
+   "fd_12m_pct": 0.25,
+   "savings_pct": 0.08
+  },
+  {
+   "month": "2021-03",
+   "fd_3m_pct": 0.12,
+   "fd_6m_pct": 0.15,
+   "fd_12m_pct": 0.24,
+   "savings_pct": 0.08
+  },
+  {
+   "month": "2021-04",
+   "fd_3m_pct": 0.12,
+   "fd_6m_pct": 0.16,
+   "fd_12m_pct": 0.24,
+   "savings_pct": 0.08
+  },
+  {
+   "month": "2021-05",
+   "fd_3m_pct": 0.12,
+   "fd_6m_pct": 0.16,
+   "fd_12m_pct": 0.24,
+   "savings_pct": 0.07
+  },
+  {
+   "month": "2021-06",
+   "fd_3m_pct": 0.12,
+   "fd_6m_pct": 0.15,
+   "fd_12m_pct": 0.24,
+   "savings_pct": 0.07
+  }
+ ]
+}
