@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1988-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -72,8 +72,8 @@
  "page_url": "https://numbers.sg/prices/gold/",
  "method": "https://numbers.sg/prices/gold/#method",
  "api": "https://numbers.sg/api/v1/gold-monthly",
- "hash": "sha256:07199883f24899408900a40cba086c1107da51b0a14d7531f1869c22b4a2d6b9",
- "rows_updated": "2026-12-14",
+ "hash": "sha256:8928a4f3f9e572479755710046491044cb17fcd83fc4de6e0a8f6d564cf666eb",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "1988-01",
@@ -2870,6 +2870,12 @@
    "sgd_per_gram": 168.88,
    "usd_per_troy_ounce": 4105,
    "sgd_per_usd": 1.2796
+  },
+  {
+   "month": "2026-11",
+   "sgd_per_gram": 157.96,
+   "usd_per_troy_ounce": 3821,
+   "sgd_per_usd": 1.2858
   }
  ]
 }

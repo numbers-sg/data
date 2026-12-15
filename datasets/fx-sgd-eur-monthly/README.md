@@ -8,10 +8,10 @@ SingStat's monthly average exchange rate for the euro (table M700051, averages o
 
 | | |
 |---|---|
-| Rows | 334 |
+| Rows | 335 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 1999 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 1999 to Nov 2026 |
+| Rows last changed here | 15 Dec 2026 |
 | Source | Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-eur/](https://numbers.sg/currency/sgd-to-eur/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-eur-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `eur_per_sgd` | 0.697 |
-| `sgd_per_eur` | 1.4348 |
+| `month` | 2026-11 |
+| `eur_per_sgd` | 0.7031 |
+| `sgd_per_eur` | 1.4223 |
 | `source` | SingStat M700051 |
 
 ## Fields
@@ -86,7 +86,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to euro, monthly averages since 1999}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-eur/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-15; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

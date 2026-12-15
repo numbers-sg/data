@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1993-06",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -64,8 +64,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-cny/",
  "method": "https://numbers.sg/currency/sgd-to-cny/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-cny-monthly",
- "hash": "sha256:c5091b42c887ac65264e3011a0e8e90406411ebd3281fc6eaa96f33d6fb91eff",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:61781e8e690c3a271eb8218654b30a8ec9d7ab1e277b0ce3f46486055fa34287",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "1993-06",
@@ -2471,6 +2471,12 @@
    "month": "2026-10",
    "cny_per_sgd": 5.2247,
    "sgd_per_100_cny": 19.14,
+   "source": "SingStat M700051"
+  },
+  {
+   "month": "2026-11",
+   "cny_per_sgd": 5.1867,
+   "sgd_per_100_cny": 19.28,
    "source": "SingStat M700051"
   }
  ]

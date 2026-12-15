@@ -8,10 +8,10 @@ SingStat's monthly average exchange rate for the rupee (table M700051, averages 
 
 | | |
 |---|---|
-| Rows | 250 |
+| Rows | 251 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 2006 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 2006 to Nov 2026 |
+| Rows last changed here | 15 Dec 2026 |
 | Source | Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-inr/](https://numbers.sg/currency/sgd-to-inr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-inr-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `inr_per_sgd` | 74.5935 |
-| `sgd_per_100_inr` | 1.3406 |
+| `month` | 2026-11 |
+| `inr_per_sgd` | 72.812 |
+| `sgd_per_100_inr` | 1.3734 |
 | `source` | SingStat M700051 |
 
 ## Fields
@@ -90,7 +90,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Indian rupee, monthly averages since 2006}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-inr/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-15; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

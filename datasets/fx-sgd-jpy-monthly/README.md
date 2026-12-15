@@ -8,10 +8,10 @@ SingStat's monthly average exchange rate for the yen (table M700051, averages of
 
 | | |
 |---|---|
-| Rows | 466 |
+| Rows | 467 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 1988 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 1988 to Nov 2026 |
+| Rows last changed here | 15 Dec 2026 |
 | Source | Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-jpy/](https://numbers.sg/currency/sgd-to-jpy/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-jpy-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `jpy_per_sgd` | 123.3959 |
-| `sgd_per_100_jpy` | 0.8104 |
+| `month` | 2026-11 |
+| `jpy_per_sgd` | 123.5788 |
+| `sgd_per_100_jpy` | 0.8092 |
 | `source` | SingStat M700051 |
 
 ## Fields
@@ -90,7 +90,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Japanese yen, monthly averages since 1988}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-jpy/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-15; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

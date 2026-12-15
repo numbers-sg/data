@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1988-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -64,8 +64,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-jpy/",
  "method": "https://numbers.sg/currency/sgd-to-jpy/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-jpy-monthly",
- "hash": "sha256:5d87407e0bc8f3f9c345fc0665d56d180b42b64532f9746723b37adda8da86cf",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:5ff39dbdaa895223de9fba45813dcd5ef519990576439d3d7199b96358ebbf06",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "1988-01",
@@ -2861,6 +2861,12 @@
    "month": "2026-10",
    "jpy_per_sgd": 123.3959,
    "sgd_per_100_jpy": 0.8104,
+   "source": "SingStat M700051"
+  },
+  {
+   "month": "2026-11",
+   "jpy_per_sgd": 123.5788,
+   "sgd_per_100_jpy": 0.8092,
    "source": "SingStat M700051"
   }
  ]

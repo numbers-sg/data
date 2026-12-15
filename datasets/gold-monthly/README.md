@@ -8,10 +8,10 @@ The World Bank's monthly average gold price in US$ a troy ounce, converted to Si
 
 | | |
 |---|---|
-| Rows | 466 |
+| Rows | 467 |
 | Each row | One month |
-| Covers | Jan 1988 to Oct 2026 |
-| Rows last changed here | 14 Dec 2026 |
+| Covers | Jan 1988 to Nov 2026 |
+| Rows last changed here | 15 Dec 2026 |
 | Source | World Bank, Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/prices/gold/](https://numbers.sg/prices/gold/) |
@@ -37,10 +37,10 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/gold-monthly.csv")`
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `sgd_per_gram` | 168.88 |
-| `usd_per_troy_ounce` | 4105 |
-| `sgd_per_usd` | 1.2796 |
+| `month` | 2026-11 |
+| `sgd_per_gram` | 157.96 |
+| `usd_per_troy_ounce` | 3821 |
+| `sgd_per_usd` | 1.2858 |
 
 ## Fields
 
@@ -89,7 +89,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Gold price in Singapore dollars a gram, monthly since 1988}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/prices/gold/}},
-  note = {Rows last changed 2026-12-14; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-15; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

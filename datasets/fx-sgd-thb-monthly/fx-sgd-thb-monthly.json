@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2003-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -64,8 +64,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-thb/",
  "method": "https://numbers.sg/currency/sgd-to-thb/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-thb-monthly",
- "hash": "sha256:fea9bd11c5313704a53c88e090add3e0fe65d7321bc034dfe3f6b3938924df6b",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:547ae09668a31211f7c6d5584c4190f802a2b6dbf7184940a30bb1e80938cd0e",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "2003-01",
@@ -1781,6 +1781,12 @@
    "month": "2026-10",
    "thb_per_sgd": 26.2867,
    "sgd_per_1000_thb": 38.042,
+   "source": "SingStat M700051"
+  },
+  {
+   "month": "2026-11",
+   "thb_per_sgd": 26.3013,
+   "sgd_per_1000_thb": 38.021,
    "source": "SingStat M700051"
   }
  ]

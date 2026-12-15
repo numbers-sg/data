@@ -8,10 +8,10 @@ SingStat's monthly average exchange rate for the baht (table M700051, averages o
 
 | | |
 |---|---|
-| Rows | 286 |
+| Rows | 287 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 2003 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 2003 to Nov 2026 |
+| Rows last changed here | 15 Dec 2026 |
 | Source | Department of Statistics (SingStat) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-thb/](https://numbers.sg/currency/sgd-to-thb/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-thb-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `thb_per_sgd` | 26.2867 |
-| `sgd_per_1000_thb` | 38.042 |
+| `month` | 2026-11 |
+| `thb_per_sgd` | 26.3013 |
+| `sgd_per_1000_thb` | 38.021 |
 | `source` | SingStat M700051 |
 
 ## Fields
@@ -88,7 +88,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Thai baht, monthly averages since 2003}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-thb/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-15; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

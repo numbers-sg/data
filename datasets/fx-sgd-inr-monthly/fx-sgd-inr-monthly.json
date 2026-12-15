@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2006-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -64,8 +64,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-inr/",
  "method": "https://numbers.sg/currency/sgd-to-inr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-inr-monthly",
- "hash": "sha256:8088f4837654487e319f421373257af496c2f4fc0e359efc0696a36c9c7291d8",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:db8131d86701d83981742c5ae69f15af54b49af9a7ba85c316778d3491257131",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "2006-01",
@@ -1565,6 +1565,12 @@
    "month": "2026-10",
    "inr_per_sgd": 74.5935,
    "sgd_per_100_inr": 1.3406,
+   "source": "SingStat M700051"
+  },
+  {
+   "month": "2026-11",
+   "inr_per_sgd": 72.812,
+   "sgd_per_100_inr": 1.3734,
    "source": "SingStat M700051"
   }
  ]

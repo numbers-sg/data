@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1999-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -64,8 +64,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-eur/",
  "method": "https://numbers.sg/currency/sgd-to-eur/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-eur-monthly",
- "hash": "sha256:c7acfe37c66ad6d5ccd27326fa3d945872fe58a0d03e977a0dbf71da996f97ff",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:29a95c2c7be61e54b5983c7ff85f2e009455489f08fddf31b33acaa271db2b89",
+ "rows_updated": "2026-12-15",
  "data": [
   {
    "month": "1999-01",
@@ -2069,6 +2069,12 @@
    "month": "2026-10",
    "eur_per_sgd": 0.697,
    "sgd_per_eur": 1.4348,
+   "source": "SingStat M700051"
+  },
+  {
+   "month": "2026-11",
+   "eur_per_sgd": 0.7031,
+   "sgd_per_eur": 1.4223,
    "source": "SingStat M700051"
   }
  ]
