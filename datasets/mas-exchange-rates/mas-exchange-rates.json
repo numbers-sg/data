@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1988-01-08",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
  "fields": [
   {
@@ -233,14 +233,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/), CC BY 4.0",
   "notices": [
-   "Contains information from MAS Exchange Rates accessed on 2026-12-15 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from MAS Exchange Rates accessed on 2026-12-16 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/",
  "method": "https://numbers.sg/currency/#method",
  "api": "https://numbers.sg/api/v1/mas-exchange-rates",
- "hash": "sha256:b9af178e7d4805f43dfac12ba8fd2ed8c52fc07085632ae43898ea47906e816f",
- "rows_updated": "2026-12-15",
+ "hash": "sha256:8021e8025d787b321aaad7abdf40c660c060f9feb8db59e8c0385fce05d910be",
+ "rows_updated": "2026-12-16",
  "data": [
   {
    "date": "1988-01-08",
@@ -170116,6 +170116,31 @@
    "sgd_per_100_thb": 3.8285,
    "sgd_per_100_aed": 35.4,
    "sgd_per_100_vnd": 0.005002
+  },
+  {
+   "date": "2026-12-16",
+   "frequency": "daily",
+   "sgd_per_eur": 1.3979,
+   "sgd_per_gbp": 1.6685,
+   "sgd_per_usd": 1.3014,
+   "sgd_per_100_aud": 83.64,
+   "sgd_per_100_cad": 90.11,
+   "sgd_per_100_cny": 19.39,
+   "sgd_per_100_hkd": 16.61,
+   "sgd_per_100_inr": 1.4136,
+   "sgd_per_100_idr": 0.007066,
+   "sgd_per_100_jpy": 0.8036,
+   "sgd_per_100_krw": 0.0963,
+   "sgd_per_100_myr": 31.14,
+   "sgd_per_100_twd": 3.9293,
+   "sgd_per_100_nzd": 69.62,
+   "sgd_per_100_php": 2.0326,
+   "sgd_per_100_qar": 35.72,
+   "sgd_per_100_sar": 34.68,
+   "sgd_per_100_chf": 149.55,
+   "sgd_per_100_thb": 3.8269,
+   "sgd_per_100_aed": 35.43,
+   "sgd_per_100_vnd": 0.004996
   }
  ]
 }
