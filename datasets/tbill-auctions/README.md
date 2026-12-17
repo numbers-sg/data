@@ -8,10 +8,10 @@ Every MAS auction of 6-month and 1-year Singapore Treasury bills since May 1987:
 
 | | |
 |---|---|
-| Rows | 344 |
+| Rows | 345 |
 | Each row | One T-bill auction (one issue) |
-| Covers | 25 May 1987 to 3 Dec 2026 |
-| Rows last changed here | 4 Dec 2026 |
+| Covers | 25 May 1987 to 17 Dec 2026 |
+| Rows last changed here | 17 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/rates/t-bills/](https://numbers.sg/rates/t-bills/) |
@@ -37,22 +37,22 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/tbill-auctions.csv")`
 
 | Field | Value |
 |---|---|
-| `auction_date` | 2026-12-03 |
+| `auction_date` | 2026-12-17 |
 | `tbill` | 6-month |
-| `issue_code` | BS26124E |
-| `issue_date` | 2026-12-08 |
-| `maturity_date` | 2027-06-08 |
+| `issue_code` | BS26125F |
+| `issue_date` | 2026-12-22 |
+| `maturity_date` | 2027-06-22 |
 | `days` | 182 |
-| `cutoff_yield_pct` | 2.09 |
-| `cutoff_price_sgd_per_100` | 98.958 |
-| `yield_on_cash_paid_pct` | 2.11 |
-| `median_yield_pct` | 2.02 |
-| `average_yield_pct` | 1.94 |
-| `amount_sold_sgd_m` | 8500 |
-| `bids_sgd_m` | 16340.731 |
-| `bid_to_cover` | 1.92 |
+| `cutoff_yield_pct` | 2.18 |
+| `cutoff_price_sgd_per_100` | 98.913 |
+| `yield_on_cash_paid_pct` | 2.2 |
+| `median_yield_pct` | 2.1 |
+| `average_yield_pct` | 2.01 |
+| `amount_sold_sgd_m` | 8400 |
+| `bids_sgd_m` | 15253.778 |
+| `bid_to_cover` | 1.82 |
 | `non_competitive_filled_pct` | 100 |
-| `competitive_at_cutoff_filled_pct` | 14.58 |
+| `competitive_at_cutoff_filled_pct` | 76.28 |
 | `source` | MAS SGS auction results; compiled by Numbers.sg |
 
 ## Fields
@@ -85,9 +85,7 @@ How each figure is read and checked: [numbers.sg/rates/t-bills/#method](https://
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **12 Dec 2026:** How soon after noon do T-bill results appear? MAS gives “about an hour” on one page and “typically 2 hours” on another, and ours had repeated one in some places and the other elsewhere. It now reads one to two hours throughout. On 4 November, 19 November and 3 December the cut-off yield was there when we looked at 2:10 pm.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -99,7 +97,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from SGS auction results and issuance calendar accessed on 2026-12-04 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from SGS auction results and issuance calendar accessed on 2026-12-17 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -114,7 +112,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore T-bill auction results}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/rates/t-bills/}},
-  note = {Rows last changed 2026-12-04; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

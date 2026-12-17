@@ -59,11 +59,9 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-inr/#method](ht
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 - **26 Nov 2026:** The rupee CSV gains 250 months of averages from January 2006, and the rupee’s long slide is plain in them: 27.18 rupees to the Singapore dollar that first month, a low of 26.54 in June 2007, and a record 75.00 in September 2026. The note had claimed these months were already included, and the chart’s key carried a SingStat entry with nothing drawn; both now match.
-- **7 Nov 2026:** The rupee page’s summary and search description said it had every day since 2008. MAS’s daily rupee rate begins on 3 January 2006, and the page now says so. A record date read “In 3 January”; it now reads “On”.
-- **2 Nov 2026:** Corrected on SGD to INR, under “Is today’s rate good?”: for changing rupees into S$, we gave the share of days your rupees bought fewer S$ than today, when the sentence asked for the opposite. The share is now the right way round. The table beside it and the S$-to-rupee figures were right.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

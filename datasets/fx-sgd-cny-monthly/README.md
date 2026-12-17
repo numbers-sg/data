@@ -59,11 +59,9 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-cny/#method](ht
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 - **26 Nov 2026:** The yuan CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures. A Singapore dollar bought the most yuan in that first month (6.55) and the fewest in March 2009 (4.47); October 2026 averaged 5.22. The file’s note had promised these months before they were in it, and the chart’s key named a SingStat line that was never drawn.
-- **7 Nov 2026:** The yuan page called MAS’s figures daily back to 1993; they were weekly until the end of 2002. The highest rate on record, 6.7476 yuan for S$1, was labelled a SingStat monthly average; it is MAS’s weekly figure for 18 June 1993, and the page now says so. The whole-record row in “Is today’s rate good?” now counts working days from 2003 only, so it no longer mixes weekly and daily figures.
-- **2 Nov 2026:** The yuan-to-S$ sentence under “Is today’s rate good?” flipped its share of days, counting days the yuan bought fewer S$ than today instead of more. It now reads correctly; the table and the S$-to-yuan figures were never wrong.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

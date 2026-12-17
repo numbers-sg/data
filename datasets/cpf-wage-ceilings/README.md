@@ -57,9 +57,7 @@ How each figure is read and checked: [numbers.sg/rates/cpf-contribution-rates/#m
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **7 Nov 2026:** The lists headed “every change” and “changes” counted years where CPF’s dataset repeats a row and nothing moved. The rates and ceilings were right. Both lists now leave out the repeats, and the note says which rate the “55 and below” column shows.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

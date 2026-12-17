@@ -116,7 +116,7 @@ def main():
         full = json.loads(get(API + i + '/history'))
         m, rows = full['meta'], full['data']
         csv_text = get(API + i + '.csv')
-        fixes = [c for c in json.loads(get(API + i + '/changes'))['data'] if c.get('type') == 'correction']
+        fixes = [c for c in json.loads(get(API + i + '/changes'))['data'] if c.get('type') == 'correction' and about_rows(i, c)]
         all_fixes.extend((c['date'], c['text'], i, m['title']) for c in fixes)
         p = prev.get(i, {})
         same = p.get('hash') == m['hash']
@@ -152,6 +152,20 @@ def main():
             f.write('changed=' + ' '.join(changed) + '\n')
 
 
+SORTED = json.load(open(os.path.join(ROOT, 'scripts/corrections.json'), encoding='utf-8'))
+
+
+def about_rows(i, c):
+    """The API lists every correction to a dataset's page, and many are about something else on it: a bank's rate, a sentence, an
+    email form. scripts/corrections.json says, entry by entry, which datasets' rows each one is about ([] = none). An entry that
+    isn't there yet is shown, with a warning on the run, so a mistake in the rows is never left out."""
+    for x in SORTED:
+        if c['date'] == x['date'] and c['text'].startswith(x['starts']):
+            return i in x['rows_of']
+    print(f"::warning::{i}: add the correction of {c['date']} to scripts/corrections.json: {c['text'][:90]}")
+    return True
+
+
 def first_sentence(s):
     return re.split(r'(?<=[.!?])\s+(?=[A-Z])', s, maxsplit=1)[0]
 
@@ -165,9 +179,9 @@ def dataset_readme(m, rec, notices, rows, fixes):
     ch = m.get('chart') or {}
     chart = f"[![Chart of {md(m['title'])}, from Numbers.sg]({ch['url']})]({m['page_url']})\n\n" if ch.get('url') else ''
     if fixes:
-        fx = 'Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).\n\n' + '\n'.join(f'- **{nice_date(c["date"])}:** {md(fix_text(c["text"]))}' for c in sorted(fixes, key=lambda c: c['date'], reverse=True))
+        fx = 'Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).\n\n' + '\n'.join(f'- **{nice_date(c["date"])}:** {md(fix_text(c["text"]))}' for c in sorted(fixes, key=lambda c: c['date'], reverse=True))
     else:
-        fx = 'None so far for this dataset or its page. Every correction on the site is listed on [numbers.sg/corrections](https://numbers.sg/corrections/).'
+        fx = 'None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).'
     fx += f'\n\nFound a wrong number? [Report it]({REPO}/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.'
     fields = '\n'.join(
         '| `{}` | {} | {}{}{} |'.format(
@@ -277,7 +291,7 @@ def root_readme(mirrored, skipped, all_fixes):
     for c in sorted(all_fixes, key=lambda c: c[0], reverse=True):  # daily and monthly copies of one page share a correction: list it once
         if c[1] not in seen:
             seen.add(c[1]); recent.append(c)
-    fixlist = '\n'.join(f'- **{nice_date(c[0])}**, [{md(c[3])}](datasets/{c[2]}/#corrections): {md(first_sentence(fix_text(c[1])))}' for c in recent[:5])
+    fixlist = '\n'.join(f'- **{nice_date(c[0])}**, [{md(c[3])}](datasets/{c[2]}/#corrections): {md(fix_text(c[1]))}' for c in recent[:5])
     badges = ' '.join([
         f'[![Data checks]({REPO}/actions/workflows/validate.yml/badge.svg)]({REPO}/actions/workflows/validate.yml)',
         '[![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE)',
@@ -304,15 +318,17 @@ Numbers.sg is edited by [Jeremiah Say](https://numbers.sg/about/jeremiah-say/) a
 1. **Read from the source.** A scheduled job reads each figure from the agency or bank that publishes it. Figures that change rarely are kept by hand and re-read on a booked date, listed on the [update schedule](https://numbers.sg/update-schedule/).
 2. **Matched every night.** Before the nightly copy is saved, a job compares each dataset with the table on its own page, cell by cell.
 3. **Checked again here.** Every commit to this repository runs [`scripts/validate.py`](scripts/validate.py): headers, row counts, types, empty values and duplicate rows. The nightly update won't commit a copy that fails it.
-4. **Corrected in the open.** Each mistake is listed with its date and what changed, in the dataset's README and on [numbers.sg/corrections](https://numbers.sg/corrections/).
+4. **Corrected in the open.** Each mistake is listed with its date and what changed, on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 How each dataset is read is set out on its page, under "How we get these numbers", and the overall method at [numbers.sg/how-we-get-our-numbers](https://numbers.sg/how-we-get-our-numbers/). Numbers.sg is independent: none of it is part of, endorsed by or paid by the Singapore Government or any of its agencies, it is not part of any bank, and no one pays for a figure, a ranking or a place on a page.
 
-## Recent corrections
+## Corrections to the data
+
+Corrections to the rows here, or to how they are described, newest first.
 
 {fixlist}
 
-Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Found a wrong number? [Report it]({REPO}/issues/new?template=wrong-number.yml).
+Corrections to anything else on the site: [numbers.sg/corrections](https://numbers.sg/corrections/). Found a wrong number? [Report it]({REPO}/issues/new?template=wrong-number.yml).
 
 ## Datasets
 

@@ -61,11 +61,7 @@ How each figure is read and checked: [numbers.sg/rates/fixed-deposit-rates/#meth
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **12 Dec 2026:** Singapura Finance raised its counter deposit to 2.38% for 12 and 15 months on 11 December, and to 2.20% for 18 and 24. Its site had stopped answering our server two days earlier, so until the night of 12 December we listed 2.12% and 2.15%, and named CIMB’s 2.30% as the top 12-month rate. It also needs fresh funds, now stated. We read both its pages in a browser and will do so weekly.
-- **1 Dec 2026:** From 27 November to 1 December the fixed deposit rates page showed HL Bank’s old promotion: 2.10% for 6 and 12 months, 2.15% for 18 and 2.20% for 24. HL Bank changed it on 27 November to 2.35% for 6 months and 2.20% for 12, and stopped offering 18 and 24 months. Our reader held the new table back because it had fewer columns. The new rates are now shown, checked against HL Bank’s online and branch terms of 27 November.
-- **7 Nov 2026:** Banks whose pages we can’t read were tagged “check by hand” and counted as checked by hand, though we show no rate for them. They now say “not read”, and the count separates them. Where to put your cash: it said deposits often renew at a lower board rate; that depends on each bank’s terms, so it now says to check them.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

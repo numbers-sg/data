@@ -8,10 +8,10 @@ Baht per Singapore dollar and Singapore dollars per 1,000 baht, each working day
 
 | | |
 |---|---|
-| Rows | 11,456 |
+| Rows | 11,457 |
 | Each row | One working day |
-| Covers | 2 Jan 1981 to 16 Dec 2026 |
-| Rows last changed here | 16 Dec 2026 |
+| Covers | 2 Jan 1981 to 17 Dec 2026 |
+| Rows last changed here | 17 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS), Federal Reserve Board |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-thb/](https://numbers.sg/currency/sgd-to-thb/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-thb.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-16 |
-| `thb_per_sgd` | 26.130811 |
-| `sgd_per_1000_thb` | 38.269 |
+| `date` | 2026-12-17 |
+| `thb_per_sgd` | 26.08038 |
+| `sgd_per_1000_thb` | 38.343 |
 | `source` | MAS |
 
 ## Fields
@@ -60,9 +60,7 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-thb/#method](ht
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **4 Dec 2026:** Our Thailand list called the proposed entry fee ฿300. That was the earlier plan, for air arrivals only; since August the tourism ministry has proposed a flat ฿450 for every foreign visitor, by air, land or sea (about S$17 at today’s rate). It is still a draft: it needs the National Tourism Policy Committee and the Cabinet, and air arrivals would only pay from 180 days after it is published in the Royal Gazette. The list now gives ฿450, quotes Thailand’s government and links it.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -74,7 +72,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Thai baht, daily since 1981 accessed on 2026-12-16 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Thai baht, daily since 1981 accessed on 2026-12-17 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 > Source: Board of Governors of the Federal Reserve System (H.10)
 
@@ -91,7 +89,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Thai baht, daily since 1981}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-thb/}},
-  note = {Rows last changed 2026-12-16; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

@@ -8,10 +8,10 @@ Ringgit per Singapore dollar each working day since 1999, from our cross of the 
 
 | | |
 |---|---|
-| Rows | 7,158 |
+| Rows | 7,159 |
 | Each row | One working day |
-| Covers | 4 Jan 1999 to 15 Dec 2026 |
-| Rows last changed here | 16 Dec 2026 |
+| Covers | 4 Jan 1999 to 16 Dec 2026 |
+| Rows last changed here | 17 Dec 2026 |
 | Source | European Central Bank, Bank Negara Malaysia (BNM) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-myr/](https://numbers.sg/currency/sgd-to-myr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-myr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-15 |
-| `myr_per_sgd_ecb_cross` | 3.213063 |
-| `myr_per_sgd_bnm_noon_middle` | 3.2134 |
+| `date` | 2026-12-16 |
+| `myr_per_sgd_ecb_cross` | 3.209481 |
+| `myr_per_sgd_bnm_noon_middle` | 3.2107 |
 
 ## Fields
 
@@ -58,7 +58,7 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-myr/#method](ht
 
 ## Corrections
 
-None so far for this dataset or its page. Every correction on the site is listed on [numbers.sg/corrections](https://numbers.sg/corrections/).
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -87,7 +87,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Malaysian ringgit, daily since 1999}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-myr/}},
-  note = {Rows last changed 2026-12-16; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

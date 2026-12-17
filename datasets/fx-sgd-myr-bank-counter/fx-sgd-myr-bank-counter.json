@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2021-01-04",
-  "to": "2026-12-16"
+  "to": "2026-12-17"
  },
  "fields": [
   {
@@ -60,8 +60,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-myr/",
  "method": "https://numbers.sg/currency/sgd-to-myr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-myr-bank-counter",
- "hash": "sha256:a58ea62fb241a84044f363a16d8990a7c8a984b93baa6d39457a3b1c70f3aa3b",
- "rows_updated": "2026-12-16",
+ "hash": "sha256:e820b536220ab796f7cedb9b946ba759726ea94faa10249802879805664fdccd",
+ "rows_updated": "2026-12-17",
  "data": [
   {
    "date": "2021-01-04",
@@ -7350,6 +7350,11 @@
   },
   {
    "date": "2026-12-16",
+   "banks_buy_myr_per_sgd": 3.1901,
+   "banks_sell_myr_per_sgd": 3.2321
+  },
+  {
+   "date": "2026-12-17",
    "banks_buy_myr_per_sgd": 3.1901,
    "banks_sell_myr_per_sgd": 3.2321
   }

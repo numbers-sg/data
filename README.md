@@ -1,10 +1,10 @@
 # Singapore rates and prices: open data from Numbers.sg
 
-[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![31 datasets](https://img.shields.io/badge/datasets-31-13233A) ![99,716 rows](https://img.shields.io/badge/rows-99,716-13233A) ![Rows last changed 2026-12-16](https://img.shields.io/badge/rows_last_changed-2026--12--16-13233A)
+[![Data checks](https://github.com/numbers-sg/data/actions/workflows/validate.yml/badge.svg)](https://github.com/numbers-sg/data/actions/workflows/validate.yml) [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC_BY_4.0-13233A)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24576628.svg)](https://doi.org/10.5281/zenodo.24576628) ![31 datasets](https://img.shields.io/badge/datasets-31-13233A) ![99,730 rows](https://img.shields.io/badge/rows-99,730-13233A) ![Rows last changed 2026-12-17](https://img.shields.io/badge/rows_last_changed-2026--12--17-13233A)
 
 31 datasets of Singapore interest rates and government bonds (SORA, T-bills, Singapore Savings Bonds), COE bidding results, CPF figures, income tax rates, inflation and exchange rates for the Singapore dollar, as CSV and JSON. Each is read from the agency or bank that publishes it, checked against the page it appears on, and free to use under [CC BY 4.0](LICENSE).
 
-99,716 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 16 Dec 2026.
+99,730 rows in all, the oldest from Jul 1955 (CPF Ordinary Wage ceiling, since 1955). Rows last changed here on 17 Dec 2026.
 
 This repository is a copy of the [Numbers.sg data API](https://numbers.sg/developers/), refreshed every night at 00:20 Singapore time and committed only when the rows change. For the freshest numbers, use the API: it is free and needs no key, and every answer says when we last read the source.
 
@@ -15,19 +15,21 @@ Numbers.sg is edited by [Jeremiah Say](https://numbers.sg/about/jeremiah-say/) a
 1. **Read from the source.** A scheduled job reads each figure from the agency or bank that publishes it. Figures that change rarely are kept by hand and re-read on a booked date, listed on the [update schedule](https://numbers.sg/update-schedule/).
 2. **Matched every night.** Before the nightly copy is saved, a job compares each dataset with the table on its own page, cell by cell.
 3. **Checked again here.** Every commit to this repository runs [`scripts/validate.py`](scripts/validate.py): headers, row counts, types, empty values and duplicate rows. The nightly update won't commit a copy that fails it.
-4. **Corrected in the open.** Each mistake is listed with its date and what changed, in the dataset's README and on [numbers.sg/corrections](https://numbers.sg/corrections/).
+4. **Corrected in the open.** Each mistake is listed with its date and what changed, on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 How each dataset is read is set out on its page, under "How we get these numbers", and the overall method at [numbers.sg/how-we-get-our-numbers](https://numbers.sg/how-we-get-our-numbers/). Numbers.sg is independent: none of it is part of, endorsed by or paid by the Singapore Government or any of its agencies, it is not part of any bank, and no one pays for a figure, a ranking or a place on a page.
 
-## Recent corrections
+## Corrections to the data
 
-- **12 Dec 2026**, [Singapore fixed deposit rates, MAS bank average, 1983 to 2021](datasets/fixed-deposit-mas/#corrections): Singapura Finance raised its counter deposit to 2.38% for 12 and 15 months on 11 December, and to 2.20% for 18 and 24.
-- **12 Dec 2026**, [Singapore T-bill auction results](datasets/tbill-auctions/#corrections): How soon after noon do T-bill results appear?
-- **4 Dec 2026**, [Singapore dollar to Thai baht, daily since 1981](datasets/fx-sgd-thb/#corrections): Our Thailand list called the proposed entry fee ฿300.
-- **1 Dec 2026**, [Singapore fixed deposit rates, MAS bank average, 1983 to 2021](datasets/fixed-deposit-mas/#corrections): From 27 November to 1 December the fixed deposit rates page showed HL Bank’s old promotion: 2.10% for 6 and 12 months, 2.15% for 18 and 2.20% for 24.
-- **26 Nov 2026**, [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/#corrections): The yuan CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures.
+Corrections to the rows here, or to how they are described, newest first.
 
-Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml).
+- **26 Nov 2026**, [Singapore dollar to Chinese yuan, monthly averages since 1993](datasets/fx-sgd-cny-monthly/#corrections): The yuan CSV now carries 401 monthly averages back to June 1993, from SingStat’s table of MAS’s yuan figures. A Singapore dollar bought the most yuan in that first month (6.55) and the fewest in March 2009 (4.47); October 2026 averaged 5.22. The file’s note had promised these months before they were in it, and the chart’s key named a SingStat line that was never drawn.
+- **26 Nov 2026**, [Singapore dollar to Indian rupee, monthly averages since 2006](datasets/fx-sgd-inr-monthly/#corrections): The rupee CSV gains 250 months of averages from January 2006, and the rupee’s long slide is plain in them: 27.18 rupees to the Singapore dollar that first month, a low of 26.54 in June 2007, and a record 75.00 in September 2026. The note had claimed these months were already included, and the chart’s key carried a SingStat entry with nothing drawn; both now match.
+- **26 Nov 2026**, [Singapore dollar to Japanese yen, monthly averages since 1988](datasets/fx-sgd-jpy-monthly/#corrections): 466 monthly yen averages from January 1988 now sit under the daily rates in the CSV. They put the yen at its dearest in April 1995, 59.74 yen to the Singapore dollar, and at its cheapest in July 2026, 125.82; October averaged 123.40. Until this fix the note described those months without the file holding them, and the chart’s key listed a line it didn’t show.
+- **26 Nov 2026**, [Singapore dollar to Korean won, daily since 1981](datasets/fx-sgd-krw/#corrections): The won’s history before 2003 had rates for 12 and 15 December 1997, at the height of the Asian financial crisis. The Federal Reserve’s own H.10 table has no won rate for those two days (it marks them ND, no data); the figures came from a copy of the series elsewhere. They are gone from the chart and the CSV, and the history is now read from the Fed’s own tables, which match on every other day.
+- **7 Nov 2026**, [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/#corrections): The yuan page called MAS’s figures daily back to 1993; they were weekly until the end of 2002. The highest rate on record, 6.7476 yuan for S$1, was labelled a SingStat monthly average; it is MAS’s weekly figure for 18 June 1993, and the page now says so. The whole-record row in “Is today’s rate good?” now counts working days from 2003 only, so it no longer mixes weekly and daily figures.
+
+Corrections to anything else on the site: [numbers.sg/corrections](https://numbers.sg/corrections/). Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml).
 
 ## Datasets
 
@@ -36,8 +38,8 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 | Dataset | Id | Rows | Covers | Rows last changed |
 |---|---|---:|---|---|
 | [Singapore Savings Bonds: rates and results](datasets/ssb-issues/) | `ssb-issues` | 136 | 1 Oct 2015 to 4 Jan 2027 | 2 Dec 2026 |
-| [Singapore T-bill auction results](datasets/tbill-auctions/) | `tbill-auctions` | 344 | 25 May 1987 to 3 Dec 2026 | 4 Dec 2026 |
-| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,386 | 1 Jul 2005 to 15 Dec 2026 | 16 Dec 2026 |
+| [Singapore T-bill auction results](datasets/tbill-auctions/) | `tbill-auctions` | 345 | 25 May 1987 to 17 Dec 2026 | 17 Dec 2026 |
+| [SORA and Compounded SORA, daily](datasets/sora/) | `sora` | 5,387 | 1 Jul 2005 to 16 Dec 2026 | 17 Dec 2026 |
 
 ### Cars
 
@@ -67,26 +69,26 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 
 | Dataset | Id | Rows | Covers | Rows last changed |
 |---|---|---:|---|---|
-| [Malaysian banks' counter rates for the Singapore dollar, daily since 2021](datasets/fx-sgd-myr-bank-counter/) | `fx-sgd-myr-bank-counter` | 1,458 | 4 Jan 2021 to 16 Dec 2026 | 16 Dec 2026 |
+| [Malaysian banks' counter rates for the Singapore dollar, daily since 2021](datasets/fx-sgd-myr-bank-counter/) | `fx-sgd-myr-bank-counter` | 1,459 | 4 Jan 2021 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Chinese yuan, monthly averages since 1993](datasets/fx-sgd-cny-monthly/) | `fx-sgd-cny-monthly` | 402 | Jun 1993 to Nov 2026 | 15 Dec 2026 |
-| [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/) | `fx-sgd-cny` | 6,515 | 4 Jun 1993 to 16 Dec 2026 | 16 Dec 2026 |
-| [Singapore dollar to euro, daily since 1999](datasets/fx-sgd-eur/) | `fx-sgd-eur` | 7,038 | 4 Jan 1999 to 16 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Chinese yuan, since 1993 (daily from 2003)](datasets/fx-sgd-cny/) | `fx-sgd-cny` | 6,516 | 4 Jun 1993 to 17 Dec 2026 | 17 Dec 2026 |
+| [Singapore dollar to euro, daily since 1999](datasets/fx-sgd-eur/) | `fx-sgd-eur` | 7,039 | 4 Jan 1999 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to euro, monthly averages since 1999](datasets/fx-sgd-eur-monthly/) | `fx-sgd-eur-monthly` | 335 | Jan 1999 to Nov 2026 | 15 Dec 2026 |
-| [Singapore dollar to Indian rupee, daily since 2006](datasets/fx-sgd-inr/) | `fx-sgd-inr` | 5,260 | 3 Jan 2006 to 16 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Indian rupee, daily since 2006](datasets/fx-sgd-inr/) | `fx-sgd-inr` | 5,261 | 3 Jan 2006 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Indian rupee, monthly averages since 2006](datasets/fx-sgd-inr-monthly/) | `fx-sgd-inr-monthly` | 251 | Jan 2006 to Nov 2026 | 15 Dec 2026 |
-| [Singapore dollar to Indonesian rupiah, daily since 1999](datasets/fx-sgd-idr/) | `fx-sgd-idr` | 7,038 | 4 Jan 1999 to 16 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Indonesian rupiah, daily since 1999](datasets/fx-sgd-idr/) | `fx-sgd-idr` | 7,039 | 4 Jan 1999 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Indonesian rupiah, monthly averages since 2003](datasets/fx-sgd-idr-monthly/) | `fx-sgd-idr-monthly` | 287 | Jan 2003 to Nov 2026 | 1 Dec 2026 |
 | [Singapore dollar to Japanese yen, monthly averages since 1988](datasets/fx-sgd-jpy-monthly/) | `fx-sgd-jpy-monthly` | 467 | Jan 1988 to Nov 2026 | 15 Dec 2026 |
-| [Singapore dollar to Japanese yen, since 1988 (daily from 2003)](datasets/fx-sgd-jpy/) | `fx-sgd-jpy` | 6,796 | 8 Jan 1988 to 16 Dec 2026 | 16 Dec 2026 |
-| [Singapore dollar to Korean won, daily since 1981](datasets/fx-sgd-krw/) | `fx-sgd-krw` | 11,422 | 13 Apr 1981 to 16 Dec 2026 | 16 Dec 2026 |
-| [Singapore dollar to Malaysian ringgit, daily since 1999](datasets/fx-sgd-myr/) | `fx-sgd-myr` | 7,158 | 4 Jan 1999 to 15 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Japanese yen, since 1988 (daily from 2003)](datasets/fx-sgd-jpy/) | `fx-sgd-jpy` | 6,797 | 8 Jan 1988 to 17 Dec 2026 | 17 Dec 2026 |
+| [Singapore dollar to Korean won, daily since 1981](datasets/fx-sgd-krw/) | `fx-sgd-krw` | 11,423 | 13 Apr 1981 to 17 Dec 2026 | 17 Dec 2026 |
+| [Singapore dollar to Malaysian ringgit, daily since 1999](datasets/fx-sgd-myr/) | `fx-sgd-myr` | 7,159 | 4 Jan 1999 to 16 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Malaysian ringgit, monthly averages since 1988](datasets/fx-sgd-myr-monthly/) | `fx-sgd-myr-monthly` | 467 | Jan 1988 to Nov 2026 | 15 Dec 2026 |
-| [Singapore dollar to Philippine peso, daily since 1999](datasets/fx-sgd-php/) | `fx-sgd-php` | 7,038 | 4 Jan 1999 to 16 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Philippine peso, daily since 1999](datasets/fx-sgd-php/) | `fx-sgd-php` | 7,039 | 4 Jan 1999 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Philippine peso, monthly averages since 2003](datasets/fx-sgd-php-monthly/) | `fx-sgd-php-monthly` | 287 | Jan 2003 to Nov 2026 | 1 Dec 2026 |
 | [Singapore dollar to South Korean won, monthly averages since 2003](datasets/fx-sgd-krw-monthly/) | `fx-sgd-krw-monthly` | 287 | Jan 2003 to Nov 2026 | 1 Dec 2026 |
-| [Singapore dollar to Thai baht, daily since 1981](datasets/fx-sgd-thb/) | `fx-sgd-thb` | 11,456 | 2 Jan 1981 to 16 Dec 2026 | 16 Dec 2026 |
+| [Singapore dollar to Thai baht, daily since 1981](datasets/fx-sgd-thb/) | `fx-sgd-thb` | 11,457 | 2 Jan 1981 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore dollar to Thai baht, monthly averages since 2003](datasets/fx-sgd-thb-monthly/) | `fx-sgd-thb-monthly` | 287 | Jan 2003 to Nov 2026 | 15 Dec 2026 |
-| [US dollar to Singapore dollar, daily since 1981](datasets/fx-usd-sgd/) | `fx-usd-sgd` | 8,555 | 2 Jan 1981 to 16 Dec 2026 | 16 Dec 2026 |
+| [US dollar to Singapore dollar, daily since 1981](datasets/fx-usd-sgd/) | `fx-usd-sgd` | 8,556 | 2 Jan 1981 to 17 Dec 2026 | 17 Dec 2026 |
 | [US dollar to Singapore dollar, monthly averages since 1988](datasets/fx-usd-sgd-monthly/) | `fx-usd-sgd-monthly` | 467 | Jan 1988 to Nov 2026 | 15 Dec 2026 |
 
 ### Other
@@ -94,7 +96,7 @@ Every correction: [numbers.sg/corrections](https://numbers.sg/corrections/). Fou
 | Dataset | Id | Rows | Covers | Rows last changed |
 |---|---|---:|---|---|
 | [Gold price in Singapore dollars a gram, monthly since 1988](datasets/gold-monthly/) | `gold-monthly` | 467 | Jan 1988 to Nov 2026 | 15 Dec 2026 |
-| [MAS exchange rates for 21 currencies, since 1988](datasets/mas-exchange-rates/) | `mas-exchange-rates` | 6,796 | 8 Jan 1988 to 16 Dec 2026 | 16 Dec 2026 |
+| [MAS exchange rates for 21 currencies, since 1988](datasets/mas-exchange-rates/) | `mas-exchange-rates` | 6,797 | 8 Jan 1988 to 17 Dec 2026 | 17 Dec 2026 |
 | [Singapore fixed deposit rates, MAS bank average, 1983 to 2021](datasets/fixed-deposit-mas/) | `fixed-deposit-mas` | 462 | Jan 1983 to Jun 2021 | 14 Dec 2026 |
 
 Each folder has the CSV, a JSON copy with the field list and sources, and a README with every field's meaning, the sources and their terms, and how to cite it.

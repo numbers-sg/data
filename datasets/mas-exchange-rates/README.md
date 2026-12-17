@@ -8,10 +8,10 @@ MAS's own figures for the Singapore dollar against 21 currencies, exactly as MAS
 
 | | |
 |---|---|
-| Rows | 6,796 |
+| Rows | 6,797 |
 | Each row | One day MAS published (one week before 2003) |
-| Covers | 8 Jan 1988 to 16 Dec 2026 |
-| Rows last changed here | 16 Dec 2026 |
+| Covers | 8 Jan 1988 to 17 Dec 2026 |
+| Rows last changed here | 17 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/](https://numbers.sg/currency/) |
@@ -37,29 +37,29 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/mas-exchange-rates.csv
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-16 |
+| `date` | 2026-12-17 |
 | `frequency` | daily |
-| `sgd_per_eur` | 1.3979 |
-| `sgd_per_gbp` | 1.6685 |
-| `sgd_per_usd` | 1.3014 |
-| `sgd_per_100_aud` | 83.64 |
-| `sgd_per_100_cad` | 90.11 |
-| `sgd_per_100_cny` | 19.39 |
-| `sgd_per_100_hkd` | 16.61 |
-| `sgd_per_100_inr` | 1.4136 |
-| `sgd_per_100_idr` | 0.007066 |
-| `sgd_per_100_jpy` | 0.8036 |
-| `sgd_per_100_krw` | 0.0963 |
-| `sgd_per_100_myr` | 31.14 |
-| `sgd_per_100_twd` | 3.9293 |
-| `sgd_per_100_nzd` | 69.62 |
-| `sgd_per_100_php` | 2.0326 |
-| `sgd_per_100_qar` | 35.72 |
-| `sgd_per_100_sar` | 34.68 |
-| `sgd_per_100_chf` | 149.55 |
-| `sgd_per_100_thb` | 3.8269 |
-| `sgd_per_100_aed` | 35.43 |
-| `sgd_per_100_vnd` | 0.004996 |
+| `sgd_per_eur` | 1.3925 |
+| `sgd_per_gbp` | 1.6651 |
+| `sgd_per_usd` | 1.3039 |
+| `sgd_per_100_aud` | 83.55 |
+| `sgd_per_100_cad` | 90.15 |
+| `sgd_per_100_cny` | 19.42 |
+| `sgd_per_100_hkd` | 16.64 |
+| `sgd_per_100_inr` | 1.4122 |
+| `sgd_per_100_idr` | 0.007069 |
+| `sgd_per_100_jpy` | 0.8041 |
+| `sgd_per_100_krw` | 0.0966 |
+| `sgd_per_100_myr` | 31.13 |
+| `sgd_per_100_twd` | 3.942 |
+| `sgd_per_100_nzd` | 69.43 |
+| `sgd_per_100_php` | 2.0324 |
+| `sgd_per_100_qar` | 35.76 |
+| `sgd_per_100_sar` | 34.75 |
+| `sgd_per_100_chf` | 149.45 |
+| `sgd_per_100_thb` | 3.8343 |
+| `sgd_per_100_aed` | 35.5 |
+| `sgd_per_100_vnd` | 0.004991 |
 
 ## Fields
 
@@ -97,10 +97,7 @@ How each figure is read and checked: [numbers.sg/currency/#method](https://numbe
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **7 Nov 2026:** Some large converted amounts on the currency pages were a cent off: RMB 1,000,000 showed S$192,000.01, not S$192,000.00. The yen, yuan, rupee, rupiah, euro and baht pages now work from the rate exactly as the central bank published it.
-- **7 Nov 2026:** The exchange rates hub’s search description said the history went back to 1988; the US dollar and baht records go back to 1981. The year now comes from the data, so it stays right.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -112,7 +109,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from MAS Exchange Rates accessed on 2026-12-16 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from MAS Exchange Rates accessed on 2026-12-17 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -127,7 +124,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{MAS exchange rates for 21 currencies, since 1988}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/}},
-  note = {Rows last changed 2026-12-16; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

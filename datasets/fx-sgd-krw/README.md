@@ -8,10 +8,10 @@ Won per Singapore dollar and Singapore dollars per 10,000 won, each working day 
 
 | | |
 |---|---|
-| Rows | 11,422 |
+| Rows | 11,423 |
 | Each row | One working day |
-| Covers | 13 Apr 1981 to 16 Dec 2026 |
-| Rows last changed here | 16 Dec 2026 |
+| Covers | 13 Apr 1981 to 17 Dec 2026 |
+| Rows last changed here | 17 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS), Federal Reserve Board |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-krw/](https://numbers.sg/currency/sgd-to-krw/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-krw.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-16 |
-| `krw_per_sgd` | 1038.421599 |
-| `sgd_per_10000_krw` | 9.63 |
+| `date` | 2026-12-17 |
+| `krw_per_sgd` | 1035.196687 |
+| `sgd_per_10000_krw` | 9.66 |
 | `source` | MAS |
 
 ## Fields
@@ -60,7 +60,7 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-krw/#method](ht
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 - **26 Nov 2026:** The won’s history before 2003 had rates for 12 and 15 December 1997, at the height of the Asian financial crisis. The Federal Reserve’s own H.10 table has no won rate for those two days (it marks them ND, no data); the figures came from a copy of the series elsewhere. They are gone from the chart and the CSV, and the history is now read from the Fed’s own tables, which match on every other day.
 
@@ -74,7 +74,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Korean won, daily since 1981 accessed on 2026-12-16 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Korean won, daily since 1981 accessed on 2026-12-17 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 > Source: Board of Governors of the Federal Reserve System (H.10)
 
@@ -91,7 +91,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Korean won, daily since 1981}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-krw/}},
-  note = {Rows last changed 2026-12-16; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

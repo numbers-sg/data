@@ -117,9 +117,7 @@ How each figure is read and checked: [numbers.sg/rates/singapore-savings-bonds/#
 
 ## Corrections
 
-Each mistake found in this dataset or on its page, newest first. The same list is on [numbers.sg/corrections](https://numbers.sg/corrections/).
-
-- **8 Nov 2026:** The Savings Bond page said the first payment “is on Jun 2027” and the bond “matures on” a month: these are months, not dates, so both now read “in”. The payment months themselves were right.
+None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
