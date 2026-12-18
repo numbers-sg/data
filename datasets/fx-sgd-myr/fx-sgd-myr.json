@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1999-01-04",
-  "to": "2026-12-16"
+  "to": "2026-12-17"
  },
  "fields": [
   {
@@ -68,8 +68,8 @@
  "page_url": "https://numbers.sg/currency/sgd-to-myr/",
  "method": "https://numbers.sg/currency/sgd-to-myr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-myr",
- "hash": "sha256:4d150b17b144b114a4569dc366dec2b907ee64093e382ad171e8fc24b8ae381d",
- "rows_updated": "2026-12-17",
+ "hash": "sha256:1c39f2a595be73d2565999237dd0f9969f84d5246ac614684d1263f7cd2cb8cb",
+ "rows_updated": "2026-12-19",
  "data": [
   {
    "date": "1999-01-04",
@@ -35865,6 +35865,11 @@
    "date": "2026-12-16",
    "myr_per_sgd_ecb_cross": 3.209481,
    "myr_per_sgd_bnm_noon_middle": 3.2107
+  },
+  {
+   "date": "2026-12-17",
+   "myr_per_sgd_ecb_cross": 3.213241,
+   "myr_per_sgd_bnm_noon_middle": 3.2124
   }
  ]
 }

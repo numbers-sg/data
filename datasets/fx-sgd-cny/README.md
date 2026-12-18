@@ -8,10 +8,10 @@ Yuan per Singapore dollar and Singapore dollars per 100 yuan, each working day f
 
 | | |
 |---|---|
-| Rows | 6,516 |
+| Rows | 6,517 |
 | Each row | One working day (one week before 2003) |
-| Covers | 4 Jun 1993 to 17 Dec 2026 |
-| Rows last changed here | 17 Dec 2026 |
+| Covers | 4 Jun 1993 to 18 Dec 2026 |
+| Rows last changed here | 19 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-cny/](https://numbers.sg/currency/sgd-to-cny/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-cny.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-17 |
-| `cny_per_sgd` | 5.149331 |
-| `sgd_per_100_cny` | 19.42 |
+| `date` | 2026-12-18 |
+| `cny_per_sgd` | 5.154639 |
+| `sgd_per_100_cny` | 19.4 |
 | `source` | MAS |
 
 ## Fields
@@ -61,7 +61,7 @@ How each figure is read and checked: [numbers.sg/currency/sgd-to-cny/#method](ht
 
 Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
 
-- **7 Nov 2026:** The yuan page called MAS’s figures daily back to 1993; they were weekly until the end of 2002. The highest rate on record, 6.7476 yuan for S$1, was labelled a SingStat monthly average; it is MAS’s weekly figure for 18 June 1993, and the page now says so. The whole-record row in “Is today’s rate good?” now counts working days from 2003 only, so it no longer mixes weekly and daily figures.
+- **7 Nov 2026:** The yuan page called MAS’s figures daily back to 1993; they were weekly until the end of 2002. The highest rate on record, 6.7476 yuan for S$1, was labelled a SingStat monthly average; it is MAS’s weekly figure for 18 June 1993, and is labelled that way. The whole-record row in “Is today’s rate good?” now counts working days from 2003 only, so it no longer mixes weekly and daily figures.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 
@@ -73,7 +73,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-17 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Chinese yuan, since 1993 (daily from 2003) accessed on 2026-12-19 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -88,7 +88,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Chinese yuan, since 1993 (daily from 2003)}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-cny/}},
-  note = {Rows last changed 2026-12-17; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-19; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
