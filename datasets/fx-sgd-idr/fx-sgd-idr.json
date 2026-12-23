@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1999-01-04",
-  "to": "2026-12-22"
+  "to": "2026-12-23"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and European Central Bank, compiled by Numbers.sg (numbers.sg/currency/sgd-to-idr/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Indonesian rupiah, daily since 1999 accessed on 2026-12-23 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from Singapore dollar to Indonesian rupiah, daily since 1999 accessed on 2026-12-24 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: European Central Bank; SGD cross rates calculated by Numbers.sg"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-idr/",
  "method": "https://numbers.sg/currency/sgd-to-idr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-idr",
- "hash": "sha256:a38d5dff0c67c09f707bcc7a6e238d6ae574d2a347ad85ffa012b9abbe38d1a4",
- "rows_updated": "2026-12-23",
+ "hash": "sha256:5f9bc8c2de071a48efed3d9f52f2c513bf2a98051b4c50839a8ecfe84cbce266",
+ "rows_updated": "2026-12-24",
  "data": [
   {
    "date": "1999-01-04",
@@ -42324,6 +42324,12 @@
    "date": "2026-12-22",
    "idr_per_sgd": 14162.299958,
    "sgd_per_1000000_idr": 70.61,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-23",
+   "idr_per_sgd": 14166.312509,
+   "sgd_per_1000000_idr": 70.59,
    "source": "MAS"
   }
  ]

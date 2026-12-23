@@ -8,10 +8,10 @@ SingStat's Consumer Price Index for all items every month since 1961 and the yea
 
 | | |
 |---|---|
-| Rows | 790 |
+| Rows | 791 |
 | Each row | One month |
-| Covers | Jan 1961 to Oct 2026 |
-| Rows last changed here | 27 Nov 2026 |
+| Covers | Jan 1961 to Nov 2026 |
+| Rows last changed here | 24 Dec 2026 |
 | Source | Department of Statistics (SingStat), Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/prices/inflation/](https://numbers.sg/prices/inflation/) |
@@ -37,11 +37,11 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/inflation.csv")`
 
 | Field | Value |
 |---|---|
-| `month` | 2026-10 |
-| `cpi_all_items` | 103.229 |
-| `headline_inflation_pct_yoy` | 1.9 |
-| `mas_core_index` | 102.837 |
-| `mas_core_inflation_pct_yoy` | 1.5 |
+| `month` | 2026-11 |
+| `cpi_all_items` | 103.896 |
+| `headline_inflation_pct_yoy` | 2.3 |
+| `mas_core_index` | 103.109 |
+| `mas_core_inflation_pct_yoy` | 1.9 |
 
 ## Fields
 
@@ -76,7 +76,7 @@ The publishers ask for this notice wherever you use their figures. Copy it as it
 
 > Source: Singapore Department of Statistics
 
-> Contains information from Singapore inflation: CPI and MAS Core, monthly since 1961 accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore inflation: CPI and MAS Core, monthly since 1961 accessed on 2026-12-24 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -91,7 +91,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore inflation: CPI and MAS Core, monthly since 1961}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/prices/inflation/}},
-  note = {Rows last changed 2026-11-27; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-24; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

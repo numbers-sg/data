@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1961-01",
-  "to": "2026-10"
+  "to": "2026-11"
  },
  "fields": [
   {
@@ -83,14 +83,14 @@
   "text": "Source: Department of Statistics and Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/prices/inflation/), CC BY 4.0",
   "notices": [
    "Source: Singapore Department of Statistics",
-   "Contains information from Singapore inflation: CPI and MAS Core, monthly since 1961 accessed on 2026-11-27 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore inflation: CPI and MAS Core, monthly since 1961 accessed on 2026-12-24 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/prices/inflation/",
  "method": "https://numbers.sg/prices/inflation/#method",
  "api": "https://numbers.sg/api/v1/inflation",
- "hash": "sha256:d868c9a834600b4e5db7d674236aaa8d312c084d0510f6fcb4e6a52b4b1588c5",
- "rows_updated": "2026-11-27",
+ "hash": "sha256:6ada7b60614f48e64a01f0dbc52c98f8115dfd3609ed0e15d5e4e6d46e745f08",
+ "rows_updated": "2026-12-24",
  "data": [
   {
    "month": "1961-01",
@@ -5621,6 +5621,13 @@
    "headline_inflation_pct_yoy": 1.9,
    "mas_core_index": 102.837,
    "mas_core_inflation_pct_yoy": 1.5
+  },
+  {
+   "month": "2026-11",
+   "cpi_all_items": 103.896,
+   "headline_inflation_pct_yoy": 2.3,
+   "mas_core_index": 103.109,
+   "mas_core_inflation_pct_yoy": 1.9
   }
  ]
 }
