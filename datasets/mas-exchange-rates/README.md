@@ -8,10 +8,10 @@ MAS's own figures for the Singapore dollar against 21 currencies, exactly as MAS
 
 | | |
 |---|---|
-| Rows | 6,801 |
+| Rows | 6,802 |
 | Each row | One day MAS published (one week before 2003) |
-| Covers | 8 Jan 1988 to 23 Dec 2026 |
-| Rows last changed here | 24 Dec 2026 |
+| Covers | 8 Jan 1988 to 24 Dec 2026 |
+| Rows last changed here | 25 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/](https://numbers.sg/currency/) |
@@ -37,29 +37,29 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/mas-exchange-rates.csv
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-23 |
+| `date` | 2026-12-24 |
 | `frequency` | daily |
-| `sgd_per_eur` | 1.391 |
-| `sgd_per_gbp` | 1.6623 |
-| `sgd_per_usd` | 1.3016 |
-| `sgd_per_100_aud` | 84.51 |
-| `sgd_per_100_cad` | 90.66 |
-| `sgd_per_100_cny` | 19.41 |
-| `sgd_per_100_hkd` | 16.61 |
-| `sgd_per_100_inr` | 1.4004 |
-| `sgd_per_100_idr` | 0.007059 |
-| `sgd_per_100_jpy` | 0.8052 |
+| `sgd_per_eur` | 1.3881 |
+| `sgd_per_gbp` | 1.6591 |
+| `sgd_per_usd` | 1.299 |
+| `sgd_per_100_aud` | 84.65 |
+| `sgd_per_100_cad` | 90.48 |
+| `sgd_per_100_cny` | 19.44 |
+| `sgd_per_100_hkd` | 16.58 |
+| `sgd_per_100_inr` | 1.4006 |
+| `sgd_per_100_idr` | 0.00705 |
+| `sgd_per_100_jpy` | 0.8029 |
 | `sgd_per_100_krw` | 0.0973 |
-| `sgd_per_100_myr` | 31.18 |
-| `sgd_per_100_twd` | 3.9279 |
-| `sgd_per_100_nzd` | 69.92 |
-| `sgd_per_100_php` | 2.0265 |
-| `sgd_per_100_qar` | 35.71 |
-| `sgd_per_100_sar` | 34.7 |
-| `sgd_per_100_chf` | 150.43 |
-| `sgd_per_100_thb` | 3.8153 |
-| `sgd_per_100_aed` | 35.44 |
-| `sgd_per_100_vnd` | 0.004998 |
+| `sgd_per_100_myr` | 31.29 |
+| `sgd_per_100_twd` | 3.9272 |
+| `sgd_per_100_nzd` | 69.97 |
+| `sgd_per_100_php` | 2.0281 |
+| `sgd_per_100_qar` | 35.64 |
+| `sgd_per_100_sar` | 34.63 |
+| `sgd_per_100_chf` | 150.33 |
+| `sgd_per_100_thb` | 3.8216 |
+| `sgd_per_100_aed` | 35.37 |
+| `sgd_per_100_vnd` | 0.004997 |
 
 ## Fields
 
@@ -109,7 +109,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from MAS Exchange Rates accessed on 2026-12-24 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from MAS Exchange Rates accessed on 2026-12-25 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -124,7 +124,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{MAS exchange rates for 21 currencies, since 1988}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/currency/}},
-  note = {Rows last changed 2026-12-24; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-25; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
