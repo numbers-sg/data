@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1999-01-04",
-  "to": "2026-12-28"
+  "to": "2026-12-29"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and European Central Bank, compiled by Numbers.sg (numbers.sg/currency/sgd-to-eur/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to euro, daily since 1999 accessed on 2026-12-29 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from Singapore dollar to euro, daily since 1999 accessed on 2026-12-30 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: European Central Bank; SGD cross rates calculated by Numbers.sg"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-eur/",
  "method": "https://numbers.sg/currency/sgd-to-eur/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-eur",
- "hash": "sha256:8aedb110d879cc7543a1193d48c242a6ce964365923430fd23fc16bd200fc4a2",
- "rows_updated": "2026-12-29",
+ "hash": "sha256:38ae6bc7bb16b81bf4865b72ef4c209dcfb70066dd05b538ab1959476e624999",
+ "rows_updated": "2026-12-30",
  "data": [
   {
    "date": "1999-01-04",
@@ -42342,6 +42342,12 @@
    "date": "2026-12-28",
    "eur_per_sgd": 0.719787,
    "sgd_per_eur": 1.3893,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-29",
+   "eur_per_sgd": 0.720565,
+   "sgd_per_eur": 1.3878,
    "source": "MAS"
   }
  ]

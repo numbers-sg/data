@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "2006-01-03",
-  "to": "2026-12-28"
+  "to": "2026-12-29"
  },
  "fields": [
   {
@@ -58,14 +58,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/sgd-to-inr/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2026-12-29 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2026-12-30 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-inr/",
  "method": "https://numbers.sg/currency/sgd-to-inr/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-inr",
- "hash": "sha256:b4e94daad12cdaddcbee6c8af92f3bc8bc83585e8d4b722c16430525c60666f9",
- "rows_updated": "2026-12-29",
+ "hash": "sha256:fbf2ce3c06a7f968e576ba5be81d679d01f8a5d699b275a7163be5c882badceb",
+ "rows_updated": "2026-12-30",
  "data": [
   {
    "date": "2006-01-03",
@@ -31667,6 +31667,12 @@
    "date": "2026-12-28",
    "inr_per_sgd": 71.561471,
    "sgd_per_100_inr": 1.3974,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-29",
+   "inr_per_sgd": 72.009793,
+   "sgd_per_100_inr": 1.3887,
    "source": "MAS"
   }
  ]

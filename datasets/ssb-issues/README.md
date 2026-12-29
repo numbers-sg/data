@@ -11,7 +11,7 @@ Every Singapore Savings Bond since the first in October 2015: its interest year 
 | Rows | 136 |
 | Each row | One Savings Bond issue (one month's bond) |
 | Covers | 1 Oct 2015 to 4 Jan 2027 |
-| Rows last changed here | 2 Dec 2026 |
+| Rows last changed here | 30 Dec 2026 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/rates/singapore-savings-bonds/](https://numbers.sg/rates/singapore-savings-bonds/) |
@@ -65,8 +65,8 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/ssb-issues.csv")`
 | `avg_return_if_held_9y_pct` | 2.18 |
 | `avg_return_if_held_10y_pct` | 2.22 |
 | `amount_offered_sgd_m` | 400 |
-| `applied_within_limits_sgd_m` | (empty) |
-| `allotted_sgd_m` | (empty) |
+| `applied_within_limits_sgd_m` | 197.0795 |
+| `allotted_sgd_m` | 197.0795 |
 | `full_allotment_up_to_sgd` | (empty) |
 | `random_extra_500_pct` | (empty) |
 | `source` | MAS Savings Bonds data; compiled by Numbers.sg |
@@ -129,7 +129,7 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-12-02 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore Savings Bonds issuance calendar, results and interest rates, and SGS benchmark yields accessed on 2026-12-30 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
@@ -144,7 +144,7 @@ Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore Savings Bonds: rates and results}},
   year = {2026},
   howpublished = {\url{https://numbers.sg/rates/singapore-savings-bonds/}},
-  note = {Rows last changed 2026-12-02; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2026-12-30; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
