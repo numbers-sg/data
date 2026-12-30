@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1999-01-04",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and European Central Bank, compiled by Numbers.sg (numbers.sg/currency/sgd-to-php/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Philippine peso, daily since 1999 accessed on 2026-12-30 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from Singapore dollar to Philippine peso, daily since 1999 accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: European Central Bank; SGD cross rates calculated by Numbers.sg"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-php/",
  "method": "https://numbers.sg/currency/sgd-to-php/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-php",
- "hash": "sha256:2636ebfa3762c57eef4ab1ae111a4fa1a5f4023fa9b02447cad78c16ba64ba02",
- "rows_updated": "2026-12-30",
+ "hash": "sha256:035963a5dcf38ee9c9cd59de20b2a1faf82fb7c21778cd20001293bd642b2883",
+ "rows_updated": "2026-12-31",
  "data": [
   {
    "date": "1999-01-04",
@@ -42348,6 +42348,12 @@
    "date": "2026-12-29",
    "php_per_sgd": 49.539285,
    "sgd_per_1000_php": 20.186,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-30",
+   "php_per_sgd": 49.394912,
+   "sgd_per_1000_php": 20.245,
    "source": "MAS"
   }
  ]

@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1981-04-13",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "fields": [
   {
@@ -64,15 +64,15 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore and Federal Reserve Board, compiled by Numbers.sg (numbers.sg/currency/sgd-to-krw/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Korean won, daily since 1981 accessed on 2026-12-30 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
+   "Contains information from Singapore dollar to Korean won, daily since 1981 accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)",
    "Source: Board of Governors of the Federal Reserve System (H.10)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-krw/",
  "method": "https://numbers.sg/currency/sgd-to-krw/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-krw",
- "hash": "sha256:22b46ff113afed99b45b3bb86488b7b10907949a1c15c6489ec45e567977efe1",
- "rows_updated": "2026-12-30",
+ "hash": "sha256:73ab95a998a4c2371a2be6b5df9b44afa98106cc2f80ce9b373ac6280a2972ca",
+ "rows_updated": "2026-12-31",
  "data": [
   {
    "date": "1981-04-13",
@@ -68652,6 +68652,12 @@
    "date": "2026-12-29",
    "krw_per_sgd": 1025.641026,
    "sgd_per_10000_krw": 9.75,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-30",
+   "krw_per_sgd": 1026.694045,
+   "sgd_per_10000_krw": 9.74,
    "source": "MAS"
   }
  ]
