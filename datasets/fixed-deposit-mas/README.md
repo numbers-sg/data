@@ -61,7 +61,9 @@ How each figure is read and checked: [numbers.sg/rates/fixed-deposit-rates/#meth
 
 ## Corrections
 
-None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
+
+- **31 Dec 2026:** Citibank’s Citigold and new-customer deposit rates were marked “online” in our lists. Citi’s terms say to place them through a Client Advisor, not in Citibank Online or the app, so both the Singapore dollar and US dollar lists now say that. The rates were right, and each now shows its end date too.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

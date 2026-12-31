@@ -8,10 +8,10 @@ Rupees per Singapore dollar and Singapore dollars per 100 rupees, each working d
 
 | | |
 |---|---|
-| Rows | 5,269 |
+| Rows | 5,270 |
 | Each row | One working day |
-| Covers | 3 Jan 2006 to 30 Dec 2026 |
-| Rows last changed here | 31 Dec 2026 |
+| Covers | 3 Jan 2006 to 31 Dec 2026 |
+| Rows last changed here | 1 Jan 2027 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-inr/](https://numbers.sg/currency/sgd-to-inr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-inr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-30 |
-| `inr_per_sgd` | 72.025353 |
-| `sgd_per_100_inr` | 1.3884 |
+| `date` | 2026-12-31 |
+| `inr_per_sgd` | 72.092856 |
+| `sgd_per_100_inr` | 1.3871 |
 | `source` | MAS |
 
 ## Fields
@@ -71,22 +71,22 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Indian rupee, daily since 2006 accessed on 2027-01-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
 ```
-Numbers.sg (2026). Singapore dollar to Indian rupee, daily since 2006 [Data set]. https://numbers.sg/currency/sgd-to-inr/
-Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
+Numbers.sg (2027). Singapore dollar to Indian rupee, daily since 2006 [Data set]. https://numbers.sg/currency/sgd-to-inr/
+Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
 ```
 
 ```bibtex
 @misc{numberssg_fx_sgd_inr,
   author = {{Numbers.sg}},
   title = {{Singapore dollar to Indian rupee, daily since 2006}},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-inr/}},
-  note = {Rows last changed 2026-12-31; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

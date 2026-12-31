@@ -85,7 +85,9 @@ How each figure is read and checked: [numbers.sg/rates/t-bills/#method](https://
 
 ## Corrections
 
-None so far for these rows. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
+Each correction to these rows or how they are described, newest first. Corrections to the rest of the page are on [numbers.sg/corrections](https://numbers.sg/corrections/).
+
+- **31 Dec 2026:** 30 December’s six-month T-bill drew bids for 2.14 times the amount on sale. That was more than the 1.82 times two weeks before, but our sentence called it a fall. The wording now follows whichever way the number went.
 
 Found a wrong number? [Report it](https://github.com/numbers-sg/data/issues/new?template=wrong-number.yml) with where you read the right one, or email hello@numbers.sg.
 

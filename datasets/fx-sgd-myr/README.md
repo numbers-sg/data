@@ -8,10 +8,10 @@ Ringgit per Singapore dollar each working day since 1999, from our cross of the 
 
 | | |
 |---|---|
-| Rows | 7,167 |
+| Rows | 7,168 |
 | Each row | One working day |
-| Covers | 4 Jan 1999 to 29 Dec 2026 |
-| Rows last changed here | 31 Dec 2026 |
+| Covers | 4 Jan 1999 to 30 Dec 2026 |
+| Rows last changed here | 1 Jan 2027 |
 | Source | European Central Bank, Bank Negara Malaysia (BNM) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-myr/](https://numbers.sg/currency/sgd-to-myr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-myr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-29 |
-| `myr_per_sgd_ecb_cross` | 3.19886 |
-| `myr_per_sgd_bnm_noon_middle` | 3.2018 |
+| `date` | 2026-12-30 |
+| `myr_per_sgd_ecb_cross` | 3.200217 |
+| `myr_per_sgd_bnm_noon_middle` | 3.1954 |
 
 ## Fields
 
@@ -77,17 +77,17 @@ The publishers ask for this notice wherever you use their figures. Copy it as it
 To cite it:
 
 ```
-Numbers.sg (2026). Singapore dollar to Malaysian ringgit, daily since 1999 [Data set]. https://numbers.sg/currency/sgd-to-myr/
-Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
+Numbers.sg (2027). Singapore dollar to Malaysian ringgit, daily since 1999 [Data set]. https://numbers.sg/currency/sgd-to-myr/
+Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
 ```
 
 ```bibtex
 @misc{numberssg_fx_sgd_myr,
   author = {{Numbers.sg}},
   title = {{Singapore dollar to Malaysian ringgit, daily since 1999}},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-myr/}},
-  note = {Rows last changed 2026-12-31; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

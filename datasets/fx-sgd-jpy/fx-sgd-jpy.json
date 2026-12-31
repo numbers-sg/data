@@ -12,7 +12,7 @@
  },
  "coverage": {
   "from": "1988-01-08",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
  "fields": [
   {
@@ -58,14 +58,14 @@
  "attribution": {
   "text": "Source: Monetary Authority of Singapore, compiled by Numbers.sg (numbers.sg/currency/sgd-to-jpy/), CC BY 4.0",
   "notices": [
-   "Contains information from Singapore dollar to Japanese yen, since 1988 (daily from 2003) accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
+   "Contains information from Singapore dollar to Japanese yen, since 1988 (daily from 2003) accessed on 2027-01-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)"
   ]
  },
  "page_url": "https://numbers.sg/currency/sgd-to-jpy/",
  "method": "https://numbers.sg/currency/sgd-to-jpy/#method",
  "api": "https://numbers.sg/api/v1/fx-sgd-jpy",
- "hash": "sha256:dd840dfa70e609d5683f7f0d8bbfa989cdda8f5806da7ac87902d9dba3592fa8",
- "rows_updated": "2026-12-31",
+ "hash": "sha256:a5afa1775c2fbce016e3c7619d243a7e8b67238d1736a85f60bfd42cd03bea29",
+ "rows_updated": "2027-01-01",
  "data": [
   {
    "date": "1988-01-08",
@@ -40895,6 +40895,12 @@
    "date": "2026-12-30",
    "jpy_per_sgd": 125.109471,
    "sgd_per_100_jpy": 0.7993,
+   "source": "MAS"
+  },
+  {
+   "date": "2026-12-31",
+   "jpy_per_sgd": 124.750499,
+   "sgd_per_100_jpy": 0.8016,
    "source": "MAS"
   }
  ]

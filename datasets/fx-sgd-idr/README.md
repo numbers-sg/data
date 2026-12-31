@@ -8,10 +8,10 @@ Rupiah per Singapore dollar and Singapore dollars per 1,000,000 rupiah, each wor
 
 | | |
 |---|---|
-| Rows | 7,047 |
+| Rows | 7,048 |
 | Each row | One working day |
-| Covers | 4 Jan 1999 to 30 Dec 2026 |
-| Rows last changed here | 31 Dec 2026 |
+| Covers | 4 Jan 1999 to 31 Dec 2026 |
+| Rows last changed here | 1 Jan 2027 |
 | Source | Monetary Authority of Singapore (MAS), European Central Bank |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-idr/](https://numbers.sg/currency/sgd-to-idr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-idr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-30 |
-| `idr_per_sgd` | 14212.620807 |
-| `sgd_per_1000000_idr` | 70.36 |
+| `date` | 2026-12-31 |
+| `idr_per_sgd` | 14202.52805 |
+| `sgd_per_1000000_idr` | 70.41 |
 | `source` | MAS |
 
 ## Fields
@@ -72,24 +72,24 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Indonesian rupiah, daily since 1999 accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Indonesian rupiah, daily since 1999 accessed on 2027-01-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 > Source: European Central Bank; SGD cross rates calculated by Numbers.sg
 
 To cite it:
 
 ```
-Numbers.sg (2026). Singapore dollar to Indonesian rupiah, daily since 1999 [Data set]. https://numbers.sg/currency/sgd-to-idr/
-Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
+Numbers.sg (2027). Singapore dollar to Indonesian rupiah, daily since 1999 [Data set]. https://numbers.sg/currency/sgd-to-idr/
+Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
 ```
 
 ```bibtex
 @misc{numberssg_fx_sgd_idr,
   author = {{Numbers.sg}},
   title = {{Singapore dollar to Indonesian rupiah, daily since 1999}},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-idr/}},
-  note = {Rows last changed 2026-12-31; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

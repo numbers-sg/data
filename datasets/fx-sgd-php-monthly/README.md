@@ -8,10 +8,10 @@ Monthly averages of the peso, worked out by Numbers.sg from MAS's daily rates fo
 
 | | |
 |---|---|
-| Rows | 287 |
+| Rows | 288 |
 | Each row | One month (the average of the month) |
-| Covers | Jan 2003 to Nov 2026 |
-| Rows last changed here | 1 Dec 2026 |
+| Covers | Jan 2003 to Dec 2026 |
+| Rows last changed here | 1 Jan 2027 |
 | Source | Monetary Authority of Singapore (MAS) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-php/](https://numbers.sg/currency/sgd-to-php/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-php-monthly.csv
 
 | Field | Value |
 |---|---|
-| `month` | 2026-11 |
-| `php_per_sgd` | 49.446325 |
-| `sgd_per_1000_php` | 20.22395 |
+| `month` | 2026-12 |
+| `php_per_sgd` | 49.406227 |
+| `sgd_per_1000_php` | 20.240364 |
 | `source` | Numbers.sg mean of MAS daily rates |
 
 ## Fields
@@ -71,22 +71,22 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from Singapore dollar to Philippine peso, monthly averages since 2003 accessed on 2026-12-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from Singapore dollar to Philippine peso, monthly averages since 2003 accessed on 2027-01-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 To cite it:
 
 ```
-Numbers.sg (2026). Singapore dollar to Philippine peso, monthly averages since 2003 [Data set]. https://numbers.sg/currency/sgd-to-php/
-Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
+Numbers.sg (2027). Singapore dollar to Philippine peso, monthly averages since 2003 [Data set]. https://numbers.sg/currency/sgd-to-php/
+Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
 ```
 
 ```bibtex
 @misc{numberssg_fx_sgd_php_monthly,
   author = {{Numbers.sg}},
   title = {{Singapore dollar to Philippine peso, monthly averages since 2003}},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-php/}},
-  note = {Rows last changed 2026-12-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 

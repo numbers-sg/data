@@ -8,10 +8,10 @@ Singapore dollars per US dollar and US dollars per Singapore dollar since 1981: 
 
 | | |
 |---|---|
-| Rows | 8,564 |
+| Rows | 8,565 |
 | Each row | One working day (one week from 1988 to 2002) |
-| Covers | 2 Jan 1981 to 30 Dec 2026 |
-| Rows last changed here | 31 Dec 2026 |
+| Covers | 2 Jan 1981 to 31 Dec 2026 |
+| Rows last changed here | 1 Jan 2027 |
 | Source | Monetary Authority of Singapore (MAS), Federal Reserve Board |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/usd-to-sgd/](https://numbers.sg/currency/usd-to-sgd/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-usd-sgd.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-30 |
-| `sgd_per_usd` | 1.3009 |
-| `usd_per_sgd` | 0.768699 |
+| `date` | 2026-12-31 |
+| `sgd_per_usd` | 1.3016 |
+| `usd_per_sgd` | 0.768285 |
 | `source` | MAS |
 
 ## Fields
@@ -72,24 +72,24 @@ Free to use, in paid products too, under [CC BY 4.0](https://numbers.sg/data/lic
 
 The publishers ask for this notice wherever you use their figures. Copy it as it is:
 
-> Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2026-12-31 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
+> Contains information from US dollar to Singapore dollar, daily since 1981 accessed on 2027-01-01 from Monetary Authority of Singapore which is made available under the terms of the Monetary Authority of Singapore’s Terms of Use of Datasets (https://www.mas.gov.sg/terms-of-use)
 
 > Source: Board of Governors of the Federal Reserve System (H.10)
 
 To cite it:
 
 ```
-Numbers.sg (2026). US dollar to Singapore dollar, daily since 1981 [Data set]. https://numbers.sg/currency/usd-to-sgd/
-Part of: Say, J. (2026). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
+Numbers.sg (2027). US dollar to Singapore dollar, daily since 1981 [Data set]. https://numbers.sg/currency/usd-to-sgd/
+Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, Inflation and SGD Exchange Rates (Numbers.sg Open Data) [Data set]. Numbers.sg. https://doi.org/10.5281/zenodo.24576628
 ```
 
 ```bibtex
 @misc{numberssg_fx_usd_sgd,
   author = {{Numbers.sg}},
   title = {{US dollar to Singapore dollar, daily since 1981}},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://numbers.sg/currency/usd-to-sgd/}},
-  note = {Rows last changed 2026-12-31; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
