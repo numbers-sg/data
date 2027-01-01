@@ -8,10 +8,10 @@ Ringgit per Singapore dollar each working day since 1999, from our cross of the 
 
 | | |
 |---|---|
-| Rows | 7,168 |
+| Rows | 7,169 |
 | Each row | One working day |
-| Covers | 4 Jan 1999 to 30 Dec 2026 |
-| Rows last changed here | 1 Jan 2027 |
+| Covers | 4 Jan 1999 to 31 Dec 2026 |
+| Rows last changed here | 2 Jan 2027 |
 | Source | European Central Bank, Bank Negara Malaysia (BNM) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Live page | [numbers.sg/currency/sgd-to-myr/](https://numbers.sg/currency/sgd-to-myr/) |
@@ -37,9 +37,9 @@ In Google Sheets: `=IMPORTDATA("https://numbers.sg/api/v1/fx-sgd-myr.csv")`
 
 | Field | Value |
 |---|---|
-| `date` | 2026-12-30 |
-| `myr_per_sgd_ecb_cross` | 3.200217 |
-| `myr_per_sgd_bnm_noon_middle` | 3.1954 |
+| `date` | 2026-12-31 |
+| `myr_per_sgd_ecb_cross` | 3.207554 |
+| `myr_per_sgd_bnm_noon_middle` | 3.2069 |
 
 ## Fields
 
@@ -87,7 +87,7 @@ Part of: Say, J. (2027). Singapore Interest Rates, COE Prices, CPF, Income Tax, 
   title = {{Singapore dollar to Malaysian ringgit, daily since 1999}},
   year = {2027},
   howpublished = {\url{https://numbers.sg/currency/sgd-to-myr/}},
-  note = {Rows last changed 2027-01-01; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
+  note = {Rows last changed 2027-01-02; CC BY 4.0; archived in https://doi.org/10.5281/zenodo.24576628}
 }
 ```
 
